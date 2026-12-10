@@ -1,0 +1,7 @@
+node_modules/
+data/content.json
+data/auth.json
+data/messages.json
+data/*.tmp
+public/uploads/*
+!public/uploads/.gitkeep

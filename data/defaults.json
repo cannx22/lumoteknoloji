@@ -1,0 +1,153 @@
+{
+  "site": {
+    "name": "Lumo Teknoloji",
+    "tagline": "TEKNOLOJİ",
+    "logo": "",
+    "favicon": "",
+    "email": "info@lumoteknoloji.com",
+    "phone": "+90 (000) 000 00 00",
+    "address": "Adres bilgisi buraya gelecek",
+    "hours": "Hafta içi 09:00 – 18:00",
+    "linkedin": "",
+    "instagram": "",
+    "github": ""
+  },
+  "seo": {
+    "title": "Lumo Teknoloji | Gömülü Yazılım, Web, ERP ve Elektronik Kart Tasarımı",
+    "description": "Lumo Teknoloji; elektronik kart tasarımı, gömülü yazılım, web uygulamaları ve ERP sistemleri geliştiren bir AR-GE şirketidir."
+  },
+  "theme": {
+    "accent": "#ea580c",
+    "ink": "#1c1917",
+    "soft": "#f5f5f4"
+  },
+  "effects": {
+    "circuit": true,
+    "power": true,
+    "crosshair": true,
+    "reveal": true,
+    "signal": true,
+    "magnetic": true
+  },
+  "header": {
+    "ctaLabel": "Proje Başlat",
+    "ctaHref": "#iletisim"
+  },
+  "nav": [
+    { "label": "Hizmetler", "href": "#hizmetler" },
+    { "label": "Çalışma Şekli", "href": "#surec" },
+    { "label": "Teknolojiler", "href": "#teknoloji" },
+    { "label": "Hakkımızda", "href": "#hakkimizda" }
+  ],
+  "layout": {
+    "order": ["hero", "services", "why", "process", "tech", "about", "contact"]
+  },
+  "hero": {
+    "visible": true,
+    "title": "Fikrinizi **açın**,\ngerisini biz çalıştıralım.",
+    "text": "Lumo Teknoloji; elektronik kart tasarımı, gömülü yazılım, web uygulamaları ve ERP sistemleri geliştiren bir AR-GE şirketidir. Donanımı ve yazılımı aynı ekipte, aynı masada geliştiriyoruz.",
+    "primaryLabel": "Projenizi konuşalım",
+    "primaryHref": "#iletisim",
+    "secondaryLabel": "Hizmetlerimiz",
+    "secondaryHref": "#hizmetler",
+    "image": "",
+    "showIndex": true
+  },
+  "services": {
+    "visible": true,
+    "label": "Hizmetler",
+    "title": "Kartın üzerindeki bakırdan\nekrandaki rapora kadar.",
+    "text": "Bir ürünün bütün katmanlarında çalışıyoruz. İhtiyacınız tek bir parça da olabilir, ürünün tamamı da.",
+    "items": [
+      {
+        "title": "Gömülü Yazılım",
+        "text": "Mikrodenetleyiciler için firmware, RTOS tabanlı uygulamalar, sürücüler, bootloader ve uzaktan (OTA) güncelleme altyapısı.",
+        "tags": "STM32, ESP32, nRF52, FreeRTOS, Zephyr, Modbus, CAN, BLE"
+      },
+      {
+        "title": "Elektronik Kart Tasarımı",
+        "text": "Şematik ve PCB tasarımı, komponent seçimi, prototip, test ve seri üretime hazırlık. Üretim dosyaları ve BOM dahil.",
+        "tags": "Altium Designer, KiCad, çok katmanlı PCB, DFM, BOM"
+      },
+      {
+        "title": "Web Yazılımı",
+        "text": "Kurumsal web siteleri, yönetim panelleri, müşteri portalları ve API servisleri.",
+        "tags": "React, Next.js, Node.js, .NET, PostgreSQL"
+      },
+      {
+        "title": "ERP Sistemleri",
+        "text": "Stok, üretim, satın alma, satış ve finans süreçleri için işletmenize göre yazılmış ERP / MES çözümleri ve mevcut sistemlerle entegrasyon.",
+        "tags": "Özel ERP, MES, entegrasyon, raporlama"
+      },
+      {
+        "title": "IoT ve Uzaktan İzleme",
+        "text": "Sahadaki cihazları sunucuya bağlayan, ölçümleri kaydeden ve uzaktan yönetilebilen sistemler.",
+        "tags": "MQTT, LoRa, GSM, telemetri, dashboard"
+      },
+      {
+        "title": "Mobil Uygulama",
+        "text": "Cihazlarınızla Bluetooth veya internet üzerinden haberleşen iOS ve Android uygulamaları.",
+        "tags": "Flutter, React Native, BLE"
+      }
+    ]
+  },
+  "why": {
+    "visible": true,
+    "label": "Neden Lumo",
+    "title": "Kart bir firmada, yazılım\nbaşka bir firmada olmasın.",
+    "text": "Donanım bir yere, firmware başka bir yere, panel ve ERP entegrasyonu bambaşka bir ekibe gittiğinde sorunlar arada kalır ve kimse sahiplenmez.\n\nBizde kartı çizen mühendis ile firmware'i ve paneli yazan ekip aynı projede birlikte çalışır.",
+    "items": [
+      { "title": "Tek muhatap", "text": "Tasarımdan seri üretime ve devreye almaya kadar karşınızda tek bir ekip olur." },
+      { "title": "Ölçülebilir hedefler", "text": "Her projeye tüketim, maliyet ve süre gibi net hedeflerle başlarız." },
+      { "title": "Görünür ilerleme", "text": "İki haftalık aralarla çalışan bir sürüm veya prototip görürsünüz." },
+      { "title": "Teslimden sonra da", "text": "Bakım, güncelleme ve yeni sürümlerde aynı ekip devam eder." }
+    ]
+  },
+  "process": {
+    "visible": true,
+    "label": "Çalışma şekli",
+    "title": "Bir proje nasıl ilerler?",
+    "steps": [
+      { "title": "Keşif", "text": "İhtiyacı, kısıtları ve bütçeyi birlikte netleştiririz. Sonunda yazılı bir kapsam ve takvim çıkar." },
+      { "title": "Tasarım", "text": "Şematik, sistem mimarisi ve ekran tasarımları hazırlanır, onayınıza sunulur." },
+      { "title": "Prototip", "text": "Kart üretilir, yazılım geliştirilir ve gerçek koşullarda test edilir." },
+      { "title": "Teslim ve destek", "text": "Seri üretim veya canlıya alma yapılır; bakım ve geliştirme devam eder." }
+    ]
+  },
+  "tech": {
+    "visible": true,
+    "label": "Teknolojiler",
+    "title": "Kullandığımız araçlar",
+    "groups": [
+      { "title": "Donanım", "items": "Altium Designer\nKiCad\nLTspice\nOsiloskop / lojik analizör" },
+      { "title": "Gömülü", "items": "C / C++\nRust\nFreeRTOS\nZephyr\nSTM32 · ESP32 · nRF" },
+      { "title": "Web ve mobil", "items": "TypeScript\nReact / Next.js\nNode.js\n.NET\nFlutter" },
+      { "title": "Veri ve altyapı", "items": "PostgreSQL\nMQTT\nDocker\nLinux\nGit / CI" }
+    ]
+  },
+  "about": {
+    "visible": true,
+    "label": "Hakkımızda",
+    "title": "Neden “Lumo”?",
+    "text": "Lumo adı ışıktan gelir. Logomuzdaki güç simgesi de bunu anlatır: bir fikri “açık” konuma getirmek.\n\nGömülü sistemler, web teknolojileri, kurumsal yazılım ve elektronik tasarım alanlarında çalışan mühendislerden oluşan bir ekibiz. Sanayi, enerji, sağlık ve perakende gibi farklı sektörlerdeki işletmeler için ürün geliştiriyoruz.",
+    "image": "",
+    "values": [
+      { "title": "Merak", "text": "Her problemi bir AR-GE konusu olarak ele alırız." },
+      { "title": "Kalite", "text": "Test edilmemiş kod ve doğrulanmamış kart teslim etmeyiz." },
+      { "title": "Ortaklık", "text": "Projenin başarısını kendi işimiz sayarız." }
+    ]
+  },
+  "contact": {
+    "visible": true,
+    "label": "İletişim",
+    "title": "Projenizi anlatın.",
+    "text": "Aklınızdaki fikri birkaç cümleyle yazın. En geç iki iş günü içinde ön değerlendirme ve tahmini yol haritasıyla dönüş yapalım.",
+    "topics": "Gömülü Yazılım, Kart Tasarımı, Web Yazılımı, ERP, IoT, Mobil",
+    "buttonLabel": "Gönder",
+    "successText": "Mesajınız bize ulaştı. En kısa sürede dönüş yapacağız."
+  },
+  "footer": {
+    "text": "Gömülü yazılım · Web · ERP · Elektronik kart tasarımı",
+    "copyright": "Lumo Teknoloji. Tüm hakları saklıdır."
+  }
+}
