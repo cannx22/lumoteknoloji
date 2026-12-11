@@ -5,3 +5,4 @@ data/messages.json
 data/*.tmp
 public/uploads/*
 !public/uploads/.gitkeep
+data/content.v1.json

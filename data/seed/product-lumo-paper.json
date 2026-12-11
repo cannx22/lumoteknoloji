@@ -1,0 +1,2356 @@
+{
+  "slug": "lumo-paper",
+  "visible": true,
+  "image": "",
+  "name": "Lumo Paper",
+  "category": {
+    "tr": "Elektronik Raf Etiketi Sistemi",
+    "en": "Electronic Shelf Label System"
+  },
+  "tagline": {
+    "tr": "Raftaki fiyat, kasadaki fiyatla her zaman aynı.",
+    "en": "The price on the shelf always matches the price at the till."
+  },
+  "summary": {
+    "tr": "Lumo Paper; e-paper etiketler, mağaza içi gateway ve bulut yönetim panelinden oluşan elektronik raf etiketi sistemidir. Fiyatları ERP'nizden veya panelden değiştirirsiniz, raftaki etiketler kablosuz olarak güncellenir.",
+    "en": "Lumo Paper is an electronic shelf label system made up of e-paper labels, an in-store gateway and a cloud management panel. You change prices in your ERP or in the panel, and the labels on the shelf update wirelessly."
+  },
+  "intro": {
+    "tr": "**Elektronik raf etiketi (ESL)**, kağıt fiyat etiketinin yerini alan, kablosuz olarak güncellenen küçük bir e-paper ekrandır. E-paper, görüntüyü güç harcamadan korur; enerji yalnızca ekran içeriği değiştiğinde kullanılır. Bu sayede etiket, kağıt gibi okunur ve gün boyu aynı görüntüyü gösterir.\n\nKağıt etiketlerde her fiyat değişikliği; yazdırma, reyonda doğru rafı bulma ve eski etiketi değiştirme demektir. Bu iş geciktiğinde raftaki fiyat ile kasadaki fiyat birbirini tutmaz ve müşteri şikayetine yol açar. **Lumo Paper ile fiyat tek bir yerde değişir**: ERP'nizde, panelde veya bir Excel dosyasında yaptığınız değişiklik ilgili şubelerin etiketlerine kablosuz olarak gönderilir, her etiketin durumu panelde izlenir.\n\nKampanyalar belirlediğiniz gün ve saatte başlayıp kendiliğinden biter. Birim fiyat, indirim öncesi fiyat (son 30 gündeki en düşük fiyat) ve menşe gibi mevzuatın raf etiketinde görmek istediği bilgiler ürün kartındaki alanlardan otomatik olarak etikete yansır.",
+    "en": "An **electronic shelf label (ESL)** is a small e-paper display that replaces the paper price tag and is updated wirelessly. E-paper holds its image without using power; energy is consumed only when the screen content changes. The label reads like paper and shows the same image all day.\n\nWith paper labels, every price change means printing, finding the right shelf in the aisle and swapping the old tag. When this falls behind, the shelf price and the till price no longer match, which leads to customer complaints. **With Lumo Paper, a price changes in one place**: a change made in your ERP, in the panel or in an Excel file is sent wirelessly to the labels in the relevant branches, and the status of every label is visible in the panel.\n\nPromotions start and end automatically on the day and hour you set. Information that regulations expect on shelf labels, such as unit price, pre-discount price (lowest price in the last 30 days) and origin, is taken from the product record and placed on the label automatically."
+  },
+  "highlights": [
+    {
+      "title": {
+        "tr": "Raf ve kasa fiyatı aynı",
+        "en": "Shelf and till prices match"
+      },
+      "text": {
+        "tr": "Fiyat ERP'de veya panelde değiştiğinde etikete de gönderilir. Raf ile kasa arasındaki fiyat farkı kaynaklı şikayetlerin önüne geçilir.",
+        "en": "When a price changes in the ERP or the panel, it is also sent to the label. This prevents complaints caused by differences between shelf and till prices."
+      }
+    },
+    {
+      "title": {
+        "tr": "Etiket değiştirme işçiliği biter",
+        "en": "No more manual relabelling"
+      },
+      "text": {
+        "tr": "Personel fiyat değişikliği için etiket basıp reyon reyon dolaşmaz. Bu zaman müşteriye ve rafın düzenine ayrılır.",
+        "en": "Staff no longer print tags and walk the aisles for every price change. That time goes to customers and shelf upkeep instead."
+      }
+    },
+    {
+      "title": {
+        "tr": "Dakikalar içinde kampanya",
+        "en": "Promotions in minutes"
+      },
+      "text": {
+        "tr": "Ürün, kategori, şube veya bölge bazında kampanya tanımlayın; belirlediğiniz gün ve saatte başlasın, süresi dolunca normal fiyata dönsün.",
+        "en": "Define a promotion by product, category, branch or region; it starts on the day and hour you set and reverts to the regular price when it ends."
+      }
+    },
+    {
+      "title": {
+        "tr": "Mevzuata uygun bilgi alanları",
+        "en": "Fields for regulatory information"
+      },
+      "text": {
+        "tr": "Birim fiyat (ör. TL/KG), son 30 gündeki en düşük fiyat, menşe, KDV dahil fiyat ve \"satışta değil\" ibaresi için hazır alanlar bulunur.",
+        "en": "Ready-made fields for unit price (e.g. TL/KG), lowest price in the last 30 days, origin, VAT-inclusive price and a \"not for sale\" notice."
+      }
+    },
+    {
+      "title": {
+        "tr": "Kağıt ve baskı yok",
+        "en": "No paper or printing"
+      },
+      "text": {
+        "tr": "Fiyat ve kampanya değişiklikleri için etiket kağıdı, yazıcı sarf malzemesi ve plastik kılıf harcanmaz.",
+        "en": "Price and promotion changes no longer use label paper, printer supplies or plastic sleeves."
+      }
+    },
+    {
+      "title": {
+        "tr": "Düşük enerji tüketimi",
+        "en": "Low energy use"
+      },
+      "text": {
+        "tr": "E-paper ekran görüntüyü güç harcamadan korur; enerji yalnızca ekran değiştiğinde kullanılır. Pil durumu panelden izlenir.",
+        "en": "The e-paper screen keeps its image without power; energy is used only when the screen changes. Battery status is monitored in the panel."
+      }
+    }
+  ],
+  "components": [
+    {
+      "title": {
+        "tr": "Etiketler",
+        "en": "Labels"
+      },
+      "text": {
+        "tr": "1.54\" ile 10.2\" arasında yedi ekran boyutunda e-paper etiketler. Modele göre siyah/beyaz, üç renkli (kırmızı veya sarı) ya da dört renkli ekran seçenekleri vardır. Etiketler gateway ile 2.4 GHz bandında tescilli bir radyo protokolüyle haberleşir ve her iletimi onaylar. Ekran görüntüyü güç harcamadan korur, enerji yalnızca içerik değiştiğinde kullanılır.",
+        "en": "E-paper labels in seven screen sizes from 1.54\" to 10.2\". Depending on the model, black/white, three-colour (red or yellow) or four-colour screens are available. Labels communicate with the gateway over a proprietary radio protocol in the 2.4 GHz band and acknowledge every transmission. The screen keeps its image without power; energy is used only when the content changes."
+      },
+      "image": ""
+    },
+    {
+      "title": {
+        "tr": "Gateway",
+        "en": "Gateway"
+      },
+      "text": {
+        "tr": "Kendi geliştirdiğimiz gateway, mağazanın Wi-Fi ağına bağlanır ve sunucuya şifreli (TLS) bir WebSocket bağlantısı açar. Bağlantı mağazadan dışarıya doğru kurulduğu için modemde port açmanız gerekmez. Wi-Fi kurulumu, gateway'in açtığı erişim noktası üzerinden telefonla yapılır. Bir şubedeki birden fazla gateway yükü paylaşır; biri devre dışı kalırsa etiketlere diğerleri üzerinden ulaşılır.",
+        "en": "Our in-house gateway joins the store's Wi-Fi network and opens an encrypted (TLS) WebSocket connection to the server. Because the connection is made outbound from the store, no ports need to be opened on the router. Wi-Fi setup is done from a phone through the gateway's own hotspot. Multiple gateways in a branch share the load; if one goes offline, the labels are reached through the others."
+      },
+      "image": ""
+    },
+    {
+      "title": {
+        "tr": "Yönetim Paneli",
+        "en": "Management Panel"
+      },
+      "text": {
+        "tr": "Tarayıcıdan çalışan, telefonda da kullanılabilen Türkçe bulut paneli. Ürünler, fiyatlar, kampanyalar, etiket tasarımları, etiketler ve gateway'ler tek yerden yönetilir. Firma, bölge, şube ve reyon hiyerarşisiyle tek mağazadan şube ağına kadar ölçeklenir. Her etiketin güncelleme durumu, pil seviyesi ve her gateway'in bağlantı durumu canlı olarak izlenir.",
+        "en": "A Turkish-language cloud panel that runs in the browser and also works on phones. Products, prices, promotions, label designs, labels and gateways are managed in one place. With its company, region, branch and aisle hierarchy, it scales from a single store to a branch network. The update status and battery level of every label and the connection status of every gateway are monitored live."
+      },
+      "image": ""
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "tr": "Fiyat değişir",
+        "en": "A price changes"
+      },
+      "text": {
+        "tr": "Fiyat ERP'nizde, panelde, Excel dosyasıyla ya da API üzerinden güncellenir. Onay akışı açıksa değişiklik ikinci bir onaylayıcıdan geçer.",
+        "en": "The price is updated in your ERP, in the panel, via an Excel file or through the API. If the approval workflow is enabled, the change goes through a second approver."
+      }
+    },
+    {
+      "title": {
+        "tr": "Etiket görüntüsü hazırlanır",
+        "en": "The label image is prepared"
+      },
+      "text": {
+        "tr": "Panel, ürünün bağlı olduğu etiketler için yeni görüntüyü tasarıma göre oluşturur ve güncelleme kuyruğuna ekler. Görüntüsü değişmeyen etiketlere tekrar gönderim yapılmaz.",
+        "en": "The panel renders the new image for the labels linked to the product according to their design and adds them to the update queue. Labels whose image has not changed are not re-sent."
+      }
+    },
+    {
+      "title": {
+        "tr": "Gateway'e iletilir",
+        "en": "Sent to the gateway"
+      },
+      "text": {
+        "tr": "Kuyruktaki işler, şifreli bağlantı üzerinden şubenin gateway'lerine dağıtılır. Gateway çevrimdışıysa iş kuyrukta bekler ve bağlantı gelince gönderilir.",
+        "en": "Queued jobs are distributed to the branch's gateways over the encrypted connection. If a gateway is offline, the job waits in the queue and is sent when the connection returns."
+      }
+    },
+    {
+      "title": {
+        "tr": "Radyo ile etikete ulaşır",
+        "en": "Delivered to the label by radio"
+      },
+      "text": {
+        "tr": "Gateway görüntüyü 2.4 GHz radyo bağlantısıyla etikete gönderir. Etiket aldığı her paketi onaylar; başarısız gönderimler otomatik olarak yeniden denenir.",
+        "en": "The gateway sends the image to the label over the 2.4 GHz radio link. The label acknowledges every packet it receives; failed transmissions are retried automatically."
+      }
+    },
+    {
+      "title": {
+        "tr": "Etiket güncellenir, durum panele döner",
+        "en": "The label updates and reports back"
+      },
+      "text": {
+        "tr": "Etiket ekranını yeniler ve sonucu bildirir. Panelde etiket \"güncel\" olarak işaretlenir; hata, çevrimdışı veya düşük pil gibi durumlar da aynı ekranda görünür.",
+        "en": "The label refreshes its screen and reports the result. The label is marked \"current\" in the panel; states such as error, offline or low battery appear on the same screen."
+      }
+    }
+  ],
+  "featureGroups": [
+    {
+      "title": {
+        "tr": "Ürün ve fiyat",
+        "en": "Products and pricing"
+      },
+      "items": {
+        "tr": "Ürün başına birden fazla barkod (EAN-13/8, UPC, Code128), PLU ve terazi kodu\n4 seviyeli kategori ağacı, özel alanlar, menşe, son kullanma tarihi, lot numarası, alerjen ve besin bilgisi\nFiyat seviyeleri: kampanya > şube > bölge > fiyat listesi > firma; şube fiyat politikası (merkezi, serbest, ±%) ve fiyat kilidi\nBirim fiyat (TL/KG vb.), son 30 gündeki en düşük fiyat, KDV dahil/hariç gösterim\nDöviz bazlı fiyatlar için otomatik TCMB kuru ve yuvarlama (x,90 / x,95 / x,99)\nİkinci onaylayıcılı fiyat onay akışı ve fiyat geçmişi\nÖnizlemeli toplu fiyat değişikliği; ERP sütun adlarını tanıyan Excel içe aktarma\nExcel, CSV ve PDF olarak fiyat listesi dışa aktarma",
+        "en": "Multiple barcodes per product (EAN-13/8, UPC, Code128), PLU and scale code\n4-level category tree, custom fields, origin, expiry date, lot number, allergens and nutrition information\nPrice levels: promotion > branch > region > price list > company; branch price policy (central, free, ±%) and price lock\nUnit price (TL/KG etc.), lowest price in the last 30 days, VAT-inclusive or exclusive display\nAutomatic Central Bank of Turkey (TCMB) rates for foreign-currency prices, with rounding (x.90 / x.95 / x.99)\nPrice approval workflow with a second approver, and price history\nBulk price changes with preview; Excel import that recognises ERP column names\nPrice list export to Excel, CSV and PDF"
+      }
+    },
+    {
+      "title": {
+        "tr": "Kampanya ve zamanlama",
+        "en": "Promotions and scheduling"
+      },
+      "items": {
+        "tr": "Yüzde, tutar veya sabit fiyat indirimi\nÜrün, kategori, şube veya bölge bazında kampanya\nGün ve saat aralıkları, kampanyalar arası öncelik\nTaslak, onay ve yayın adımlarından oluşan kampanya akışı\nTek seferlik veya haftalık zamanlanmış tasarımlar, süre bitince otomatik geri dönüş\nZamanlanmış görevler",
+        "en": "Percentage, amount or fixed-price discounts\nPromotions by product, category, branch or region\nDay and hour windows, priority between promotions\nPromotion workflow with draft, approval and publish steps\nOne-off or weekly scheduled designs that revert automatically when they end\nScheduled tasks"
+      }
+    },
+    {
+      "title": {
+        "tr": "Etiket tasarımı",
+        "en": "Label design"
+      },
+      "items": {
+        "tr": "Sürükle-bırak tasarım aracı: metin, dinamik alanlar, şekiller, görsel ve logo, barkod (EAN-13, Code128), QR kod\nKatmanlar, geri al/yinele, alana sığacak şekilde otomatik küçülen metin\nKoşullu görünürlük (ör. yalnızca kampanya varken görünen fiyat etiketi)\nEtiketin kendi renkleriyle, etikete giden görüntüyle aynı önizleme\nTasarımı başka ekran boyutlarına kopyalama ve ölçekleme, sürüm geçmişi, tasarım kütüphanesi\nYaklaşık 50 hazır şablon\nSektör paketleri: market, kasap/şarküteri, fırın, eczane, otel, restoran/kafe, ofis, giyim, elektronik, yapı market, depo",
+        "en": "Drag-and-drop designer: text, dynamic fields, shapes, images and logos, barcodes (EAN-13, Code128), QR codes\nLayers, undo/redo, text that shrinks automatically to fit its box\nConditional visibility (e.g. a price badge shown only while a promotion is active)\nPreview in the label's real colours, identical to the image sent to the label\nCopy and scale designs to other screen sizes, version history, design library\nAround 50 ready-made templates\nSector packs: grocery, butcher/deli, bakery, pharmacy, hotel, restaurant/cafe, office, clothing, electronics, DIY store, warehouse"
+      }
+    },
+    {
+      "title": {
+        "tr": "Etiket yönetimi",
+        "en": "Label management"
+      },
+      "items": {
+        "tr": "Etiket durumları: güncel, bekliyor, güncelleniyor, hata, çevrimdışı, düşük pil, eşleşmemiş, kayıp\nSeri numarasını barkod okuyucu veya telefon kamerasıyla okutarak etiket ekleme; Excel/CSV ile toplu ekleme\nKomutlar: etiketi bul, sayfa değiştir, yenile, ping, uyut/uyandır, ekranı temizle, LED (modele bağlı)\nModele göre 8 sayfaya kadar çok sayfalı görüntü ve otomatik ilk sayfaya dönüş\nBüyük ekranlarda tek etikette 12 ürüne kadar\nKalıcı güncelleme kuyruğu: otomatik yeniden deneme, ilerleme takibi ve iptal\nGaranti/RMA değişim sihirbazı ve eşleştirme geçmişi",
+        "en": "Label states: current, waiting, updating, error, offline, low battery, unpaired, lost\nAdd labels by scanning the serial number with a barcode scanner or phone camera; bulk add via Excel/CSV\nCommands: find label, change page, refresh, ping, sleep/wake, clear screen, LED (model-dependent)\nMulti-page displays with up to 8 pages depending on the model, with automatic return to the first page\nUp to 12 products on a single label on large screens\nPersistent update queue with automatic retries, progress tracking and cancellation\nWarranty/RMA replacement wizard and pairing history"
+      }
+    },
+    {
+      "title": {
+        "tr": "Gateway ve altyapı",
+        "en": "Gateway and infrastructure"
+      },
+      "items": {
+        "tr": "Sunucuya giden şifreli WebSocket (TLS) bağlantısı; port açmaya gerek yok\nErişim noktası üzerinden telefonla Wi-Fi kurulumu, gizli anahtarla kimlik doğrulama\nCanlı gateway durumu: Wi-Fi, işlemci, bellek, sıcaklık; uzaktan log ve tanılama\nİmzalı (ECDSA P-256) uzaktan yazılım güncellemesi; %5, %25, %50, %100 kademeli dağıtım\nGüncellemeyi duraklatma ve geri alma; hata oranı yükselirse otomatik durdurma\nŞube içinde gateway havuzu, yük dengeleme ve yedekleme\nMağaza krokisi üzerinde yerleşim ve kapsama halkası, saha keşif hesaplayıcı, kanal planlayıcı\nGateway değişim sihirbazı",
+        "en": "Outbound encrypted WebSocket (TLS) connection to the server; no ports to open\nWi-Fi setup from a phone via the gateway's hotspot, authentication with a secret key\nLive gateway status: Wi-Fi, CPU, memory, temperature; remote logs and diagnostics\nSigned (ECDSA P-256) over-the-air firmware updates rolled out in stages: 5%, 25%, 50%, 100%\nPause and roll back updates; automatic stop if the error rate rises\nGateway pool per branch with load balancing and failover\nPlacement on the store floor plan with coverage ring, site-survey calculator, channel planner\nGateway replacement wizard"
+      }
+    },
+    {
+      "title": {
+        "tr": "Entegrasyon ve API",
+        "en": "Integration and API"
+      },
+      "items": {
+        "tr": "Logo (Tiger/Go), Mikro ve Netsis için ERP bağlayıcıları\nERP'nin REST servisi veya mağazaya kurulan küçük bir köprü yazılımı üzerinden bağlantı\nAlan ve şube eşleştirme, deneme (dry-run) testi, çalışma geçmişi\nHerhangi bir REST/JSON kaynağından veri çekme\nPush API: istek başına 10.000 satıra kadar toplu ürün gönderimi\nYetki, şube kısıtı, istek sınırı, süre ve yenileme ayarlı API anahtarları\nExcel/CSV ile içe ve dışa aktarma",
+        "en": "ERP connectors for Logo (Tiger/Go), Mikro and Netsis\nConnection through the ERP's REST service or a small bridge application installed on site\nField and branch mapping, dry-run testing, run history\nPull data from any REST/JSON source\nPush API: bulk product endpoint accepting up to 10,000 rows per request\nAPI keys with permissions, branch restriction, rate limit, expiry and rotation\nExcel/CSV import and export"
+      }
+    },
+    {
+      "title": {
+        "tr": "Kullanıcı ve güvenlik",
+        "en": "Users and security"
+      },
+      "items": {
+        "tr": "Firma > bölge > şube > reyon/koridor/gondol/raf/sıra hiyerarşisi; isteğe bağlı bayi katmanı ve tek mağaza modu\n17 hazır rol ve özel roller\nModül ve işlem bazında yetki matrisi\nİki adımlı doğrulama (TOTP) ve IP kısıtlaması\nAktif oturum listesi\nDeğiştirilemez denetim kaydı\nFirma bazında şube, gateway ve etiket lisans limitleri",
+        "en": "Company > region > branch > aisle/corridor/gondola/shelf/row hierarchy; optional dealer layer and single-store mode\n17 ready-made roles plus custom roles\nPermission matrix by module and action\nTwo-factor authentication (TOTP) and IP restriction\nActive session list\nImmutable audit log\nPer-company licence limits for branches, gateways and labels"
+      }
+    },
+    {
+      "title": {
+        "tr": "İzleme ve bildirim",
+        "en": "Monitoring and notifications"
+      },
+      "items": {
+        "tr": "Gösterge paneli: son 24 saatlik başarı oranı, 14 günlük grafik, gateway durumu, etiket sağlığı, stok uyarıları\nŞube bazında stok, kritik stok ve stokta yok göstergeleri\nPil takibi: voltajdan yüzdeye dönüşüm, 30/90/365 günlük grafikler, 7 günlük veriden sonra ömür tahmini\nDüşük pil uyarısı\nBildirim kanalları: panel içi, e-posta (SMTP), SMS (Netgsm, İleti Merkezi), WhatsApp Business Cloud API, Telegram\nSlack ve Microsoft Teams webhook'ları, imzalı webhook'lar",
+        "en": "Dashboard: success rate for the last 24 hours, 14-day chart, gateway status, label health, stock alerts\nStock per branch with critical and out-of-stock indicators\nBattery monitoring: voltage-to-percentage conversion, 30/90/365-day charts, life estimate after 7 days of data\nLow-battery alert\nNotification channels: in-panel, e-mail (SMTP), SMS (Netgsm, İleti Merkezi), WhatsApp Business Cloud API, Telegram\nSlack and Microsoft Teams webhooks, signed webhooks"
+      }
+    }
+  ],
+  "useCases": [
+    {
+      "title": {
+        "tr": "Market ve süpermarket",
+        "en": "Grocery and supermarkets"
+      },
+      "text": {
+        "tr": "Binlerce ürünün fiyatı ERP'den gelen değişikliklerle raflarda güncellenir. Birim fiyat ve son 30 gündeki en düşük fiyat etikette kendiliğinden görünür; hafta sonu kampanyaları cuma akşamı başlayıp pazartesi sabahı biter.",
+        "en": "Prices for thousands of products are updated on the shelves from ERP changes. Unit price and the lowest price in the last 30 days appear on the label automatically; weekend promotions start on Friday evening and end on Monday morning."
+      }
+    },
+    {
+      "title": {
+        "tr": "Kasap ve şarküteri",
+        "en": "Butcher and deli"
+      },
+      "text": {
+        "tr": "Gün içinde sık değişen kilo fiyatları tezgahtaki etiketlere panelden gönderilir. Menşe, PLU/terazi kodu ve TL/KG fiyatı aynı etikette yer alır; dört renkli ekranla öne çıkan ürünler vurgulanır.",
+        "en": "Per-kilo prices that change during the day are sent from the panel to the labels on the counter. Origin, PLU/scale code and the TL/KG price share the same label; four-colour screens highlight featured items."
+      }
+    },
+    {
+      "title": {
+        "tr": "Fırın ve pastane",
+        "en": "Bakery and patisserie"
+      },
+      "text": {
+        "tr": "Vitrindeki ürünlerin fiyatı, alerjen ve besin bilgisi etikette gösterilir. Akşam saatlerinde indirimli satış, haftalık zamanlanmış bir tasarımla otomatik olarak devreye girer ve ertesi gün normal fiyata döner.",
+        "en": "Prices, allergens and nutrition information for items in the display case are shown on the label. Evening markdowns can switch on automatically with a weekly scheduled design and revert to the regular price the next day."
+      }
+    },
+    {
+      "title": {
+        "tr": "Eczane",
+        "en": "Pharmacy"
+      },
+      "text": {
+        "tr": "Dermokozmetik ve takviye ürünlerin bulunduğu dar raflarda küçük ekranlı etiketler kullanılır. Fiyat ve kampanyalar merkezden yönetilir, son kullanma tarihi ve lot numarası ürün kartında tutulur.",
+        "en": "Small-screen labels suit the narrow shelves of skincare and supplement products. Prices and promotions are managed centrally, and expiry date and lot number are kept on the product record."
+      }
+    },
+    {
+      "title": {
+        "tr": "Elektronik ve beyaz eşya",
+        "en": "Electronics and home appliances"
+      },
+      "text": {
+        "tr": "Büyük ekranlı etiketlerde fiyatın yanında taksit seçenekleri, garanti süresi ve teknik özellikler gösterilir. Çok sayfalı görüntüyle ek bilgiler etiketin diğer sayfalarına yerleştirilir; döviz bazlı fiyatlar TCMB kuruyla otomatik güncellenir.",
+        "en": "Large-screen labels show installment options, warranty period and technical details next to the price. Extra information can go on additional pages of a multi-page label; foreign-currency prices are updated automatically with the TCMB rate."
+      }
+    },
+    {
+      "title": {
+        "tr": "Giyim",
+        "en": "Clothing"
+      },
+      "text": {
+        "tr": "Sezon sonu indirimleri ürün grubu veya şube bazında tek seferde etiketlere yansır. Eski ve yeni fiyat aynı etikette gösterilir, kampanya bitince etiketler normal fiyata döner.",
+        "en": "End-of-season markdowns reach the labels in one step by product group or branch. Old and new prices are shown on the same label, and labels revert to the regular price when the promotion ends."
+      }
+    },
+    {
+      "title": {
+        "tr": "Yapı market",
+        "en": "DIY and hardware stores"
+      },
+      "text": {
+        "tr": "Geniş ürün yelpazesi ve sık fiyat güncellemeleri etiket işçiliğini artırır. Etiketlerin reyon, gondol ve raf konumu panelde tutulur; \"etiketi bul\" komutuyla aranan etiket mağazada kolayca bulunur (LED modele bağlıdır).",
+        "en": "A wide product range and frequent price updates make manual relabelling costly. Each label's aisle, gondola and shelf position is kept in the panel, and the \"find label\" command helps locate a label in the store (LED is model-dependent)."
+      }
+    },
+    {
+      "title": {
+        "tr": "Otel ve ofis",
+        "en": "Hotels and offices"
+      },
+      "text": {
+        "tr": "Toplantı odası kapılarında oda adı ve panelden girilen kullanım bilgisi, personel kartlarında isim ve unvan, açık büfede yemek adı ve alerjen bilgisi gösterilir. Haftalık zamanlanmış tasarımlarla kahvaltı ve akşam yemeği kartları saatinde değişir.",
+        "en": "Meeting-room doors show the room name and usage details entered in the panel, staff badges show name and title, and buffet cards show dish names and allergens. With weekly scheduled designs, breakfast and dinner cards change on time."
+      }
+    }
+  ],
+  "integrations": [
+    {
+      "title": {
+        "tr": "Logo, Mikro ve Netsis",
+        "en": "Logo, Mikro and Netsis"
+      },
+      "text": {
+        "tr": "Logo (Tiger/Go), Mikro ve Netsis için hazır bağlayıcılar vardır. Bağlantı, ERP'nin REST servisi ya da mağazaya veya merkeze kurulan küçük bir köprü yazılımı üzerinden kurulur. Alan ve şube eşleştirmesi panelden yapılır; canlıya almadan önce deneme (dry-run) testi çalıştırılabilir ve her çalışmanın geçmişi tutulur.",
+        "en": "Ready connectors are available for Logo (Tiger/Go), Mikro and Netsis. The connection is made through the ERP's REST service or a small bridge application installed at the store or head office. Field and branch mapping is configured in the panel; a dry-run test can be run before going live, and a history of every run is kept."
+      }
+    },
+    {
+      "title": {
+        "tr": "REST/JSON veri çekme",
+        "en": "REST/JSON pull"
+      },
+      "text": {
+        "tr": "Listede olmayan bir sistem kullanıyorsanız, ürün ve fiyat verisini REST/JSON veren herhangi bir kaynaktan düzenli olarak çekebilirsiniz.",
+        "en": "If you use a system that is not listed, product and price data can be pulled regularly from any source that provides REST/JSON."
+      }
+    },
+    {
+      "title": {
+        "tr": "Push API",
+        "en": "Push API"
+      },
+      "text": {
+        "tr": "Kendi yazılımınız değişiklikleri doğrudan Lumo Paper'a gönderebilir. Toplu ürün servisi istek başına 10.000 satıra kadar kabul eder. API anahtarları yetki, şube kısıtı, istek sınırı ve son kullanma tarihiyle tanımlanır, gerektiğinde yenilenir.",
+        "en": "Your own software can send changes directly to Lumo Paper. The bulk product endpoint accepts up to 10,000 rows per request. API keys are issued with permissions, branch restriction, rate limit and expiry date, and can be rotated when needed."
+      }
+    },
+    {
+      "title": {
+        "tr": "Excel ve CSV",
+        "en": "Excel and CSV"
+      },
+      "text": {
+        "tr": "Entegrasyon kurmadan da başlayabilirsiniz. Excel içe aktarma, yaygın ERP sütun adlarını tanır; fiyat listeleri Excel, CSV ve PDF olarak dışa aktarılır.",
+        "en": "You can also start without an integration. Excel import recognises common ERP column names; price lists can be exported to Excel, CSV and PDF."
+      }
+    },
+    {
+      "title": {
+        "tr": "Bildirim kanalları",
+        "en": "Notification channels"
+      },
+      "text": {
+        "tr": "Uyarılar panel içinde, e-posta (SMTP), SMS (Netgsm, İleti Merkezi), WhatsApp Business Cloud API, Telegram, Slack veya Microsoft Teams üzerinden iletilir. İmzalı webhook'larla kendi sistemlerinize de bildirim gönderebilirsiniz.",
+        "en": "Alerts are delivered in the panel, by e-mail (SMTP), SMS (Netgsm, İleti Merkezi), WhatsApp Business Cloud API, Telegram, Slack or Microsoft Teams. Signed webhooks let you send notifications to your own systems as well."
+      }
+    }
+  ],
+  "modelsTitle": {
+    "tr": "Etiket modelleri",
+    "en": "Label models"
+  },
+  "models": [
+    {
+      "slug": "lumo-paper-154",
+      "visible": true,
+      "name": "Lumo Paper 1.54\"",
+      "size": "1.54\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "Kare formatlı en küçük modelimiz. Kozmetik, eczane ve küçük ambalajlı ürünlerin bulunduğu dar raflarda ürün adı, fiyat ve kısa bir bilgi için uygundur.",
+        "en": "Our smallest, square-format model. Suited to narrow shelves with cosmetics, pharmacy items and small packaged goods, showing product name, price and a short note."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "1.54\"",
+            "en": "1.54\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "200×200 piksel",
+            "en": "200×200 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz veya siyah/beyaz/kırmızı/sarı",
+            "en": "Black/white or black/white/red/yellow"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "lumo-paper-213",
+      "visible": true,
+      "name": "Lumo Paper 2.13\"",
+      "size": "2.13\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "Standart raf etiketi boyutu. Market raflarında ürün adı, fiyat, birim fiyat ve barkodu tek etikette gösterir.",
+        "en": "The standard shelf-label size. On supermarket shelves it shows product name, price, unit price and barcode on a single label."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "2.13\"",
+            "en": "2.13\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "250×122 piksel",
+            "en": "250×122 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz veya siyah/beyaz/kırmızı",
+            "en": "Black/white or black/white/red"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "lumo-paper-29",
+      "visible": true,
+      "name": "Lumo Paper 2.9\"",
+      "size": "2.9\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "Standart etiketten daha geniş bir alan sunar. İndirim öncesi fiyat, kampanya ibaresi, menşe ve birim fiyat gibi ek bilgilere yer açar.",
+        "en": "Offers more space than the standard label, leaving room for extra details such as the pre-discount price, a campaign badge, origin and unit price."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "2.9\"",
+            "en": "2.9\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "296×128 piksel",
+            "en": "296×128 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz, siyah/beyaz/kırmızı veya siyah/beyaz/sarı",
+            "en": "Black/white, black/white/red or black/white/yellow"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "lumo-paper-42",
+      "visible": true,
+      "name": "Lumo Paper 4.2\"",
+      "size": "4.2\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "Kasap, şarküteri ve elektronik reyonları gibi daha fazla bilgi gereken noktalar için orta boy ekran. Taksit, garanti veya alerjen bilgisi fiyatla birlikte okunaklı biçimde gösterilebilir.",
+        "en": "A mid-size screen for spots that need more information, such as butcher, deli and electronics departments. Installments, warranty or allergen information can be shown legibly alongside the price."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "4.2\"",
+            "en": "4.2\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "400×300 piksel",
+            "en": "400×300 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz veya siyah/beyaz/kırmızı",
+            "en": "Black/white or black/white/red"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "lumo-paper-583",
+      "visible": true,
+      "name": "Lumo Paper 5.83\"",
+      "size": "5.83\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "Dört renkli, dikey veya yatay kullanılabilen büyük ekran. Tezgah ve vitrin tabelaları, çok ürünlü fiyat listeleri, menü kartları ve toplantı odası kapı tabelaları için uygundur.",
+        "en": "A large four-colour screen that can be used in portrait or landscape. Suited to counter and display-case signs, multi-product price lists, menu cards and meeting-room door signs."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "5.83\"",
+            "en": "5.83\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "648×480 piksel",
+            "en": "648×480 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz/kırmızı/sarı (4 renk)",
+            "en": "Black/white/red/yellow (4 colours)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yön",
+            "en": "Orientation"
+          },
+          "value": {
+            "tr": "Dikey veya yatay",
+            "en": "Portrait or landscape"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "Hızlı yenileme yaklaşık 12 sn, tam yenileme yaklaşık 20 sn (panel üreticisinin veri sayfası değerleri)",
+            "en": "Fast refresh approx. 12 s, full refresh approx. 20 s (panel manufacturer datasheet values)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "Sahada aktif olarak kullanılan modeldir.",
+        "en": "This is the model currently in use in the field."
+      }
+    },
+    {
+      "slug": "lumo-paper-75",
+      "visible": true,
+      "name": "Lumo Paper 7.5\"",
+      "size": "7.5\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "Reyon başlıkları, kategori tabelaları, kampanya alanları ve kapı tabelaları gibi uzaktan okunması gereken yerler için geniş ekran.",
+        "en": "A wide screen for places that need to be read from a distance, such as aisle headers, category signs, promotion areas and door signs."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "7.5\"",
+            "en": "7.5\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "800×480 piksel",
+            "en": "800×480 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz veya siyah/beyaz/kırmızı",
+            "en": "Black/white or black/white/red"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "lumo-paper-102",
+      "visible": true,
+      "name": "Lumo Paper 10.2\"",
+      "size": "10.2\"",
+      "code": "",
+      "image": "",
+      "summary": {
+        "tr": "En büyük modelimiz; dikey veya yatay kullanılabilir. Toplantı odası tabelaları, yönlendirme panoları ve çok satırlı ürün listeleri için uygundur.",
+        "en": "Our largest model, usable in portrait or landscape. Suited to meeting-room signs, directory boards and multi-line product lists."
+      },
+      "specs": [
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran boyutu",
+            "en": "Screen size"
+          },
+          "value": {
+            "tr": "10.2\"",
+            "en": "10.2\""
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Çözünürlük",
+            "en": "Resolution"
+          },
+          "value": {
+            "tr": "960×640 piksel",
+            "en": "960×640 pixels"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran renkleri",
+            "en": "Display colours"
+          },
+          "value": {
+            "tr": "Siyah/beyaz",
+            "en": "Black/white"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Ekran teknolojisi",
+            "en": "Display technology"
+          },
+          "value": {
+            "tr": "E-paper (e-ink)",
+            "en": "E-paper (e-ink)"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yön",
+            "en": "Orientation"
+          },
+          "value": {
+            "tr": "Dikey veya yatay",
+            "en": "Portrait or landscape"
+          }
+        },
+        {
+          "group": {
+            "tr": "Ekran",
+            "en": "Display"
+          },
+          "label": {
+            "tr": "Yenileme süresi",
+            "en": "Refresh time"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil tipi",
+            "en": "Battery type"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil ömrü",
+            "en": "Battery life"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Pil",
+            "en": "Battery"
+          },
+          "label": {
+            "tr": "Pil takibi",
+            "en": "Battery monitoring"
+          },
+          "value": {
+            "tr": "Panelden voltaj ve yüzde takibi, düşük pil uyarısı",
+            "en": "Voltage and percentage monitoring in the panel, low-battery alert"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Frekans bandı",
+            "en": "Frequency band"
+          },
+          "value": {
+            "tr": "2.4 GHz",
+            "en": "2.4 GHz"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Protokol",
+            "en": "Protocol"
+          },
+          "value": {
+            "tr": "Tescilli radyo protokolü, onaylı iletim",
+            "en": "Proprietary radio protocol, acknowledged transmission"
+          }
+        },
+        {
+          "group": {
+            "tr": "Haberleşme",
+            "en": "Communication"
+          },
+          "label": {
+            "tr": "Menzil",
+            "en": "Range"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "LED",
+            "en": "LED"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        },
+        {
+          "group": {
+            "tr": "Fiziksel",
+            "en": "Physical"
+          },
+          "label": {
+            "tr": "Çalışma sıcaklığı",
+            "en": "Operating temperature"
+          },
+          "value": {
+            "tr": "",
+            "en": ""
+          }
+        }
+      ],
+      "notes": {
+        "tr": "",
+        "en": ""
+      }
+    }
+  ],
+  "specs": [
+    {
+      "group": {
+        "tr": "Radyo",
+        "en": "Radio"
+      },
+      "label": {
+        "tr": "Frekans bandı",
+        "en": "Frequency band"
+      },
+      "value": {
+        "tr": "2.4 GHz",
+        "en": "2.4 GHz"
+      }
+    },
+    {
+      "group": {
+        "tr": "Radyo",
+        "en": "Radio"
+      },
+      "label": {
+        "tr": "Protokol",
+        "en": "Protocol"
+      },
+      "value": {
+        "tr": "Tescilli radyo protokolü (Nordic Enhanced ShockBurst), 250 kbps, onaylı iletim ve otomatik yeniden deneme",
+        "en": "Proprietary radio protocol (Nordic Enhanced ShockBurst), 250 kbps, acknowledged transmission with automatic retries"
+      }
+    },
+    {
+      "group": {
+        "tr": "Gateway",
+        "en": "Gateway"
+      },
+      "label": {
+        "tr": "Donanım",
+        "en": "Hardware"
+      },
+      "value": {
+        "tr": "Kendi tasarımımız, ESP32 + nRF24L01+",
+        "en": "In-house design, ESP32 + nRF24L01+"
+      }
+    },
+    {
+      "group": {
+        "tr": "Gateway",
+        "en": "Gateway"
+      },
+      "label": {
+        "tr": "Mağaza ağı bağlantısı",
+        "en": "Store network connection"
+      },
+      "value": {
+        "tr": "Wi-Fi; erişim noktası üzerinden telefonla kurulum",
+        "en": "Wi-Fi; setup from a phone via the gateway's hotspot"
+      }
+    },
+    {
+      "group": {
+        "tr": "Gateway",
+        "en": "Gateway"
+      },
+      "label": {
+        "tr": "Sunucu bağlantısı",
+        "en": "Server connection"
+      },
+      "value": {
+        "tr": "Giden şifreli WebSocket (TLS/wss), port açmaya gerek yok; gizli anahtarla kimlik doğrulama",
+        "en": "Outbound encrypted WebSocket (TLS/wss), no ports to open; authentication with a secret key"
+      }
+    },
+    {
+      "group": {
+        "tr": "Gateway",
+        "en": "Gateway"
+      },
+      "label": {
+        "tr": "Yazılım güncelleme",
+        "en": "Firmware updates"
+      },
+      "value": {
+        "tr": "İmzalı (ECDSA P-256) uzaktan güncelleme; %5/%25/%50/%100 kademeli dağıtım, duraklatma, geri alma, hata oranında otomatik durdurma",
+        "en": "Signed (ECDSA P-256) over-the-air updates; staged 5/25/50/100% rollout, pause, rollback, automatic stop on high error rate"
+      }
+    },
+    {
+      "group": {
+        "tr": "Gateway",
+        "en": "Gateway"
+      },
+      "label": {
+        "tr": "Yedeklilik",
+        "en": "Redundancy"
+      },
+      "value": {
+        "tr": "Şube gateway havuzu, yük dengeleme ve yedekleme",
+        "en": "Branch gateway pool with load balancing and failover"
+      }
+    },
+    {
+      "group": {
+        "tr": "Yazılım",
+        "en": "Software"
+      },
+      "label": {
+        "tr": "Panel erişimi",
+        "en": "Panel access"
+      },
+      "value": {
+        "tr": "Web tarayıcı, telefona uyumlu; Türkçe arayüz",
+        "en": "Web browser, phone-friendly; Turkish-language interface"
+      }
+    },
+    {
+      "group": {
+        "tr": "Yazılım",
+        "en": "Software"
+      },
+      "label": {
+        "tr": "Desteklenen ekran modelleri",
+        "en": "Supported screen models"
+      },
+      "value": {
+        "tr": "7 model, 1.54\" ile 10.2\" arası",
+        "en": "7 models, from 1.54\" to 10.2\""
+      }
+    },
+    {
+      "group": {
+        "tr": "Yazılım",
+        "en": "Software"
+      },
+      "label": {
+        "tr": "Etiket başına sayfa",
+        "en": "Pages per label"
+      },
+      "value": {
+        "tr": "Modele göre 8 sayfaya kadar",
+        "en": "Up to 8, depending on the model"
+      }
+    },
+    {
+      "group": {
+        "tr": "Yazılım",
+        "en": "Software"
+      },
+      "label": {
+        "tr": "Etiket başına ürün",
+        "en": "Products per label"
+      },
+      "value": {
+        "tr": "Büyük ekranlarda 12 ürüne kadar",
+        "en": "Up to 12 on large screens"
+      }
+    },
+    {
+      "group": {
+        "tr": "Yazılım",
+        "en": "Software"
+      },
+      "label": {
+        "tr": "Hazır şablon",
+        "en": "Ready-made templates"
+      },
+      "value": {
+        "tr": "Yaklaşık 50 şablon ve sektör paketleri",
+        "en": "Around 50 templates plus sector packs"
+      }
+    },
+    {
+      "group": {
+        "tr": "Güvenlik",
+        "en": "Security"
+      },
+      "label": {
+        "tr": "Kullanıcı güvenliği",
+        "en": "User security"
+      },
+      "value": {
+        "tr": "17 hazır rol ve özel roller, iki adımlı doğrulama (TOTP), IP kısıtlaması, değiştirilemez denetim kaydı",
+        "en": "17 ready-made roles plus custom roles, two-factor authentication (TOTP), IP restriction, immutable audit log"
+      }
+    },
+    {
+      "group": {
+        "tr": "Entegrasyon",
+        "en": "Integration"
+      },
+      "label": {
+        "tr": "ERP bağlayıcıları",
+        "en": "ERP connectors"
+      },
+      "value": {
+        "tr": "Logo (Tiger/Go), Mikro, Netsis; ERP REST servisi veya köprü yazılımı üzerinden",
+        "en": "Logo (Tiger/Go), Mikro, Netsis; via the ERP's REST service or a bridge application"
+      }
+    },
+    {
+      "group": {
+        "tr": "Entegrasyon",
+        "en": "Integration"
+      },
+      "label": {
+        "tr": "API",
+        "en": "API"
+      },
+      "value": {
+        "tr": "Push REST API (istek başına 10.000 satıra kadar), yetkili API anahtarları; REST/JSON veri çekme",
+        "en": "Push REST API (up to 10,000 rows per request), permissioned API keys; REST/JSON pull"
+      }
+    },
+    {
+      "group": {
+        "tr": "Entegrasyon",
+        "en": "Integration"
+      },
+      "label": {
+        "tr": "Dosya",
+        "en": "Files"
+      },
+      "value": {
+        "tr": "Excel/CSV içe aktarma; Excel, CSV, PDF dışa aktarma",
+        "en": "Excel/CSV import; Excel, CSV, PDF export"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "tr": "Kurulum için mağazayı kapatmamız gerekir mi?",
+        "en": "Do we need to close the store for installation?"
+      },
+      "a": {
+        "tr": "Hayır. Gateway için bir priz ve mağazanın Wi-Fi ağı yeterlidir; Wi-Fi ayarı telefonla yapılır ve modemde port açmanız gerekmez. Etiketler seri numaraları barkod okuyucu veya telefon kamerasıyla okutularak sisteme eklenir ve ürünle eşleştirilir. Kurulum reyon reyon, mağaza açıkken yapılabilir.",
+        "en": "No. The gateway needs a power outlet and the store's Wi-Fi; Wi-Fi is set up from a phone and no ports need to be opened on the router. Labels are added by scanning their serial numbers with a barcode scanner or phone camera and are then linked to products. Installation can be done aisle by aisle while the store is open."
+      }
+    },
+    {
+      "q": {
+        "tr": "İnternet kesilirse ne olur?",
+        "en": "What happens if the internet goes down?"
+      },
+      "a": {
+        "tr": "Etiketler son gösterdikleri görüntüyü göstermeye devam eder; e-paper ekran görüntüyü korumak için güç harcamaz. Bu sırada yapılan değişiklikler sunucudaki güncelleme kuyruğunda bekler ve gateway yeniden bağlandığında otomatik olarak gönderilir. Başarısız gönderimler yeniden denenir.",
+        "en": "Labels keep showing their last image; the e-paper screen uses no power to hold it. Changes made in the meantime wait in the update queue on the server and are sent automatically once the gateway reconnects. Failed transmissions are retried."
+      }
+    },
+    {
+      "q": {
+        "tr": "ERP sistemimizle çalışır mı?",
+        "en": "Does it work with our ERP?"
+      },
+      "a": {
+        "tr": "Logo (Tiger/Go), Mikro ve Netsis için bağlayıcılarımız var; bağlantı ERP'nin REST servisi veya küçük bir köprü yazılımı üzerinden kurulur. Başka bir sistem kullanıyorsanız REST/JSON veri çekme, Push API veya Excel/CSV ile çalışabilirsiniz. Canlıya almadan önce eşleştirmeler deneme (dry-run) testiyle kontrol edilir.",
+        "en": "We have connectors for Logo (Tiger/Go), Mikro and Netsis; the connection is made through the ERP's REST service or a small bridge application. If you use another system, you can work with REST/JSON pull, the Push API or Excel/CSV. Mappings are checked with a dry-run test before going live."
+      }
+    },
+    {
+      "q": {
+        "tr": "Kaç şube yönetebiliriz?",
+        "en": "How many branches can we manage?"
+      },
+      "a": {
+        "tr": "Panel firma, bölge ve şube hiyerarşisiyle çalışır; tek mağaza için sade bir mod da vardır. Şube, gateway ve etiket sayıları firmanıza tanımlanan lisansa göre belirlenir. Fiyatlar merkezden yönetilebilir ya da şubelere belirli bir oranda serbestlik tanınabilir.",
+        "en": "The panel works with a company, region and branch hierarchy, and there is a simplified mode for a single store. The number of branches, gateways and labels is set by the licence defined for your company. Prices can be managed centrally, or branches can be given a defined margin of freedom."
+      }
+    },
+    {
+      "q": {
+        "tr": "Etiket tasarımlarını kim yapıyor?",
+        "en": "Who designs the labels?"
+      },
+      "a": {
+        "tr": "Yaklaşık 50 hazır şablon ve market, eczane, fırın, otel gibi sektörlere özel paketlerle başlayabilirsiniz. Tasarımları sürükle-bırak editörle kendi ekibiniz düzenler; önizleme, etikete gidecek görüntünün aynısını gösterir. Bir tasarımı başka ekran boyutlarına kopyalayıp ölçekleyebilirsiniz.",
+        "en": "You can start with around 50 ready-made templates and sector packs for grocery, pharmacy, bakery, hotels and more. Your own team edits designs in the drag-and-drop editor; the preview shows exactly the image that will be sent to the label. A design can be copied and scaled to other screen sizes."
+      }
+    },
+    {
+      "q": {
+        "tr": "Fiyat değişikliği etikete ne kadar sürede yansır?",
+        "en": "How quickly does a price change reach the label?"
+      },
+      "a": {
+        "tr": "Süre; kuyruktaki etiket sayısına, ekran boyutuna ve renk sayısına göre değişir. Renkli ve büyük ekranların yenilenmesi daha uzun sürer. Her güncellemenin ilerlemesi panelden izlenir; görüntüsü değişmeyen etiketlere gönderim yapılmadığı için kuyruk gereksiz yere uzamaz.",
+        "en": "It depends on the number of labels in the queue, the screen size and the number of colours. Colour and larger screens take longer to refresh. The progress of every update can be followed in the panel, and since labels whose image has not changed are not re-sent, the queue does not grow unnecessarily."
+      }
+    },
+    {
+      "q": {
+        "tr": "Piller nasıl takip ediliyor, değişim nasıl yapılıyor?",
+        "en": "How are batteries monitored and replaced?"
+      },
+      "a": {
+        "tr": "Her etiketin pil voltajı ve yüzdesi panelde 30, 90 ve 365 günlük grafiklerle izlenir; 7 günlük veri biriktikten sonra kalan ömür tahmini gösterilir. Pil azaldığında panelde ve seçtiğiniz bildirim kanallarında uyarı alırsınız. Pil değişiminin nasıl yapılacağı etiket modeline göre değişir.",
+        "en": "Each label's battery voltage and percentage are tracked in the panel with 30, 90 and 365-day charts; once 7 days of data have been collected, a remaining-life estimate is shown. When a battery runs low, you get an alert in the panel and on the notification channels you choose. How the battery is replaced depends on the label model."
+      }
+    },
+    {
+      "q": {
+        "tr": "Satın almadan önce deneyebilir miyiz?",
+        "en": "Can we try it before buying?"
+      },
+      "a": {
+        "tr": "Evet. Talep üzerine panel demosu yapıyor ve mağazanızın bir bölümünde pilot kurulum planlayabiliyoruz. Pilotun kapsamını ihtiyaçlarınıza göre birlikte belirleriz.",
+        "en": "Yes. On request, we provide a panel demo and can plan a pilot installation in part of your store. We agree on the scope of the pilot together based on your needs."
+      }
+    },
+    {
+      "q": {
+        "tr": "Verilerimiz ne kadar güvende?",
+        "en": "How secure is our data?"
+      },
+      "a": {
+        "tr": "Gateway ile sunucu arasındaki bağlantı TLS ile şifrelenir ve her gateway gizli bir anahtarla kimlik doğrular. Panelde iki adımlı doğrulama (TOTP), IP kısıtlaması, rol ve yetki matrisi ile aktif oturum listesi bulunur. Yapılan işlemler değiştirilemez bir denetim kaydında tutulur; gateway yazılım güncellemeleri imzalıdır.",
+        "en": "The connection between gateway and server is encrypted with TLS, and each gateway authenticates with a secret key. The panel offers two-factor authentication (TOTP), IP restriction, a role and permission matrix, and an active session list. Actions are recorded in an immutable audit log, and gateway firmware updates are signed."
+      }
+    },
+    {
+      "q": {
+        "tr": "Destek ve garanti koşulları nelerdir?",
+        "en": "What are the support and warranty terms?"
+      },
+      "a": {
+        "tr": "Destek ve garanti koşulları teklifimizde ayrıntılı olarak belirtilir. Arızalı bir etiketin değişimi paneldeki garanti/RMA değişim sihirbazıyla yapılır ve etiketin eşleştirme geçmişi saklanır.",
+        "en": "Support and warranty terms are set out in detail in our offer. A faulty label is replaced using the warranty/RMA replacement wizard in the panel, and the label's pairing history is kept."
+      }
+    }
+  ],
+  "downloads": [],
+  "seo": {
+    "title": {
+      "tr": "Lumo Paper | Elektronik Raf Etiketi Sistemi | Lumo Teknoloji",
+      "en": "Lumo Paper | Electronic Shelf Label System | Lumo Teknoloji"
+    },
+    "description": {
+      "tr": "E-paper raf etiketleri, mağaza gateway'i ve bulut paneliyle fiyatları raflarda kablosuz güncelleyin. Logo, Mikro, Netsis entegrasyonu, kampanya zamanlama, 1.54\" ile 10.2\" arası 7 model.",
+      "en": "Update shelf prices wirelessly with e-paper labels, an in-store gateway and a cloud panel. Logo, Mikro and Netsis integration, promotion scheduling, 7 models from 1.54\" to 10.2\"."
+    }
+  }
+}

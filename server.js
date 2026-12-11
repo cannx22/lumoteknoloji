@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const multer = require('multer');
-const { renderSite, SECTION_IDS } = require('./views/site');
+const { renderPath, allPaths, HOME_IDS } = require('./views/site');
 
 const PORT = process.env.PORT || 3090;
 const ROOT = __dirname;
@@ -55,7 +55,19 @@ function fillMissing(target, defaults) {
   }
   return target;
 }
-let content = fillMissing(readJSON(FILES.content, {}), readJSON(FILES.defaults, {}));
+let content = readJSON(FILES.content, {});
+/* v1 (tek sayfa) içeriğini yedekle; iletişim bilgileri, tema ve efektleri yeni yapıya taşı */
+if (content.version !== 2) {
+  const old = content;
+  if (Object.keys(old).length) writeJSON(path.join(DATA_DIR, 'content.v1.json'), old);
+  content = readJSON(FILES.defaults, {});
+  if (old.site) for (const k of ['email', 'phone', 'logo', 'favicon', 'linkedin', 'instagram', 'github']) if (old.site[k]) content.site[k] = old.site[k];
+  if (old.theme) Object.assign(content.theme, old.theme);
+  if (old.effects) Object.assign(content.effects, old.effects);
+  writeJSON(FILES.content, content);
+  if (Object.keys(old).length) console.log('  Eski içerik content.v1.json olarak yedeklendi, çok sayfalı yapıya geçildi.');
+}
+content = fillMissing(content, readJSON(FILES.defaults, {}));
 
 /* ---------- oturum ---------- */
 const sessions = new Map();
@@ -98,7 +110,13 @@ app.use((req, res, next) => {
   next();
 });
 app.get('/health', (req, res) => res.json({ ok: true }));
-app.get('/', (req, res) => res.type('html').send(renderSite(content)));
+const origin = (req) => (process.env.SITE_URL ? process.env.SITE_URL.replace(/\/$/, '') : `${req.protocol}://${req.get('host')}`);
+app.get('/robots.txt', (req, res) => res.type('text').send(`User-agent: *\nDisallow: /admin\nDisallow: /api/\nSitemap: ${origin(req)}/sitemap.xml\n`));
+app.get('/sitemap.xml', (req, res) => {
+  const o = origin(req);
+  const urls = allPaths(content).map((p) => `<url><loc>${o}${encodeURI(decodeURI(p))}</loc></url>`).join('');
+  res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
+});
 /* yüklenen SVG'ler içinde betik çalışmasın */
 app.use('/uploads', (req, res, next) => {
   if (/\.svg$/i.test(req.path)) res.setHeader('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; sandbox");
@@ -116,6 +134,7 @@ app.post('/api/contact', (req, res) => {
   if (rateLimit('c:' + req.ip, 5, 10 * 60 * 1000)) return res.status(429).json({ error: 'Çok fazla deneme. Lütfen biraz sonra tekrar deneyin.' });
   const b = req.body || {};
   if (b.website) return res.json({ ok: true }); // bot tuzağı
+  const en = b.lang === 'en';
   const clip = (v, n) => String(v || '').trim().slice(0, n);
   const msg = {
     id: crypto.randomUUID(),
@@ -129,8 +148,10 @@ app.post('/api/contact', (req, res) => {
     message: clip(b.message, 5000),
   };
   if (!msg.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(msg.email) || !msg.message) {
-    return res.status(400).json({ error: 'Lütfen ad, geçerli bir e-posta ve mesaj alanlarını doldurun.' });
+    return res.status(400).json({ error: en ? 'Please fill in your name, a valid e-mail and your message.' : 'Lütfen ad, geçerli bir e-posta ve mesaj alanlarını doldurun.' });
   }
+  if (!b.consent) return res.status(400).json({ error: en ? 'Please confirm that you have read the privacy notice.' : 'Lütfen KVKK aydınlatma metnini okuduğunuzu onaylayın.' });
+  msg.lang = en ? 'en' : 'tr';
   const list = readJSON(FILES.messages, []);
   list.unshift(msg);
   writeJSON(FILES.messages, list.slice(0, 2000));
@@ -170,7 +191,8 @@ app.post('/api/admin/password', requireAuth, (req, res) => {
 /* admin: içerik */
 app.get('/api/admin/content', requireAuth, (req, res) => res.json(content));
 app.get('/api/admin/defaults', requireAuth, (req, res) => res.json(readJSON(FILES.defaults, {})));
-const validContent = (b) => b && typeof b === 'object' && !Array.isArray(b) && b.site && b.seo && b.theme && b.footer;
+const validContent = (b) => b && typeof b === 'object' && !Array.isArray(b) && b.version === 2 && b.site && b.seo && b.theme && b.footer && b.home
+  && ['services', 'products', 'projects', 'posts', 'nav'].every((k) => Array.isArray(b[k]));
 app.put('/api/admin/content', requireAuth, (req, res) => {
   if (!validContent(req.body)) return res.status(400).json({ error: 'Geçersiz içerik.' });
   content = fillMissing(req.body, readJSON(FILES.defaults, {}));
@@ -180,12 +202,14 @@ app.put('/api/admin/content', requireAuth, (req, res) => {
 app.post('/api/admin/preview', requireAuth, (req, res) => {
   if (!validContent(req.body)) return res.status(400).send('Geçersiz içerik');
   try {
-    res.type('html').send(renderSite(fillMissing(req.body, readJSON(FILES.defaults, {})), { preview: true }));
+    const p = String(req.query.path || '/');
+    const r = renderPath(fillMissing(req.body, readJSON(FILES.defaults, {})), p.startsWith('/') ? p : '/', { preview: true, query: {} });
+    res.type('html').send(r.html);
   } catch (e) {
     res.status(400).send('Önizleme oluşturulamadı: ' + e.message);
   }
 });
-app.get('/api/admin/sections', requireAuth, (req, res) => res.json(SECTION_IDS));
+app.get('/api/admin/sections', requireAuth, (req, res) => res.json(HOME_IDS));
 
 /* admin: medya */
 const ALLOWED = { 'image/jpeg': '.jpg', 'image/png': '.png', 'image/webp': '.webp', 'image/avif': '.avif', 'image/gif': '.gif', 'image/svg+xml': '.svg', 'image/x-icon': '.ico', 'image/vnd.microsoft.icon': '.ico' };
@@ -241,7 +265,14 @@ app.delete('/api/admin/messages/:id', requireAuth, (req, res) => {
   res.json({ ok: true });
 });
 
-app.use((req, res) => res.status(404).type('html').send('<!doctype html><meta charset="utf-8"><title>404</title><p style="font-family:sans-serif;padding:40px">Sayfa bulunamadı. <a href="/">Ana sayfaya dön</a></p>'));
+/* site sayfaları (TR: /hizmetler..., EN: /en/services...) */
+app.use('/api', (req, res) => res.status(404).json({ error: 'Bulunamadı' }));
+app.get('*', (req, res) => {
+  if (req.path.length > 1 && req.path.endsWith('/')) return res.redirect(301, req.path.replace(/\/+$/, '') + req.url.slice(req.path.length));
+  const r = renderPath(content, req.path, { origin: origin(req), query: req.query });
+  res.status(r.status).type('html').send(r.html);
+});
+app.use((req, res) => res.status(404).json({ error: 'Bulunamadı' }));
 
 app.listen(PORT, () => {
   console.log(`Lumo Teknoloji  →  http://localhost:${PORT}`);

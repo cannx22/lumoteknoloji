@@ -24,6 +24,7 @@ Admin panelinden yapılan değişiklikler, şifre, gelen mesajlar ve yüklenen g
 | --- | --- |
 | `ADMIN_USER` | `admin` (veya istediğiniz kullanıcı adı) |
 | `ADMIN_PASSWORD` | güçlü bir şifre |
+| `SITE_URL` | (isteğe bağlı) sitenin tam adresi, ör. `https://lumoteknoloji.com`. Kendi alan adınıza geçince güncelleyin; site haritası ve Google için kullanılır. |
 
 Bu değerler yalnızca **ilk** açılışta kullanılır. Sonrasında şifreyi admin panelinde **Hesap** sayfasından değiştirin. Değişkenleri vermezseniz varsayılan giriş `admin` / `lumo2026` olur; bu durumda şifreyi hemen değiştirin.
 

@@ -1,0 +1,463 @@
+{
+  "posts": [
+    {
+      "slug": "elektronik-raf-etiketi-nedir",
+      "visible": true,
+      "date": "2026-12-01",
+      "image": "",
+      "author": {
+        "tr": "Lumo Teknoloji",
+        "en": "Lumo Teknoloji"
+      },
+      "category": {
+        "tr": "Ürün",
+        "en": "Product"
+      },
+      "title": {
+        "tr": "Elektronik raf etiketi nedir, nasıl çalışır?",
+        "en": "What is an electronic shelf label and how does it work?"
+      },
+      "excerpt": {
+        "tr": "Elektronik raf etiketleri fiyat değişikliğini kâğıttan alıp yazılıma taşır. Bir ESL sisteminin nasıl çalıştığını, nerede fayda sağladığını ve seçerken nelere bakmak gerektiğini özetledik.",
+        "en": "Electronic shelf labels move price changes from paper to software. Here is how an ESL system works, where it pays off and what to check when choosing one."
+      },
+      "body": {
+        "tr": "Mağazada fiyat değişikliği, çoğu işletme için hâlâ kâğıt, yazıcı ve el emeğiyle yürüyen bir iştir. Merkezde fiyat güncellenir, liste şubeye gönderilir, etiketler basılır ve personel rafları tek tek dolaşarak eski etiketleri değiştirir. Bu süreçte gecikmeler, unutulan etiketler ve kasada raftakinden farklı çıkan fiyatlar neredeyse kaçınılmazdır. Elektronik raf etiketi (ESL, Electronic Shelf Label) bu işi kâğıttan alıp yazılıma taşır.\n\n## Elektronik raf etiketi nedir?\n\nElektronik raf etiketi, raf kenarına takılan ve ürünün fiyatını, adını ve diğer bilgilerini gösteren küçük bir ekrandır. Bugün yaygın olarak kullanılan modellerde e-kâğıt (e-paper) ekran bulunur. E-kâğıt, görüntüyü ekranda tutmak için enerji harcamaz; yalnızca içerik değiştiğinde güç çeker. Bu sayede etiketler pille uzun süre çalışabilir ve gün ışığında kâğıda yakın bir okunabilirlik sunar.\n\nEtiketler genellikle siyah-beyaz, siyah-beyaz-kırmızı veya siyah-beyaz-sarı renk seçenekleriyle gelir. Ekran boyutları, küçük raf etiketlerinden (1,5 inç civarı) daha büyük bilgi ekranlarına (10 inç ve üzeri) kadar değişir. Küçük boyutlar standart raf etiketi olarak, büyük boyutlar ise reyon başı, kampanya alanı veya depo lokasyonu gibi daha fazla bilgi gerektiren yerlerde kullanılır.\n\n## Bir ESL sistemi nasıl çalışır?\n\nBir ESL sistemi yalnızca etiketlerden oluşmaz. Tipik bir kurulumda dört katman bulunur:\n\n- **Etiketler:** Raflarda duran ve görüntüyü kablosuz olarak alan e-kâğıt ekranlar.\n- **Ağ geçidi (gateway):** Mağazaya yerleştirilen, etiketlerle radyo üzerinden haberleşen ve internete bağlanan cihaz. Tek bir ağ geçidi, kapsama alanı içindeki çok sayıda etiketi yönetebilir.\n- **Yönetim yazılımı:** Ürünlerin, fiyatların, etiket tasarımlarının ve kampanyaların yönetildiği panel. Genellikle bulutta çalışır ve tarayıcıdan erişilir.\n- **ERP veya stok sistemi entegrasyonu:** Fiyatın asıl kaynağı olan sistemle kurulan bağlantı.\n\nİşleyiş şöyledir: Fiyat ERP'de değiştiğinde yönetim yazılımı bu değişikliği alır, ilgili ürünün etiket görüntüsünü seçilen şablona göre oluşturur ve ağ geçidi üzerinden etikete gönderir. Etiket yeni görüntüyü ekrana basar ve başarılı olduğunu bildirir. Böylece merkezde yapılan bir değişiklik, personelin rafa gitmesine gerek kalmadan kısa sürede şubedeki etikete yansır.\n\n## Nerede fayda sağlar?\n\nESL'nin getirisi, fiyat değişikliğinin sıklığı ve etiket sayısıyla doğrudan ilişkilidir. En belirgin faydalar şunlardır:\n\n- **Raf ile kasa arasındaki fiyat tutarlılığı:** Etiket ve kasa aynı veriden beslendiği için fark çıkma ihtimali azalır. Bu, hem müşteri güveni hem de mevzuata uyum açısından önemlidir.\n- **Personel zamanı:** Etiket basma ve değiştirme işi büyük ölçüde ortadan kalkar; personel müşteriye ve raf düzenine daha fazla zaman ayırabilir.\n- **Kampanya hızı:** İndirimler belirli bir saatte başlatılıp aynı şekilde bitirilebilir.\n- **Kâğıt ve sarf malzemesi:** Sürekli basılan etiketlerin ve yazıcı sarflarının maliyeti azalır.\n\nSüpermarketler, elektronik ve yapı market mağazaları, eczaneler ve fiyatların sık değiştiği her perakende ortamı ESL için doğal adaylardır. Depo ve üretim alanlarında da raf ve lokasyon etiketi olarak kullanılabilir.\n\n## Seçerken nelere dikkat edilmeli?\n\nESL seçimi yalnızca etiket birim fiyatına bakılarak yapılırsa ileride sürprizlerle karşılaşmak mümkündür. Değerlendirilmesi gereken başlıklar:\n\n- **Ekran boyutları ve renkler:** Ürün yelpazenize uygun boyutlar var mı? Kampanyalar için kırmızı veya sarı renk gerekiyor mu?\n- **Entegrasyon:** Kullandığınız ERP veya stok programıyla nasıl bağlanıyor? REST API, yerel köprü yazılımı, dosya aktarımı gibi seçenekler var mı? Excel ile toplu içe aktarma yapılabiliyor mu?\n- **Ağ geçidi altyapısı:** Mağaza başına kaç ağ geçidi gerekiyor? Kablolu veya Wi-Fi bağlantı seçeneği var mı? İnternet bağlantısı koptuğunda etiketler ve bekleyen güncellemeler ne oluyor?\n- **Yönetim özellikleri:** Etiket şablonlarını kendiniz tasarlayabiliyor musunuz? Çoklu şube, kullanıcı yetkileri, kampanya planlama, etiket durumu ve pil takibi sunuluyor mu?\n- **Destek ve yerellik:** Kurulum, eğitim ve arıza durumunda kime ulaşacaksınız? Arayüz Türkçe mi? Yeni etiket ve yedek parça temini ne kadar sürüyor?\n\nTüm mağazaya geçmeden önce küçük bir pilot uygulama yapmak, bu soruların yanıtını sahada görmenin en sağlıklı yoludur. Pilot sırasında radyo kapsamı, güncelleme süreleri ve ERP ile veri akışı gerçek koşullarda gözlemlenebilir.\n\n## Lumo Paper hakkında kısa bir not\n\nLumo Teknoloji olarak kendi ESL sistemimiz Lumo Paper'ı geliştirdik. Sistem; 1,54 inçten 10,2 inçe kadar e-kâğıt etiketlerden, etiketlerle kendine özgü bir 2,4 GHz radyo protokolüyle haberleşen ve Wi-Fi ile internete bağlanan kendi ağ geçidimizden ve bulut tabanlı bir yönetim panelinden oluşur. Panelde ürün ve fiyat yönetimi, kampanyalar, etiket tasarımcısı, Excel ile içe aktarma, dış sistemler için bir push API ve Logo, Mikro, Netsis için REST veya yerel köprü üzerinden ERP bağlantıları bulunur. Donanımı ve yazılımı aynı ekip geliştirdiği için ihtiyaca göre uyarlama yapabiliyoruz. Sistemin işletmenize uygun olup olmadığını birlikte değerlendirmek isterseniz bizimle iletişime geçebilirsiniz.",
+        "en": "For many retailers, changing a price in the store is still a job done with paper, printers and manual labour. The price is updated at head office, a list is sent to the branch, labels are printed and staff walk the aisles replacing old labels one by one. Delays, forgotten labels and prices that differ between the shelf and the till are almost unavoidable in this process. An electronic shelf label (ESL) moves this work from paper to software.\n\n## What is an electronic shelf label?\n\nAn electronic shelf label is a small display mounted on the shelf edge that shows a product's price, name and other information. Most models in common use today have an e-paper screen. E-paper uses no energy to keep an image on the screen; it only draws power when the content changes. This lets labels run on batteries for a long time and gives them paper-like readability in daylight.\n\nLabels usually come in black-and-white, black-white-red or black-white-yellow. Screen sizes range from small shelf labels (around 1.5 inches) to larger information displays (10 inches and above). Small sizes serve as standard shelf labels, while larger ones are used where more information is needed, such as aisle ends, promotion areas or warehouse locations.\n\n## How does an ESL system work?\n\nAn ESL system is more than the labels. A typical installation has four layers:\n\n- **Labels:** E-paper displays on the shelves that receive their images wirelessly.\n- **Gateway:** A device installed in the store that talks to the labels over radio and connects to the internet. A single gateway can manage a large number of labels within its coverage area.\n- **Management software:** The panel where products, prices, label designs and promotions are managed. It usually runs in the cloud and is accessed from a browser.\n- **ERP or inventory integration:** The connection to the system that is the real source of prices.\n\nThe flow is as follows: when a price changes in the ERP, the management software picks up the change, renders the product's label image using the selected template and sends it to the label through the gateway. The label draws the new image and reports back that the update succeeded. A change made at head office therefore reaches the shelf in the branch within a short time, without anyone having to walk to the shelf.\n\n## Where does it pay off?\n\nThe return on ESL is directly related to how often prices change and how many labels there are. The clearest benefits are:\n\n- **Price consistency between shelf and till:** Because the label and the till are fed from the same data, mismatches become less likely. This matters both for customer trust and for regulatory compliance.\n- **Staff time:** Printing and replacing labels largely disappears, so staff can spend more time on customers and shelf upkeep.\n- **Faster promotions:** Discounts can start and end at a set time.\n- **Paper and consumables:** The cost of constantly printed labels and printer supplies goes down.\n\nSupermarkets, electronics and DIY stores, pharmacies and any retail environment with frequent price changes are natural candidates for ESL. The same labels can also be used as shelf and location labels in warehouses and production areas.\n\n## What to check when choosing one\n\nIf an ESL system is chosen only on the unit price of a label, surprises may follow later. Points worth evaluating:\n\n- **Screen sizes and colours:** Are there sizes that suit your product range? Do you need red or yellow for promotions?\n- **Integration:** How does it connect to your ERP or inventory software? Are there options such as a REST API, a local bridge application or file transfer? Can you bulk-import from Excel?\n- **Gateway infrastructure:** How many gateways does a store need? Is there a wired or Wi-Fi connection option? What happens to the labels and pending updates when the internet connection drops?\n- **Management features:** Can you design label templates yourself? Are multiple branches, user permissions, promotion scheduling, label status and battery monitoring supported?\n- **Support and local presence:** Who do you contact for installation, training and faults? Is the interface available in your language? How long does it take to get new labels and spare parts?\n\nRunning a small pilot before rolling out to the whole store is the most reliable way to see the answers to these questions in practice. During a pilot, radio coverage, update times and the data flow with the ERP can be observed under real conditions.\n\n## A short note on Lumo Paper\n\nAt Lumo Teknoloji we have developed our own ESL system, Lumo Paper. It consists of e-paper labels from 1.54 to 10.2 inches, our own gateway that talks to the labels over a proprietary 2.4 GHz radio protocol and connects to the internet over Wi-Fi, and a cloud-based management panel. The panel covers product and price management, promotions, a label designer, Excel import, a push API for external systems and ERP connectors for Logo, Mikro and Netsis via REST or a local bridge. Since the same team develops both the hardware and the software, we can adapt the system to specific needs. If you would like to assess together whether it suits your business, feel free to get in touch."
+      },
+      "seo": {
+        "title": {
+          "tr": "Elektronik raf etiketi (ESL) nedir, nasıl çalışır? | Lumo Teknoloji",
+          "en": "What is an electronic shelf label (ESL) and how does it work? | Lumo Teknoloji"
+        },
+        "description": {
+          "tr": "Elektronik raf etiketi sisteminin bileşenleri, ERP entegrasyonu, perakendede sağladığı faydalar ve ESL seçerken dikkat edilmesi gereken noktalar.",
+          "en": "The components of an electronic shelf label system, ERP integration, the benefits for retail and what to check when choosing an ESL solution."
+        }
+      }
+    },
+    {
+      "slug": "prototipten-seri-uretime-elektronik-urun",
+      "visible": true,
+      "date": "2026-12-04",
+      "image": "",
+      "author": {
+        "tr": "Lumo Teknoloji",
+        "en": "Lumo Teknoloji"
+      },
+      "category": {
+        "tr": "Donanım",
+        "en": "Hardware"
+      },
+      "title": {
+        "tr": "Prototipten seri üretime: elektronik bir ürünü üretime hazırlamak",
+        "en": "From prototype to series production: getting an electronic product ready to manufacture"
+      },
+      "excerpt": {
+        "tr": "Masada çalışan bir prototip, seri üretime hazır bir ürün demek değildir. Gereksinimlerden pilot partiye kadar atılması gereken adımları anlattık.",
+        "en": "A prototype that works on the bench is not yet a product ready for series production. We walk through the steps from requirements to the pilot batch."
+      },
+      "body": {
+        "tr": "Masada çalışan bir prototip, fikrin uygulanabilir olduğunu gösterir. Ancak aynı kartın yüzlerce adet üretilebileceğini, her birinin aynı şekilde test edilebileceğini ve sahada yıllarca sorunsuz çalışacağını göstermez. Prototip ile seri üretim arasındaki mesafe çoğu zaman tahmin edilenden uzundur. Bu aşamada verilen kararlar ürünün maliyetini, kalitesini ve pazara çıkış süresini doğrudan belirler.\n\nBu yazıda bir elektronik ürünü seri üretime hazırlarken izlenmesi gereken temel adımları özetliyoruz.\n\n## Gereksinimleri yazıya dökmek\n\nPrototip aşamasında gereksinimler genellikle kafalarda ve yazışmalarda dağınık durur. Seri üretime geçmeden önce bunları tek bir belgede toplamak gerekir:\n\n- Ürünün işlevleri ve performans hedefleri (ölçüm hassasiyeti, tepki süresi, pil ömrü gibi)\n- Çalışma ortamı: sıcaklık aralığı, nem, toz, titreşim\n- Besleme koşulları ve olası gerilim dalgalanmaları\n- Mekanik sınırlar: kutu ölçüleri, konnektör yerleri, montaj şekli\n- Hedef pazarın gerektirdiği mevzuat ve işaretlemeler (örneğin CE)\n- Hedef birim maliyet ve öngörülen yıllık üretim adedi\n\nBu belge, tasarım kararlarında ortak referans olur ve \"ürün hazır mı?\" sorusuna net bir cevap verilmesini sağlar.\n\n## Komponent seçimi ve tedarik riski\n\nPrototipte elde ne varsa o kullanılır. Seri üretimde ise her komponentin bulunabilirliği, fiyatı ve ömrü önem kazanır. Son yıllarda yaşanan tedarik sıkıntıları, tek bir entegrenin bulunamamasının bütün üretimi durdurabileceğini açıkça gösterdi.\n\nKomponent seçerken şunlara bakmak gerekir:\n\n- Parçanın yaşam döngüsü durumu: \"yeni tasarımlar için önerilmez\" olarak işaretlenmiş veya üretimden kalkacak parçalardan kaçınmak\n- Birden fazla distribütörde stok bulunması\n- Kritik parçalar için pin uyumlu alternatiflerin belirlenmesi ve kartın mümkünse her ikisini de destekleyecek şekilde tasarlanması\n- Pasif komponentlerde standart değerlerin ve kılıfların tercih edilmesi\n- Uzun tedarik süreli parçaların erkenden sipariş edilmesi\n\nMalzeme listesini (BOM) tedarik bilgileriyle birlikte yönetmek, ileride yaşanacak sürprizleri büyük ölçüde azaltır.\n\n## Üretilebilirlik, test edilebilirlik ve test fikstürleri\n\nDFM (Design for Manufacturing), kartın üretim hattında sorunsuz ve tekrarlanabilir şekilde dizilebilmesi için yapılan düzenlemeleri kapsar: komponent yerleşimi ve yönleri, lehim pedi ölçüleri, panelizasyon, referans (fiducial) işaretleri ve dizgi firmasının kabiliyetlerine uygun tasarım kuralları. Dizgi firmasıyla tasarım aşamasında görüşmek, sonradan yapılacak kart revizyonlarından çok daha ucuzdur.\n\nDFT (Design for Test) ise üretilen her kartın hızlı ve güvenilir biçimde test edilebilmesini hedefler. Kart üzerinde test noktaları bırakılır, programlama ve hata ayıklama arayüzü erişilebilir tutulur, firmware'e bir üretim testi modu eklenir. Bu noktalara iğneli bir test fikstürüyle temas edilerek besleme gerilimleri ölçülür, firmware yüklenir, haberleşme arayüzleri ve sensörler kontrol edilir. Test sonuçlarının seri numarasıyla birlikte kaydedilmesi, sahadan gelen bir arızanın kaynağını bulmayı da kolaylaştırır.\n\n## Firmware güncelleme stratejisi\n\nSahaya çıkmış bir ürünün yazılımını güncelleyememek, küçük bir hatanın büyük bir geri çağırmaya dönüşmesi demektir. Bu yüzden güncelleme stratejisi en baştan planlanmalıdır.\n\nTemel yapı taşı bootloader'dır. Bootloader, cihaz açıldığında ilk çalışan, uygulama yazılımını doğrulayıp başlatan küçük bir programdır. İyi bir tasarımda:\n\n- Yeni yazılım ayrı bir bellek alanına indirilir, doğrulanmadan eskisinin üzerine yazılmaz\n- Yazılım görüntüsünün bütünlüğü ve kaynağı dijital imza ile kontrol edilir\n- Yeni sürüm düzgün başlamazsa cihaz otomatik olarak önceki sürüme döner\n- Güncelleme sırasında enerji kesilse bile cihaz kullanılamaz hale gelmez\n\nCihaz internete bağlıysa güncellemeler kablosuz olarak (OTA) dağıtılabilir. Bağlı değilse USB, seri port veya bir servis aracıyla yapılabilecek basit bir yöntem tanımlanmalıdır.\n\n## Ön uygunluk testleri ve pilot parti\n\nAkredite laboratuvarda yapılan EMC ve elektrik güvenliği testleri pahalıdır ve başarısız bir sonuç takvimi ciddi şekilde kaydırır. Bu riski azaltmak için resmi testlerden önce ön uygunluk (pre-compliance) testleri yapılır: ışınım ve iletim yoluyla yayılım, ESD dayanımı ve besleme hattındaki gürültü gibi kritik noktalar erkenden kontrol edilir. Sorunlar bu aşamada yakalanırsa kart revizyonu çok daha düşük maliyetle yapılabilir.\n\nSon adım pilot partidir. Seri üretimden önce küçük bir adet, gerçek üretim süreci ve gerçek test fikstürüyle üretilir. Pilot parti sayesinde dizgi hataları, montaj zorlukları, gerçek test süresi ve gerçek birim maliyet ortaya çıkar. Pilot cihazların bir kısmını sahada, gerçek kullanıcılarla denemek de laboratuvarda görülmeyen sorunları yakalamaya yardımcı olur.\n\nPrototipten seri üretime geçiş; donanım, firmware ve üretim tarafının aynı masada çalışmasını gerektirir. Bu adımlar baştan planlandığında ürün sahaya hem daha hızlı hem de daha az sorunla çıkar.",
+        "en": "A prototype that works on the bench shows that the idea is feasible. It does not show that the same board can be built in hundreds, that every unit can be tested the same way, or that it will run reliably in the field for years. The distance between a prototype and series production is usually longer than expected, and the decisions made at this stage directly shape the product's cost, quality and time to market.\n\nIn this article we summarise the main steps in getting an electronic product ready for series production.\n\n## Writing down the requirements\n\nDuring prototyping, requirements tend to live in people's heads and scattered messages. Before moving to production they need to be collected in a single document:\n\n- The product's functions and performance targets (measurement accuracy, response time, battery life and so on)\n- Operating environment: temperature range, humidity, dust, vibration\n- Supply conditions and possible voltage fluctuations\n- Mechanical limits: enclosure dimensions, connector positions, mounting method\n- Regulations and markings required by the target market (for example CE)\n- Target unit cost and expected annual volume\n\nThis document becomes the common reference for design decisions and gives a clear answer to the question \"is the product ready?\".\n\n## Component selection and supply risk\n\nA prototype uses whatever is on hand. In series production, the availability, price and lifetime of every component start to matter. Supply shortages in recent years have shown clearly that a single unavailable chip can stop an entire production run.\n\nWhen selecting components, check:\n\n- The part's lifecycle status: avoid parts marked \"not recommended for new designs\" or scheduled for end of life\n- Stock at more than one distributor\n- Pin-compatible alternatives for critical parts, and where possible a board layout that supports both\n- Standard values and packages for passive components\n- Early ordering of parts with long lead times\n\nManaging the bill of materials (BOM) together with supply information greatly reduces surprises later on.\n\n## Manufacturability, testability and test fixtures\n\nDFM (Design for Manufacturing) covers the adjustments that let the board be assembled on a production line smoothly and repeatably: component placement and orientation, solder pad dimensions, panelisation, fiducial marks and design rules that match the assembly house's capabilities. Talking to the assembly house during design is far cheaper than revising the board afterwards.\n\nDFT (Design for Test) aims to make every manufactured board quick and reliable to test. Test points are left on the board, the programming and debug interface is kept accessible, and a production test mode is added to the firmware. A bed-of-nails test fixture contacts these points to measure supply voltages, load the firmware and check communication interfaces and sensors. Recording test results against serial numbers also makes it easier to trace the cause of a fault reported from the field.\n\n## Firmware update strategy\n\nBeing unable to update the software of a product already in the field means a small bug can turn into a costly recall. The update strategy therefore needs to be planned from the start.\n\nThe basic building block is the bootloader: a small program that runs first when the device powers up, verifies the application and starts it. In a good design:\n\n- The new firmware is downloaded to a separate memory area and never overwrites the old one before it is verified\n- The integrity and origin of the firmware image are checked with a digital signature\n- If the new version fails to start, the device automatically falls back to the previous one\n- A power loss during the update does not leave the device unusable\n\nIf the device is connected to the internet, updates can be delivered over the air (OTA). If not, a simple method via USB, serial port or a service tool should be defined.\n\n## Pre-compliance testing and the pilot batch\n\nEMC and electrical safety tests at an accredited lab are expensive, and a failed result can push the schedule back considerably. To reduce this risk, pre-compliance tests are run before the formal ones: radiated and conducted emissions, ESD immunity and noise on the supply lines are checked early. Problems caught at this stage can be fixed with a much cheaper board revision.\n\nThe last step is the pilot batch. Before series production, a small quantity is built using the real production process and the real test fixture. The pilot batch reveals assembly defects, mounting difficulties, actual test time and the actual unit cost. Trying some of the pilot units in the field with real users also helps catch problems that never show up in the lab.\n\nMoving from prototype to series production requires hardware, firmware and production to work at the same table. When these steps are planned from the beginning, the product reaches the field sooner and with fewer problems."
+      },
+      "seo": {
+        "title": {
+          "tr": "Prototipten seri üretime elektronik ürün geliştirme | Lumo Teknoloji",
+          "en": "Electronic product development from prototype to series production | Lumo Teknoloji"
+        },
+        "description": {
+          "tr": "Elektronik bir ürünü seri üretime hazırlarken gereksinimler, komponent tedariki, DFM/DFT, test fikstürleri, bootloader ve OTA, ön uygunluk testleri ve pilot parti.",
+          "en": "Getting an electronic product ready for production: requirements, component supply, DFM/DFT, test fixtures, bootloader and OTA, pre-compliance testing and the pilot batch."
+        }
+      }
+    },
+    {
+      "slug": "hazir-erp-mi-ozel-yazilim-mi",
+      "visible": true,
+      "date": "2026-12-08",
+      "image": "",
+      "author": {
+        "tr": "Lumo Teknoloji",
+        "en": "Lumo Teknoloji"
+      },
+      "category": {
+        "tr": "Yazılım",
+        "en": "Software"
+      },
+      "title": {
+        "tr": "Hazır ERP mi, özel yazılım mı?",
+        "en": "Off-the-shelf ERP or custom software?"
+      },
+      "excerpt": {
+        "tr": "Hazır ERP ile özel yazılım arasındaki seçim çoğu zaman ya o ya bu kararı değildir. Karar kriterlerini, hibrit yaklaşımı ve toplam maliyeti etkileyen kalemleri ele aldık.",
+        "en": "Choosing between an off-the-shelf ERP and custom software is rarely an either-or decision. We look at the decision criteria, the hybrid approach and what drives the total cost."
+      },
+      "body": {
+        "tr": "Bir işletme büyüdükçe Excel tabloları ve birbirinden kopuk programlar yetersiz kalmaya başlar. Bu noktada genellikle iki seçenek konuşulur: piyasadaki hazır bir ERP paketini kullanmak ya da işletmeye özel bir yazılım geliştirmek. İki seçeneğin de güçlü ve zayıf yanları vardır; doğru cevap çoğu zaman ikisinin arasında bir yerdedir.\n\n## Hazır ERP'nin güçlü yanları\n\nLogo, Mikro, Netsis gibi yaygın ERP ürünleri; muhasebe, finans, faturalama, e-belge ve temel stok yönetimi gibi alanlarda olgunlaşmış çözümler sunar. Bu alanların ortak özelliği, kuralların büyük ölçüde mevzuat ve standart muhasebe uygulamalarıyla belirlenmesidir. Vergi mevzuatı değiştiğinde güncellemeyi üretici yapar, mali müşavirler bu programları tanır ve bu programları bilen personel bulmak görece kolaydır.\n\nBu nedenle muhasebe ve resmi raporlama gibi alanlarda hazır ERP yerine özel yazılım geliştirmek için çok güçlü bir gerekçe olması gerekir. Çoğu işletme için bu alanı yeniden yazmak, hem maliyet hem de risk açısından mantıklı değildir.\n\n## Özel yazılım ne zaman mantıklı?\n\nAsıl sorun işletmenin kendine özgü süreçlerinde başlar. Üretim planlama, atölye takibi, depo içi hareketler, kalite kontrol, saha servisi veya bayi yönetimi gibi konularda her işletmenin çalışma şekli farklıdır. Hazır paketler bu alanlarda ya hiç modül sunmaz ya da işletmeyi kendi kalıbına uymaya zorlar.\n\nAşağıdaki işaretler, özel yazılımın değerlendirilmesi gerektiğini gösterir:\n\n- Personel, ERP'nin yanında paralel Excel tabloları tutuyor\n- Aynı veri birden fazla yere elle giriliyor\n- Süreç, rakiplerinizden ayrıştığınız noktalardan biri ve standart bir kalıba sokulması istenmiyor\n- Sahadan, makineden veya mobil cihazdan veri toplanması gerekiyor\n- Hazır modülün uyarlama maliyeti, yeni bir yazılımın maliyetine yaklaşıyor\n\nÖzel yazılımın da bedeli vardır: Gereksinimlerin iyi tanımlanması, geliştirme süresi ve sonrasında bakım sorumluluğu işletmeye aittir. Bu nedenle özel yazılımı her şeyi kapsayan büyük bir sistem olarak değil, belirli bir sorunu çözen ve iyi tanımlanmış sınırları olan modüller olarak düşünmek riski önemli ölçüde azaltır. Küçük bir modülle başlayıp sahada sonuç aldıktan sonra kapsamı genişletmek, çoğu zaman en sağlıklı yoldur.\n\n## Hibrit yaklaşım\n\nÇoğu işletme için en dengeli çözüm hibrit bir yapıdır: Muhasebe, finans ve resmi belgeler mevcut ERP'de kalır; üretim takibi, depo yönetimi veya saha uygulaması gibi işletmeye özgü modüller ayrı olarak geliştirilir ve ERP ile entegre edilir.\n\nBu yapıda:\n\n- Cari hesaplar, stok kartları ve fiyatlar gibi ana veriler ERP'den okunur\n- Özel modülde oluşan hareketler (üretim fişi, sayım, sevkiyat gibi) ERP'ye otomatik aktarılır\n- Kullanıcılar her işi en uygun ekranda yapar, veri iki kez girilmez\n- ERP sürümü değişse bile özel modülde yalnızca entegrasyon katmanının uyarlanması gerekir\n\nEntegrasyon; ERP'nin sunduğu REST servisleri, veritabanı görünümleri veya işletme ağında çalışan küçük bir köprü yazılımı üzerinden kurulabilir. Hangisinin seçileceği, ERP sürümüne, lisans koşullarına ve işletmenin altyapısına göre belirlenir. Önemli olan, hangi verinin hangi sistemde \"asıl\" kabul edildiğinin baştan netleştirilmesidir.\n\n## Toplam sahip olma maliyeti\n\nKarar verirken yalnızca ilk kurulum bedeline bakmak yanıltıcıdır. Birkaç yıllık toplam maliyeti etkileyen kalemler şunlardır:\n\n- Lisans ve yıllık bakım ücretleri ile kullanıcı sayısı arttıkça oluşan ek maliyet\n- Uyarlama ve ek geliştirme maliyetleri\n- Sunucu, barındırma ve yedekleme giderleri\n- Eğitim ve kullanıcı desteği\n- Sürüm yükseltmelerinde uyarlamaların yeniden yapılması\n- Özel yazılımda kaynak kodun ve dokümantasyonun kimde olduğu; tek bir kişiye veya firmaya bağımlı kalma riski\n\nÖzel yazılımda kaynak kodun ve dokümantasyonun işletmeye teslim edilmesi, uzun vadede en önemli güvencelerden biridir. Böylece geliştirici firma değişse bile sistem yaşamaya devam edebilir.\n\n## Veri taşıma\n\nYeni bir sisteme geçişte en çok hafife alınan iş veri taşımadır. Eski sistemdeki veriler çoğu zaman tekrarlı, eksik veya tutarsızdır. Taşıma öncesinde hangi verinin yeni sisteme aktarılacağı (açık bakiyeler, stok kartları, belirli bir dönemin hareketleri gibi) ve hangisinin arşivde kalacağı belirlenmelidir.\n\nArdından kod yapıları eşleştirilmeli, deneme aktarımları yapılmalı ve sonuçlar kullanıcılarla birlikte kontrol edilmelidir. Mümkünse eski ve yeni sistem kısa bir süre paralel çalıştırılarak rakamlar karşılaştırılmalıdır.\n\nHazır ERP ile özel yazılım arasındaki seçim bir \"ya o ya bu\" kararı olmak zorunda değildir. Önce süreçleri yazıya dökmek, ardından hangi parçanın hazır, hangisinin özel olacağına karar vermek hem maliyeti hem de riski kontrol altında tutar.",
+        "en": "As a business grows, spreadsheets and disconnected programs start to fall short. At that point two options usually come up: adopt an off-the-shelf ERP package or develop software tailored to the business. Both have strengths and weaknesses, and the right answer is often somewhere in between.\n\n## Strengths of an off-the-shelf ERP\n\nWidely used ERP products such as Logo, Mikro and Netsis offer mature solutions for accounting, finance, invoicing, e-documents and basic inventory management. What these areas have in common is that their rules are largely set by regulation and standard accounting practice. When tax rules change the vendor ships the update, accountants know these programs, and staff who can use them are relatively easy to find.\n\nFor accounting and statutory reporting, there needs to be a very strong reason to build custom software instead of using an established ERP. For most businesses, rewriting this area makes no sense in terms of either cost or risk.\n\n## When does custom software make sense?\n\nThe real difficulty starts with the processes that are specific to the business. Production planning, shop-floor tracking, warehouse movements, quality control, field service or dealer management work differently in every company. Packaged products either offer no module for these areas or force the business to fit their template.\n\nThe following signs suggest custom software is worth considering:\n\n- Staff keep parallel spreadsheets alongside the ERP\n- The same data is entered by hand in more than one place\n- The process is one of the things that set you apart from competitors and you do not want to squeeze it into a standard template\n- Data needs to be collected from the field, from machines or from mobile devices\n- The cost of customising a packaged module is approaching the cost of new software\n\nCustom software has its own price: defining the requirements well, the development time and the maintenance responsibility afterwards all fall on the business. Thinking of custom software not as one large system that covers everything, but as modules that solve a specific problem within well-defined boundaries, reduces the risk considerably. Starting with a small module and widening the scope once it has proven itself in practice is often the healthiest path.\n\n## The hybrid approach\n\nFor most businesses the most balanced solution is a hybrid one: accounting, finance and statutory documents stay in the existing ERP, while business-specific modules such as production tracking, warehouse management or a field app are developed separately and integrated with the ERP.\n\nIn this setup:\n\n- Master data such as customer and supplier accounts, item cards and prices is read from the ERP\n- Transactions created in the custom module (production records, stock counts, shipments and so on) are transferred to the ERP automatically\n- Users do each task on the screen that suits it best, and data is never entered twice\n- Even if the ERP version changes, only the integration layer of the custom module needs adjusting\n\nIntegration can be built on the ERP's REST services, database views or a small bridge application running on the company network. Which one to choose depends on the ERP version, licence terms and the company's infrastructure. What matters is agreeing from the start which system is the \"source of truth\" for each piece of data.\n\n## Total cost of ownership\n\nLooking only at the initial installation price is misleading. Items that affect the total cost over several years include:\n\n- Licence and annual maintenance fees, and the extra cost as the number of users grows\n- Customisation and additional development\n- Servers, hosting and backups\n- Training and user support\n- Redoing customisations when upgrading versions\n- For custom software, who holds the source code and documentation, and the risk of depending on a single person or company\n\nWith custom software, handing the source code and documentation over to the business is one of the most important long-term safeguards. It means the system can live on even if the development company changes.\n\n## Data migration\n\nData migration is the most underestimated task when moving to a new system. Data in the old system is often duplicated, incomplete or inconsistent. Before migrating, decide which data will move to the new system (open balances, item cards, transactions from a defined period and so on) and which will stay in the archive.\n\nCode structures should then be mapped, trial imports run and the results checked together with the users. Where possible, the old and new systems should run in parallel for a short time so the figures can be compared.\n\nChoosing between an off-the-shelf ERP and custom software does not have to be an either-or decision. Documenting the processes first, then deciding which parts will be packaged and which will be custom, keeps both cost and risk under control."
+      },
+      "seo": {
+        "title": {
+          "tr": "Hazır ERP mi, özel yazılım mı? Karar kriterleri | Lumo Teknoloji",
+          "en": "Off-the-shelf ERP or custom software? Decision criteria | Lumo Teknoloji"
+        },
+        "description": {
+          "tr": "Hazır ERP ile özel yazılım arasında seçim yaparken karar kriterleri, Logo, Mikro ve Netsis ile hibrit yaklaşım, toplam sahip olma maliyeti ve veri taşıma.",
+          "en": "Choosing between an off-the-shelf ERP and custom software: decision criteria, a hybrid approach with Logo, Mikro and Netsis, total cost of ownership and data migration."
+        }
+      }
+    },
+    {
+      "slug": "sahadaki-cihazlari-uzaktan-izlemek",
+      "visible": true,
+      "date": "2026-12-11",
+      "image": "",
+      "author": {
+        "tr": "Lumo Teknoloji",
+        "en": "Lumo Teknoloji"
+      },
+      "category": {
+        "tr": "IoT",
+        "en": "IoT"
+      },
+      "title": {
+        "tr": "Sahadaki cihazları uzaktan izlemek: bilmeniz gerekenler",
+        "en": "Remote monitoring of field devices: what you need to know"
+      },
+      "excerpt": {
+        "tr": "Sensör seçiminden bağlantı teknolojisine, MQTT ile HTTP farkından alarm kurgusuna ve güvenliğe kadar bir uzaktan izleme sisteminin temel taşlarını anlattık.",
+        "en": "From sensor choice and connectivity to MQTT versus HTTP, alarm design and security, we cover the building blocks of a remote monitoring system."
+      },
+      "body": {
+        "tr": "Soğuk depodaki sıcaklık, bir pompanın çalışma durumu, bir jeneratörün yakıt seviyesi ya da uzaktaki bir tesisin enerji tüketimi... Sahadaki cihazları yerinde kontrol etmek hem zaman alır hem de sorunların geç fark edilmesine yol açar. Uzaktan izleme sistemleri bu bilgileri düzenli olarak toplar, merkezde görünür kılar ve bir şey ters gittiğinde ilgili kişiye haber verir.\n\n## Sensörden ekrana\n\nBir uzaktan izleme sistemi genellikle şu parçalardan oluşur:\n\n- **Sensörler:** Sıcaklık, nem, basınç, akım, titreşim, seviye gibi fiziksel büyüklükleri ölçer.\n- **Saha cihazı:** Sensörleri okuyan, veriyi işleyen ve gönderen mikrodenetleyicili kart. Gerektiğinde mevcut bir makineden veya sayaçtan Modbus gibi bir protokolle veri okur.\n- **Bağlantı:** Verinin sunucuya ulaştığı yol.\n- **Sunucu tarafı:** Verinin alındığı, saklandığı ve alarm kurallarının işletildiği yazılım.\n- **Arayüz:** Grafiklerin, raporların ve alarmların görüldüğü web paneli veya mobil uygulama.\n\nSensör seçimi göründüğünden daha önemlidir. Ölçüm hassasiyeti, kalibrasyon ihtiyacı ve ortam koşullarına dayanıklılık, toplanan verinin ne kadar güvenilir olacağını belirler. Yanlış yere yerleştirilmiş doğru sensör de yanıltıcı veri üretir.\n\n## Bağlantı seçenekleri\n\nDoğru bağlantı teknolojisi; cihazın bulunduğu yere, gönderilecek veri miktarına ve enerji kaynağına bağlıdır:\n\n- **Wi-Fi:** Bina içinde ve mevcut bir ağın bulunduğu yerlerde pratiktir. Enerji tüketimi görece yüksektir ve müşteri ağına bağımlılık yaratır; ağ ayarları veya parola değiştiğinde cihaz kopabilir.\n- **GSM / LTE-M / NB-IoT:** Yerel ağa ihtiyaç duymayan bağımsız bir bağlantı sağlar. LTE-M ve NB-IoT, az veri gönderen ve az enerji harcaması gereken cihazlar için tasarlanmıştır. Hat maliyeti ve bölgedeki kapsama dikkate alınmalıdır.\n- **LoRa / LoRaWAN:** Uzun menzil ve çok düşük enerji tüketimi sunar; buna karşılık veri hızı düşüktür. Geniş alana yayılmış ve seyrek veri gönderen sensörler için uygundur. İnternete bir ağ geçidi üzerinden çıkılır.\n\nPek çok projede bu teknolojiler birlikte kullanılır: Sensörler LoRa veya kısa menzilli bir radyo ile yerel bir ağ geçidine, ağ geçidi de LTE ile sunucuya bağlanır.\n\n## MQTT mi, HTTP mi?\n\nCihazdan sunucuya veri göndermek için en yaygın iki yöntem MQTT ve HTTP'dir.\n\nHTTP, her altyapının desteklediği bilinen bir protokoldür. Seyrek veri gönderen ve sunucudan anlık komut beklemeyen cihazlar için yeterlidir. Ancak her istekte başlık yükü vardır ve sunucunun cihaza kendiliğinden komut göndermesi zordur.\n\nMQTT ise yayınla/abone ol (publish/subscribe) modeline dayanır. Cihaz bir aracı sunucuya (broker) bağlı kalır; veri küçük paketlerle gönderilir ve sunucudan cihaza komut anında iletilebilir. Farklı teslim garantisi seviyeleri (QoS) ve cihaz beklenmedik şekilde koptuğunda devreye giren \"last will\" mesajı gibi özellikler sunar. Sık veri gönderen ve uzaktan komut alması gereken cihazlarda genellikle MQTT daha uygundur.\n\n## Bağlantı kesildiğinde ve alarmlar\n\nSahada bağlantı her zaman kesintisiz değildir. İyi tasarlanmış bir saha cihazı, bağlantı kopsa bile ölçüm yapmaya devam eder, verileri zaman damgasıyla yerel belleğe yazar ve bağlantı geri geldiğinde sırayla gönderir. Böylece raporlarda boşluk oluşmaz; örneğin bir soğuk zincir kaydında kesinti dönemindeki sıcaklıklar da görülebilir.\n\nAlarmlar ise sistemin asıl değerini ortaya çıkaran kısımdır. Alarm kurgusunda dikkat edilmesi gerekenler:\n\n- Eşik değerin yanında süre koşulu kullanmak (örneğin \"10 dakikadan uzun süre 8 °C üzerinde\")\n- Cihazın veri göndermemesini de ayrı bir alarm olarak ele almak\n- SMS, e-posta veya anlık bildirim gibi kanalları ve sorumlu kişileri tanımlamak\n- Gereksiz alarm yağmurunu önlemek; aksi halde alarmlar zamanla görmezden gelinir\n- Alarmın kim tarafından ve ne zaman görüldüğünü kayıt altına almak\n\n## Güvenlik ve uzaktan güncelleme\n\nİnternete bağlı her cihaz potansiyel bir saldırı noktasıdır. Temel güvenlik önlemleri baştan tasarıma dahil edilmelidir:\n\n- Haberleşmenin TLS ile şifrelenmesi\n- Her cihaza ayrı kimlik bilgisi veya sertifika verilmesi; tüm cihazlarda ortak parola kullanılmaması\n- Cihazın yalnızca ihtiyaç duyduğu kaynaklara erişebilmesi\n- Hata ayıklama arayüzlerinin üretimde kapatılması\n\nSahadaki cihaz sayısı arttıkça her birine gidip yazılım güncellemek mümkün olmaz. Kablosuz güncelleme (OTA), hata düzeltmelerinin ve yeni özelliklerin uzaktan dağıtılmasını sağlar. Güncelleme dosyaları imzalanmalı, cihaz imzayı doğrulamadan yükleme yapmamalı ve başarısız bir güncellemede önceki sürüme dönebilmelidir. Güncellemeleri önce küçük bir cihaz grubuna dağıtmak da riski azaltır.\n\nUzaktan izleme projelerinde başarı; sensör, donanım, firmware, haberleşme ve yazılımın birlikte düşünülmesine bağlıdır. Bu parçalardan biri zayıf kaldığında, geri kalanı ne kadar iyi olursa olsun güvenilir veri elde etmek zorlaşır.",
+        "en": "The temperature in a cold store, whether a pump is running, the fuel level of a generator or the energy use of a remote site: checking field devices in person takes time and means problems are noticed late. Remote monitoring systems collect this information regularly, make it visible centrally and notify the right person when something goes wrong.\n\n## From sensor to screen\n\nA remote monitoring system usually consists of the following parts:\n\n- **Sensors:** Measure physical quantities such as temperature, humidity, pressure, current, vibration or level.\n- **Field device:** A microcontroller board that reads the sensors, processes the data and sends it. Where needed, it also reads data from an existing machine or meter over a protocol such as Modbus.\n- **Connectivity:** The path the data takes to the server.\n- **Server side:** The software that receives and stores the data and runs the alarm rules.\n- **Interface:** A web dashboard or mobile app showing charts, reports and alarms.\n\nSensor selection matters more than it seems. Accuracy, calibration needs and resistance to the environment determine how reliable the collected data will be. The right sensor in the wrong place still produces misleading data.\n\n## Connectivity options\n\nThe right connectivity technology depends on where the device is, how much data it sends and how it is powered:\n\n- **Wi-Fi:** Practical indoors where a network already exists. Power consumption is relatively high and it creates a dependency on the customer's network; the device can drop off when network settings or passwords change.\n- **GSM / LTE-M / NB-IoT:** Provides an independent connection that does not need a local network. LTE-M and NB-IoT are designed for devices that send little data and must use little power. SIM costs and local coverage need to be considered.\n- **LoRa / LoRaWAN:** Offers long range and very low power consumption, at the cost of a low data rate. It suits sensors spread over a wide area that send data infrequently. Internet access goes through a gateway.\n\nMany projects combine these technologies: sensors connect to a local gateway over LoRa or a short-range radio, and the gateway connects to the server over LTE.\n\n## MQTT or HTTP?\n\nThe two most common ways to send data from a device to a server are MQTT and HTTP.\n\nHTTP is a familiar protocol supported by every infrastructure. It is sufficient for devices that send data infrequently and do not wait for immediate commands from the server. However, every request carries header overhead, and it is hard for the server to push commands to the device on its own initiative.\n\nMQTT is based on a publish/subscribe model. The device stays connected to a broker, data is sent in small packets and commands from the server reach the device immediately. It offers different delivery guarantee levels (QoS) and features such as the \"last will\" message that is published when a device disconnects unexpectedly. For devices that send data frequently and need to receive remote commands, MQTT is usually the better fit.\n\n## When the connection drops, and alarms\n\nConnectivity in the field is not always continuous. A well-designed field device keeps measuring even when the connection is lost, writes the readings to local memory with timestamps and sends them in order once the connection returns. This avoids gaps in the reports; in a cold chain log, for example, the temperatures during the outage remain visible.\n\nAlarms are where the system shows its real value. Points to consider when designing alarms:\n\n- Use a duration condition alongside the threshold (for example \"above 8 °C for more than 10 minutes\")\n- Treat a device that stops sending data as an alarm in its own right\n- Define the channels, such as SMS, e-mail or push notifications, and the people responsible\n- Avoid alarm floods; otherwise alarms end up being ignored\n- Record who saw an alarm and when\n\n## Security and remote updates\n\nEvery internet-connected device is a potential point of attack. Basic security measures should be part of the design from the start:\n\n- Encrypt communication with TLS\n- Give each device its own credentials or certificate; never use a shared password across devices\n- Allow the device to access only the resources it needs\n- Disable debug interfaces in production units\n\nAs the number of devices in the field grows, visiting each one to update its software becomes impossible. Over-the-air (OTA) updates let bug fixes and new features be delivered remotely. Update files should be signed, the device should not install anything without verifying the signature, and it should be able to fall back to the previous version if an update fails. Rolling out updates to a small group of devices first also reduces risk.\n\nSuccess in remote monitoring projects depends on thinking about sensors, hardware, firmware, communication and software together. When one of these parts is weak, getting reliable data becomes difficult no matter how good the rest is."
+      },
+      "seo": {
+        "title": {
+          "tr": "Sahadaki cihazları uzaktan izlemek (IoT) | Lumo Teknoloji",
+          "en": "Remote monitoring of field devices (IoT) | Lumo Teknoloji"
+        },
+        "description": {
+          "tr": "Uzaktan izleme sistemlerinde sensörler, Wi-Fi, LTE-M ve LoRa bağlantı seçenekleri, MQTT ve HTTP karşılaştırması, çevrimdışı veri saklama, alarmlar, güvenlik ve OTA.",
+          "en": "Remote monitoring essentials: sensors, Wi-Fi, LTE-M and LoRa connectivity, MQTT versus HTTP, offline buffering, alarms, security and OTA updates."
+        }
+      }
+    }
+  ],
+  "projects": [
+    {
+      "slug": "soguk-depo-sicaklik-izleme",
+      "visible": false,
+      "year": "",
+      "image": "",
+      "title": {
+        "tr": "Soğuk depolar için sıcaklık izleme sistemi",
+        "en": "Temperature monitoring system for cold storage"
+      },
+      "client": {
+        "tr": "Gıda lojistiği firması (örnek)",
+        "en": "Food logistics company (example)"
+      },
+      "sector": {
+        "tr": "Gıda ve soğuk zincir lojistiği",
+        "en": "Food and cold chain logistics"
+      },
+      "summary": {
+        "tr": "Birden fazla soğuk depo ve soğuk odadaki sıcaklık ve nemin özel sensör kartı, LTE ağ geçidi ve web paneliyle sürekli izlenmesi, eşik aşımlarında alarm üretilmesi.",
+        "en": "Continuous monitoring of temperature and humidity across several cold stores and cold rooms using a custom sensor board, an LTE gateway and a web dashboard, with alarms when thresholds are exceeded."
+      },
+      "challenge": {
+        "tr": "Depolardaki sıcaklık değerleri vardiya başlarında elle okunup forma yazılıyordu. Gece veya hafta sonu yaşanan bir soğutma arızası ancak sabah fark edilebiliyor, denetimlerde istenen kayıtlar kâğıt formlardan derleniyordu.\n\nMevcut hazır kayıt cihazları ya yalnızca yerel kayıt tutuyor ya da depoların bulunduğu alanda sağlıklı çalışmayan Wi-Fi ağına bağımlı oluyordu. İhtiyaçlar şöyle özetlenebilir:\n\n- Soğuk oda içindeki düşük sıcaklık ve yüksek nemde güvenilir ölçüm\n- Bina ağından bağımsız bağlantı\n- Bağlantı kesintisinde veri kaybı olmaması\n- Sorumlu kişilere anında haber verilmesi ve denetime hazır raporlar",
+        "en": "Temperatures in the stores were read by hand at the start of each shift and written on a form. A refrigeration failure at night or over the weekend could only be noticed the next morning, and the records required for inspections had to be compiled from paper forms.\n\nThe off-the-shelf loggers available either kept records only locally or depended on the Wi-Fi network, which did not work reliably in the storage area. The requirements can be summarised as:\n\n- Reliable measurement at low temperatures and high humidity inside cold rooms\n- Connectivity independent of the building network\n- No data loss during connection outages\n- Immediate notification of the people responsible, and reports ready for inspection"
+      },
+      "solution": {
+        "tr": "Soğuk oda koşullarına uygun, pille çalışan özel bir sensör kartı tasarlandı. Kartlar ölçümleri kısa menzilli bir radyo ile depo içindeki ağ geçidine gönderiyor; ağ geçidi de LTE üzerinden MQTT ile sunucuya bağlanıyor.\n\n- Sensör kartı ve ağ geçidi firmware'i, bağlantı kesildiğinde ölçümleri zaman damgasıyla saklayıp bağlantı geldiğinde gönderecek şekilde geliştirildi.\n- Web panelinde depo ve oda bazında anlık değerler, geçmiş grafikler ve dışa aktarılabilir raporlar sunuldu.\n- Alarmlar eşik ve süre koşuluna göre tanımlandı; veri göndermeyen cihazlar da ayrı bir alarm olarak ele alındı. Bildirimler e-posta ve SMS ile iletildi.\n- Ağ geçidi ve sensör kartlarının yazılımı uzaktan güncellenebilir hale getirildi.",
+        "en": "A custom battery-powered sensor board suited to cold room conditions was designed. The boards send their readings over a short-range radio to a gateway inside the store, and the gateway connects to the server over LTE using MQTT.\n\n- The sensor board and gateway firmware were developed to store readings with timestamps when the connection is lost and send them once it returns.\n- The web dashboard shows live values per store and room, historical charts and exportable reports.\n- Alarms are defined by threshold and duration; devices that stop sending data raise a separate alarm. Notifications are delivered by e-mail and SMS.\n- The software on both the gateway and the sensor boards can be updated remotely."
+      },
+      "result": {
+        "tr": "Sıcaklık sapmaları artık gün sonunda değil, oluştuğu sırada fark ediliyor ve sorumlu kişiye ulaşıyor. Elle tutulan kâğıt formların yerini otomatik ve sürekli kayıtlar aldı; denetimlerde istenen raporlar panelden doğrudan alınabiliyor.\n\nBina ağından bağımsız bağlantı sayesinde kurulum depo personelinin BT altyapısına müdahale etmeden yapılabiliyor ve yeni odalar sisteme kolayca eklenebiliyor.",
+        "en": "Temperature deviations are now noticed as they happen, not at the end of the day, and they reach the person responsible. Handwritten paper forms have been replaced by automatic, continuous records, and the reports needed for inspections can be taken directly from the dashboard.\n\nBecause connectivity is independent of the building network, installation can be done without touching the site's IT infrastructure, and new rooms can easily be added to the system."
+      },
+      "services": [
+        "elektronik-kart-tasarimi",
+        "gomulu-yazilim",
+        "iot-uzaktan-izleme",
+        "web-yazilim"
+      ],
+      "tech": "STM32, Sub-GHz radio, LTE-M, MQTT, Node.js, PostgreSQL, React"
+    },
+    {
+      "slug": "erp-entegre-uretim-takip-modulu",
+      "visible": false,
+      "year": "",
+      "image": "",
+      "title": {
+        "tr": "ERP ile entegre üretim takip (MES) modülü",
+        "en": "Production tracking (MES) module integrated with ERP"
+      },
+      "client": {
+        "tr": "Metal işleme üreticisi (örnek)",
+        "en": "Metalworking manufacturer (example)"
+      },
+      "sector": {
+        "tr": "Üretim",
+        "en": "Manufacturing"
+      },
+      "summary": {
+        "tr": "Mevcut ERP'yi değiştirmeden, iş emirlerinin atölyede takip edildiği, üretim ve fire kayıtlarının ERP'ye otomatik aktarıldığı bir üretim takip modülü.",
+        "en": "A production tracking module that follows work orders on the shop floor and transfers production and scrap records to the ERP automatically, without replacing the existing ERP."
+      },
+      "challenge": {
+        "tr": "İşletme muhasebe, satın alma ve stok için yerleşik bir ERP kullanıyordu; ancak atölyedeki üretim takibi kâğıt iş emirleri ve Excel tablolarıyla yürüyordu. Üretim adetleri ve fireler gün sonunda elle ERP'ye giriliyor, bir siparişin hangi aşamada olduğu ancak atölyeye sorularak öğrenilebiliyordu.\n\nERP'nin kendi üretim modülü işletmenin operasyon akışına uymuyordu ve ERP'yi değiştirmek bir seçenek değildi.",
+        "en": "The company used an established ERP for accounting, purchasing and inventory, but production tracking on the shop floor ran on paper work orders and spreadsheets. Production quantities and scrap were entered into the ERP by hand at the end of the day, and the only way to find out what stage an order was at was to ask the shop floor.\n\nThe ERP's own production module did not fit the company's workflow, and replacing the ERP was not an option."
+      },
+      "solution": {
+        "tr": "ERP'nin yanında çalışan, web tabanlı bir üretim takip modülü geliştirildi. Modül ana verileri ERP'den okuyor, atölyede oluşan hareketleri ERP'ye geri yazıyor.\n\n- Stok kartları, reçeteler ve iş emirleri ERP'den düzenli olarak alınıyor.\n- Operatörler istasyonlardaki tabletlerden iş emrini barkodla seçip başlangıç, bitiş, üretilen adet, fire ve duruş nedenlerini giriyor.\n- Tamamlanan üretim ve fire kayıtları ERP'ye üretim fişi olarak otomatik aktarılıyor.\n- Yöneticiler için sipariş bazında ilerleme, istasyon doluluğu ve duruş raporları hazırlandı.\n- Entegrasyon, işletme ağında çalışan bir köprü servis üzerinden kuruldu; ERP sürümü değiştiğinde yalnızca bu katmanın uyarlanması yeterli olacak şekilde tasarlandı.",
+        "en": "A web-based production tracking module running alongside the ERP was developed. The module reads master data from the ERP and writes shop-floor transactions back to it.\n\n- Item cards, bills of materials and work orders are pulled from the ERP regularly.\n- Operators select the work order by barcode on tablets at each station and enter start, finish, quantity produced, scrap and downtime reasons.\n- Completed production and scrap records are transferred to the ERP automatically as production documents.\n- Managers get reports on progress per order, station utilisation and downtime.\n- Integration runs through a bridge service on the company network, designed so that only this layer needs adjusting when the ERP version changes."
+      },
+      "result": {
+        "tr": "Üretim verisi artık gün sonunda değil, iş yapılırken kayda giriyor. Aynı verinin hem kâğıda hem ERP'ye yazılması sona erdi ve elle girişten kaynaklanan hatalar azaldı.\n\nSipariş durumunu öğrenmek için atölyeye gitmek gerekmiyor; satış ve planlama ekipleri ilerlemeyi panelden takip edebiliyor. Muhasebe süreçleri ise alışılmış ERP üzerinde değişmeden devam ediyor. Kaynak kod ve dokümantasyon işletmeye teslim edildi.",
+        "en": "Production data is now recorded while the work is being done, not at the end of the day. Writing the same data both on paper and into the ERP has ended, and errors caused by manual entry have decreased.\n\nSales and planning teams can follow progress on the dashboard instead of walking to the shop floor, while accounting continues unchanged in the familiar ERP. The source code and documentation were handed over to the company."
+      },
+      "services": [
+        "erp-sistemleri",
+        "web-yazilim"
+      ],
+      "tech": "Node.js, PostgreSQL, Vue.js, REST API, ERP bridge service, Barcode"
+    },
+    {
+      "slug": "lumo-paper-supermarket-pilot",
+      "visible": false,
+      "year": "",
+      "image": "",
+      "title": {
+        "tr": "Süpermarket şubesinde Lumo Paper pilot uygulaması",
+        "en": "Lumo Paper pilot in a supermarket branch"
+      },
+      "client": {
+        "tr": "Bölgesel süpermarket zinciri (örnek)",
+        "en": "Regional supermarket chain (example)"
+      },
+      "sector": {
+        "tr": "Perakende",
+        "en": "Retail"
+      },
+      "summary": {
+        "tr": "Bir süpermarket şubesinde kâğıt raf etiketlerinin Lumo Paper e-kâğıt etiketlerle değiştirilmesi ve fiyatların ERP'den otomatik olarak etiketlere aktarılması.",
+        "en": "Replacing paper shelf labels with Lumo Paper e-paper labels in a supermarket branch and syncing prices automatically from the ERP to the labels."
+      },
+      "challenge": {
+        "tr": "Zincirde fiyatlar merkezdeki ERP'de güncelleniyor, şubeler ise değişiklik listesini alıp etiketleri basarak rafları elle güncelliyordu. Yoğun kampanya dönemlerinde etiket değişimleri gecikiyor, raf ile kasa arasında fiyat farkları oluşabiliyordu.\n\nİşletme tüm zincire geçmeden önce elektronik raf etiketlerini tek bir şubede, gerçek koşullarda denemek istiyordu. Pilot için beklentiler:\n\n- Fiyatların mevcut ERP'den, ek veri girişi olmadan etiketlere ulaşması\n- Farklı reyonlara uygun etiket boyutları ve kampanya etiketleri\n- Şube personelinin kolayca kullanabileceği bir yönetim ekranı",
+        "en": "In the chain, prices were updated in the central ERP, and branches received a list of changes, printed labels and updated the shelves by hand. During busy promotion periods label changes fell behind, and prices could differ between the shelf and the till.\n\nBefore committing the whole chain, the company wanted to test electronic shelf labels in a single branch under real conditions. Expectations for the pilot:\n\n- Prices reaching the labels from the existing ERP without any extra data entry\n- Label sizes suited to different departments, plus promotion labels\n- A management screen that branch staff could use easily"
+      },
+      "solution": {
+        "tr": "Şubede reyon yapısına göre farklı boyutlarda Lumo Paper etiketleri kullanıldı. Mağaza kapsamını sağlayacak şekilde Lumo ağ geçitleri yerleştirildi ve şube Wi-Fi ağına bağlandı.\n\n- ERP bağlantısı, şube ağında çalışan yerel köprü yazılımı üzerinden kuruldu; fiyat değişiklikleri otomatik olarak yönetim paneline, oradan etiketlere aktarıldı.\n- Etiket tasarımcısıyla standart raf etiketi, indirimli ürün ve reyon başı şablonları hazırlandı.\n- Ürün ile etiket eşleştirmesi, personelin barkod okutarak yapabileceği bir akışla tamamlandı.\n- Pilot boyunca etiket güncelleme durumları ve pil seviyeleri panelden izlendi; şube personeline kısa bir kullanım eğitimi verildi.",
+        "en": "Lumo Paper labels in several sizes were used according to the branch's department layout. Lumo gateways were placed to cover the store and connected to the branch Wi-Fi network.\n\n- The ERP connection was set up through the local bridge application running on the branch network; price changes flowed automatically into the management panel and from there to the labels.\n- Templates for standard shelf labels, discounted products and aisle ends were prepared with the label designer.\n- Pairing products with labels was done through a flow in which staff scan barcodes.\n- Label update status and battery levels were monitored from the panel throughout the pilot, and branch staff received a short training session."
+      },
+      "result": {
+        "tr": "Pilot şubede fiyat değişiklikleri, etiket basmaya ve rafları dolaşmaya gerek kalmadan ERP'den doğrudan raflara yansıdı. Kampanyaların başlangıç ve bitişi planlanan saatte etiketlere uygulanabildi.\n\nPilot süresince toplanan gözlemler, radyo kapsamı, etiket boyutu dağılımı ve personel iş akışı açısından diğer şubelere yayılım planının hazırlanmasında kullanıldı.",
+        "en": "In the pilot branch, price changes reached the shelves directly from the ERP, with no label printing or walking the aisles. Promotions could be applied to labels at their planned start and end times.\n\nObservations gathered during the pilot on radio coverage, the mix of label sizes and staff workflow were used to prepare the rollout plan for other branches."
+      },
+      "services": [
+        "elektronik-kart-tasarimi",
+        "gomulu-yazilim",
+        "web-yazilim",
+        "erp-sistemleri"
+      ],
+      "tech": "E-paper, 2.4 GHz radio, Wi-Fi gateway, Cloud management panel, ERP bridge, REST API"
+    },
+    {
+      "slug": "ble-endustriyel-cihaz-mobil-uygulama",
+      "visible": false,
+      "year": "",
+      "image": "",
+      "title": {
+        "tr": "BLE bağlantılı endüstriyel cihaz ve mobil uygulaması",
+        "en": "BLE-connected industrial device with companion mobile app"
+      },
+      "client": {
+        "tr": "Endüstriyel ekipman üreticisi (örnek)",
+        "en": "Industrial equipment manufacturer (example)"
+      },
+      "sector": {
+        "tr": "Endüstriyel ekipman",
+        "en": "Industrial equipment"
+      },
+      "summary": {
+        "tr": "Mevcut bir endüstriyel cihaza Bluetooth Low Energy bağlantısı eklenmesi, servis ve kurulum için mobil uygulama geliştirilmesi ve cihaz firmware'inin telefon üzerinden güncellenebilmesi.",
+        "en": "Adding Bluetooth Low Energy connectivity to an existing industrial device, building a mobile app for setup and service, and enabling firmware updates from the phone."
+      },
+      "challenge": {
+        "tr": "Cihazın ayarları küçük bir ekran ve tuş takımı üzerinden, çok kademeli menülerle yapılıyordu. Saha teknisyenlerinin kurulum ve arıza tespiti uzun sürüyor, cihaz kayıtlarına ulaşmak için özel bir kablo ve bilgisayar gerekiyordu.\n\nFirmware güncellemesi ise yalnızca servis noktasında, programlayıcı ile yapılabiliyordu. Bu da sahadaki cihazlara düzeltme ulaştırmayı zorlaştırıyordu.",
+        "en": "The device was configured through a small display and keypad with multi-level menus. Installation and troubleshooting took field technicians a long time, and accessing the device logs required a special cable and a laptop.\n\nFirmware could only be updated at a service centre using a programmer, which made it difficult to deliver fixes to devices already in the field."
+      },
+      "solution": {
+        "tr": "Cihazın ana kartına BLE modülü eklenecek şekilde kart revizyonu yapıldı ve firmware'e BLE haberleşme katmanı eklendi.\n\n- Android ve iOS için tek kod tabanından geliştirilen mobil uygulama ile cihaz ayarları, canlı ölçümler ve olay kayıtları telefondan görüntülenip düzenlenebiliyor.\n- Cihaza erişim, eşleştirme ve rol bazlı yetkilendirme ile sınırlandırıldı; servis ayarları yalnızca yetkili teknisyen hesaplarında açılıyor.\n- Firmware güncellemesi uygulama üzerinden BLE ile yapılabiliyor. Bootloader yeni yazılımı ayrı bir alana alıyor, imzasını doğruluyor ve başarısız bir güncellemede önceki sürüme dönüyor.\n- Uygulama, okunan cihaz bilgilerini ve servis notlarını üreticinin web paneline aktarabiliyor.",
+        "en": "The main board was revised to add a BLE module, and a BLE communication layer was added to the firmware.\n\n- A mobile app for Android and iOS, built from a single code base, lets users view and edit device settings, live readings and event logs from their phone.\n- Access to the device is restricted through pairing and role-based permissions; service settings are only available to authorised technician accounts.\n- Firmware can be updated from the app over BLE. The bootloader receives the new image into a separate area, verifies its signature and falls back to the previous version if the update fails.\n- The app can send the device information it reads, together with service notes, to the manufacturer's web panel."
+      },
+      "result": {
+        "tr": "Kurulum ve ayar işlemleri, küçük ekran menüleri yerine telefondaki anlaşılır ekranlarla yapılıyor. Arıza tespiti için gereken kayıtlar sahada, ek donanım olmadan okunabiliyor.\n\nFirmware düzeltmeleri artık cihazın servis noktasına gelmesini beklemeden, sahadaki teknisyen tarafından güvenli şekilde yüklenebiliyor.",
+        "en": "Installation and configuration are now done on clear screens on a phone instead of small display menus. The logs needed for troubleshooting can be read in the field without extra equipment.\n\nFirmware fixes can now be installed securely by the technician on site, without waiting for the device to come to a service centre."
+      },
+      "services": [
+        "elektronik-kart-tasarimi",
+        "gomulu-yazilim",
+        "mobil-uygulama"
+      ],
+      "tech": "nRF52, Bluetooth Low Energy, C, Flutter, MCUboot, REST API"
+    }
+  ],
+  "about": {
+    "title": {
+      "tr": "Hakkımızda",
+      "en": "About us"
+    },
+    "intro": {
+      "tr": "Lumo Teknoloji, 2026 yılında kurulan bir Ar-Ge şirketidir. Gömülü yazılım, elektronik kart tasarımı, web yazılım, ERP sistemleri, IoT ve uzaktan izleme ile mobil uygulama alanlarında çalışıyoruz.\n\nDonanımı, üzerinde çalışan yazılımı ve bu donanımla konuşan web ve mobil uygulamaları aynı ekip içinde geliştiriyoruz. Kendi ürünümüz Lumo Paper elektronik raf etiketi sistemi de bu yaklaşımın bir sonucu.",
+      "en": "Lumo Teknoloji is an R&D company founded in 2026. We work on embedded software, electronic board design, web software, ERP systems, IoT and remote monitoring, and mobile apps.\n\nWe develop the hardware, the software that runs on it and the web and mobile applications that talk to it within the same team. Our own product, the Lumo Paper electronic shelf label system, grew out of this approach."
+    },
+    "story": {
+      "tr": "Elektronik bir ürün geliştirmek isteyen işletmeler çoğu zaman işi parçalara bölmek zorunda kalır: kart tasarımı bir firmaya, firmware başka birine, web paneli ve mobil uygulama da bir başka ekibe verilir. Her parça kendi içinde doğru çalışsa bile, parçalar bir araya geldiğinde sorunlar başlar. Bir haberleşme hatasının donanımdan mı, firmware'den mi yoksa sunucudan mı kaynaklandığını bulmak haftalar sürebilir ve sorumluluk taraflar arasında gidip gelir.\n\nLumo Teknoloji'yi bu sorunu yaşamamak ve yaşatmamak için kurduk. Elektronik kart, gömülü yazılım, sunucu, web ve mobil tarafı aynı ekip içinde, aynı hedefe bakarak geliştiriyoruz. Böylece bir kararın diğer katmanlara etkisini baştan görebiliyor, sorunları tek bir yerden çözebiliyoruz.\n\nİlk kendi ürünümüz Lumo Paper bu yaklaşımın sınandığı proje oldu. E-kâğıt etiketleri, bu etiketlerle haberleşen ağ geçidini, aralarındaki radyo protokolünü ve bulut yönetim panelini kendimiz geliştirdik. Ürün geliştirirken edindiğimiz deneyimi, müşterilerimizin projelerine de aktarıyoruz.\n\nAdımız ışıktan geliyor. Logomuzdaki \"o\" harfi bir güç düğmesi sembolüdür: Bir fikri açmak, onu çalışan bir ürüne dönüştürmek. Yaptığımız işi en iyi anlatan imge de bu.",
+      "en": "Companies that want to develop an electronic product often have to split the work: board design goes to one vendor, firmware to another, and the web panel and mobile app to yet another team. Even when each part works on its own, problems start when the parts are put together. Finding out whether a communication fault comes from the hardware, the firmware or the server can take weeks, and responsibility bounces between the parties.\n\nWe founded Lumo Teknoloji so that neither we nor our customers have to go through this. We develop the electronics, embedded software, server, web and mobile sides within one team, working towards the same goal. This lets us see from the start how a decision affects the other layers and solve problems in one place.\n\nOur first own product, Lumo Paper, was the project where this approach was put to the test. We developed the e-paper labels, the gateway that talks to them, the radio protocol between them and the cloud management panel ourselves. We bring the experience gained from building our own product to our customers' projects.\n\nOur name comes from light. The \"o\" in our logo is a power button symbol: switching an idea on and turning it into a working product. It is the image that best describes what we do."
+    },
+    "mission": {
+      "tr": "Donanım ve yazılımı birlikte ele alarak işletmelerin ihtiyacına uygun, sahada güvenilir çalışan ve uzun süre bakımı yapılabilen ürünler ve sistemler geliştirmek.",
+      "en": "To develop products and systems that fit our customers' needs, work reliably in the field and can be maintained for years, by treating hardware and software as one."
+    },
+    "vision": {
+      "tr": "Türkiye'de elektronik ürün ve yazılım geliştirmede, kendi ürünlerini de üreten ve iş ortaklarının uzun vadede güvendiği bir Ar-Ge şirketi olmak.",
+      "en": "To be an R&D company in Türkiye that also builds its own products, and that partners trust over the long term for electronic product and software development."
+    },
+    "values": [
+      {
+        "title": {
+          "tr": "Açıklık",
+          "en": "Transparency"
+        },
+        "text": {
+          "tr": "Neyin mümkün olduğunu, neyin riskli olduğunu ve işin hangi aşamada olduğunu açıkça söyleriz.",
+          "en": "We say clearly what is possible, what is risky and where the work stands."
+        }
+      },
+      {
+        "title": {
+          "tr": "Sorumluluk",
+          "en": "Ownership"
+        },
+        "text": {
+          "tr": "Donanımdan yazılıma kadar yaptığımız işin arkasında dururuz; sorunu başka bir katmana havale etmeyiz.",
+          "en": "We stand behind our work from hardware to software and do not pass problems on to another layer."
+        }
+      },
+      {
+        "title": {
+          "tr": "Sadelik",
+          "en": "Simplicity"
+        },
+        "text": {
+          "tr": "İhtiyacı karşılayan en sade çözümü tercih ederiz. Sade sistemler daha az bozulur, daha kolay bakılır.",
+          "en": "We prefer the simplest solution that meets the need. Simple systems break less and are easier to maintain."
+        }
+      },
+      {
+        "title": {
+          "tr": "Kalıcılık",
+          "en": "Longevity"
+        },
+        "text": {
+          "tr": "Teslimden sonrasını da düşünerek tasarlarız: güncellenebilir firmware, okunabilir kod ve eksiksiz dokümantasyon.",
+          "en": "We design with life after delivery in mind: updatable firmware, readable code and complete documentation."
+        }
+      }
+    ],
+    "timeline": [
+      {
+        "year": "2026",
+        "title": {
+          "tr": "Lumo Teknoloji kuruldu",
+          "en": "Lumo Teknoloji was founded"
+        },
+        "text": {
+          "tr": "Elektronik, gömülü yazılım ve uygulama geliştirmeyi tek çatı altında toplayan bir Ar-Ge şirketi olarak çalışmaya başladık.",
+          "en": "We started out as an R&D company bringing electronics, embedded software and application development under one roof."
+        }
+      },
+      {
+        "year": "2026",
+        "title": {
+          "tr": "Lumo Paper sistemi geliştirildi",
+          "en": "Lumo Paper system developed"
+        },
+        "text": {
+          "tr": "E-kâğıt etiketler, Wi-Fi ağ geçidi ve bulut yönetim panelinden oluşan elektronik raf etiketi sistemimiz Lumo Paper'ı geliştirdik.",
+          "en": "We developed Lumo Paper, our electronic shelf label system made up of e-paper labels, a Wi-Fi gateway and a cloud management panel."
+        }
+      }
+    ],
+    "approach": [
+      {
+        "title": {
+          "tr": "Yazılı kapsam",
+          "en": "Written scope"
+        },
+        "text": {
+          "tr": "İşe başlamadan önce gereksinimleri, teslim edilecekleri ve kabul kriterlerini birlikte yazıya dökeriz. Böylece herkes aynı şeyi bekler.",
+          "en": "Before starting, we write down the requirements, deliverables and acceptance criteria together, so everyone expects the same thing."
+        }
+      },
+      {
+        "title": {
+          "tr": "Kısa döngüler ve demolar",
+          "en": "Short iterations with demos"
+        },
+        "text": {
+          "tr": "İşi kısa döngülere böleriz ve her döngünün sonunda çalışan bir sonucu gösteririz. Yön değişikliği gerekiyorsa erkenden fark edilir.",
+          "en": "We split the work into short iterations and show a working result at the end of each one, so any change of direction is spotted early."
+        }
+      },
+      {
+        "title": {
+          "tr": "Kaynak kod ve dokümantasyon teslimi",
+          "en": "Source code and documentation handover"
+        },
+        "text": {
+          "tr": "Size özel geliştirdiğimiz projelerde kaynak kodu, şemaları, üretim dosyalarını ve dokümantasyonu teslim ederiz. Sisteminiz bize bağımlı kalmaz.",
+          "en": "For projects built for you, we hand over the source code, schematics, production files and documentation. Your system does not depend on us."
+        }
+      },
+      {
+        "title": {
+          "tr": "Uzun vadeli destek",
+          "en": "Long-term support"
+        },
+        "text": {
+          "tr": "Teslimden sonra da yanınızdayız: hata düzeltmeleri, güncellemeler ve yeni ihtiyaçlar için destek sunarız.",
+          "en": "We stay with you after delivery, providing support for bug fixes, updates and new requirements."
+        }
+      }
+    ]
+  },
+  "legal": {
+    "kvkk": {
+      "title": {
+        "tr": "KVKK Aydınlatma Metni",
+        "en": "Privacy Notice (KVKK)"
+      },
+      "body": {
+        "tr": "Bu aydınlatma metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") 10. maddesi uyarınca, internet sitemizi ziyaret eden ve iletişim formu aracılığıyla bize ulaşan kişileri kişisel verilerinin işlenmesi hakkında bilgilendirmek amacıyla hazırlanmıştır.\n\n## Veri sorumlusu\n\n[Şirket Unvanı] (\"Lumo Teknoloji\")\nAdres: [Adres]\nMERSİS No: [MERSİS No]\nE-posta: [E-posta]\nTelefon: [Telefon]\n\n## İşlenen kişisel veriler\n\n- **İletişim formu:** Ad soyad, firma adı, e-posta adresi, telefon numarası ve mesajınızın içeriği.\n- **Teknik kayıtlar:** Siteyi ziyaret ettiğinizde sunucu tarafından otomatik olarak tutulan IP adresi, tarih ve saat, talep edilen sayfa ve tarayıcı bilgisi gibi kayıtlar.\n\nMesajınızda talebinizle ilgisi olmayan kişisel veri, özellikle özel nitelikli kişisel veri paylaşmamanızı rica ederiz.\n\n## İşleme amaçları\n\n- İletişim formu ile gönderdiğiniz talep ve sorulara yanıt verilmesi\n- Talep etmeniz halinde teklif hazırlanması ve sözleşme öncesi görüşmelerin yürütülmesi\n- Sitenin güvenliğinin sağlanması, hataların tespiti ve kötüye kullanımın önlenmesi\n- Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi ve yetkili kurumların taleplerinin karşılanması\n\n## Toplama yöntemi ve hukuki sebepler\n\nKişisel verileriniz, iletişim formunu doldurmanız yoluyla ve siteyi ziyaret ettiğinizde sunucu kayıtları aracılığıyla kısmen otomatik yollarla elektronik ortamda toplanır. Verileriniz KVKK 5. maddesinin 2. fıkrasında yer alan şu hukuki sebeplere dayanılarak işlenir:\n\n- Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması (c bendi), teklif ve sözleşme öncesi süreçler için\n- Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması (ç bendi)\n- Bir hakkın tesisi, kullanılması veya korunması için zorunlu olması (e bendi)\n- İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaatleri için zorunlu olması (f bendi), taleplerinize yanıt verilmesi ve site güvenliğinin sağlanması için\n\n## Aktarım\n\nKişisel verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilerle paylaşılmaz. Veriler yalnızca yukarıdaki amaçlarla sınırlı olarak şu taraflara aktarılabilir:\n\n- Sitenin barındırıldığı sunucu ve altyapı hizmet sağlayıcısı\n- Kanunen yetkili kamu kurum ve kuruluşları ile yargı mercileri, talep halinde\n\nSitede kullanılan yazı tipleri Google Fonts hizmetinden yüklenmektedir; bu sırada IP adresiniz ve tarayıcı bilgileriniz Google'a iletilir. Hizmet sağlayıcıların yurt dışında bulunması halinde aktarım, KVKK 9. maddesinde öngörülen şartlara uygun olarak yapılır.\n\n## Saklama süresi\n\nİletişim formu verileri, talebiniz sonuçlandıktan sonra [Saklama Süresi] boyunca saklanır; bir iş ilişkisi kurulması halinde ilgili mevzuatta öngörülen süreler uygulanır. Teknik kayıtlar, güvenlik amacıyla ve mevzuatın öngördüğü süreler boyunca tutulur. Süresi dolan veriler silinir, yok edilir veya anonim hale getirilir.\n\n## Haklarınız\n\nKVKK 11. maddesi uyarınca veri sorumlusuna başvurarak:\n\n- Kişisel verilerinizin işlenip işlenmediğini öğrenme,\n- İşlenmişse buna ilişkin bilgi talep etme,\n- İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,\n- Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,\n- Eksik veya yanlış işlenmişse düzeltilmesini isteme,\n- KVKK 7. maddesindeki şartlar çerçevesinde silinmesini veya yok edilmesini isteme,\n- Düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,\n- Münhasıran otomatik sistemlerle analiz edilmesi sonucunda aleyhinize bir sonucun ortaya çıkmasına itiraz etme,\n- Kanuna aykırı işleme nedeniyle zarara uğramanız halinde zararın giderilmesini talep etme\n\nhaklarına sahipsiniz.\n\n## Başvuru\n\nTaleplerinizi, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak yazılı şekilde [Adres] adresine iletebilir veya daha önce bize bildirdiğiniz ve sistemimizde kayıtlı e-posta adresinizden [E-posta] adresine gönderebilirsiniz. Başvurunuzda ad soyad, T.C. kimlik numarası (yabancılar için uyruk ve pasaport numarası), tebligata esas adres, varsa e-posta ve telefon bilgisi ile talebinizin konusunu belirtmeniz gerekir. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır; işlemin ayrıca bir maliyet gerektirmesi halinde Kişisel Verileri Koruma Kurulu tarafından belirlenen tarifedeki ücret alınabilir.",
+        "en": "This privacy notice is provided under Article 10 of the Turkish Personal Data Protection Law No. 6698 (\"KVKK\") to inform visitors of our website and people who contact us through the contact form about how their personal data is processed.\n\n## Data controller\n\n[Şirket Unvanı] (\"Lumo Teknoloji\")\nAddress: [Adres]\nMERSIS No: [MERSİS No]\nE-mail: [E-posta]\nPhone: [Telefon]\n\n## Personal data we process\n\n- **Contact form:** Your name, company name, e-mail address, phone number and the content of your message.\n- **Technical logs:** Records kept automatically by the server when you visit the site, such as your IP address, date and time, the page requested and browser information.\n\nPlease do not include personal data that is unrelated to your request in your message, and in particular no special categories of personal data.\n\n## Purposes of processing\n\n- Responding to the requests and questions you send through the contact form\n- Preparing a quote and conducting pre-contract discussions if you ask us to\n- Keeping the site secure, detecting errors and preventing misuse\n- Meeting legal obligations and responding to requests from competent authorities\n\n## Collection method and legal bases\n\nYour personal data is collected electronically, partly by automated means, when you fill in the contact form and through server logs when you visit the site. It is processed on the following legal bases set out in Article 5(2) of the KVKK:\n\n- Processing is directly related to the conclusion or performance of a contract (point c), for quotes and pre-contract steps\n- Processing is necessary for the data controller to comply with a legal obligation (point ç)\n- Processing is necessary for the establishment, exercise or protection of a right (point e)\n- Processing is necessary for the legitimate interests of the data controller, provided it does not harm your fundamental rights and freedoms (point f), for responding to your requests and keeping the site secure\n\n## Transfers\n\nYour personal data is not sold and is not shared with third parties for marketing purposes. It may be transferred, only for the purposes above, to:\n\n- The hosting and infrastructure provider on which the site runs\n- Legally authorised public authorities and courts, upon request\n\nThe fonts used on the site are loaded from the Google Fonts service, which means your IP address and browser information are sent to Google. Where service providers are located abroad, transfers are made in accordance with the conditions laid down in Article 9 of the KVKK.\n\n## Retention\n\nContact form data is kept for [Saklama Süresi] after your request has been resolved; if a business relationship is established, the periods set by the relevant legislation apply. Technical logs are kept for security purposes and for the periods required by law. Data whose retention period has expired is deleted, destroyed or anonymised.\n\n## Your rights\n\nUnder Article 11 of the KVKK, you may apply to the data controller to:\n\n- Find out whether your personal data is processed,\n- Request information about the processing if it is,\n- Find out the purpose of processing and whether the data is used accordingly,\n- Know the third parties in Türkiye or abroad to whom the data is transferred,\n- Request correction of incomplete or inaccurate data,\n- Request erasure or destruction of the data under the conditions of Article 7 of the KVKK,\n- Request that correction, erasure or destruction be notified to the third parties to whom the data was transferred,\n- Object to an outcome against you that arises solely from analysis by automated systems,\n- Claim compensation if you suffer damage due to unlawful processing.\n\n## How to apply\n\nYou can send your request in writing to [Adres], or from an e-mail address you have previously given us and that is registered in our records to [E-posta], in accordance with the Communiqué on the Procedures and Principles of Application to the Data Controller. Your application must include your name and surname, Turkish ID number (for foreign nationals, nationality and passport number), address for notifications, e-mail and phone number if available, and the subject of your request. We will respond free of charge within 30 days at the latest; if the request involves an additional cost, a fee may be charged according to the tariff set by the Personal Data Protection Board."
+      }
+    },
+    "cookies": {
+      "title": {
+        "tr": "Çerez Politikası",
+        "en": "Cookie Policy"
+      },
+      "body": {
+        "tr": "Bu politika, [Şirket Unvanı] (\"Lumo Teknoloji\") tarafından işletilen bu internet sitesinde çerezlerin nasıl kullanıldığını açıklar.\n\n## Çerez nedir?\n\nÇerezler, bir internet sitesini ziyaret ettiğinizde tarayıcınıza kaydedilen küçük metin dosyalarıdır. Sitenin çalışması için gerekli bilgileri saklamak, ziyaretçi davranışını ölçmek veya reklam göstermek gibi farklı amaçlarla kullanılabilirler.\n\n## Çerez türleri\n\nÇerezler, kullanım süresine göre tarayıcı kapatıldığında veya oturum sona erdiğinde silinen oturum çerezleri ve belirli bir süre boyunca saklanan kalıcı çerezler olarak ayrılır. Kaynağına göre ise ziyaret ettiğiniz sitenin oluşturduğu birinci taraf çerezler ve başka bir alan adına ait hizmetlerin oluşturduğu üçüncü taraf çerezler olarak sınıflandırılır. Amaçlarına göre de zorunlu, işlevsel, analiz ve reklam çerezleri olarak gruplandırılabilir.\n\n## Sitemizde kullanılan çerezler\n\nSitemizde yalnızca sitenin çalışması için zorunlu olan çerezler kullanılır. Analiz, reklam, pazarlama veya sosyal medya amaçlı çerez kullanılmaz ve ziyaretçi davranışı izlenmez.\n\nKullandığımız tek çerez şudur:\n\n- **lumo_sid (oturum çerezi):** Yalnızca sitenin yönetim paneline giriş yapan yetkili kullanıcılar için oluşturulur. Oturumun açık tutulmasını ve yönetim panelinin yetkisiz erişime karşı korunmasını sağlar. Birinci taraf bir çerezdir, JavaScript ile okunamaz (HttpOnly) ve başka sitelere gönderilmez (SameSite=Strict). Oturum kapatıldığında veya en geç 8 saat sonra geçerliliğini yitirir.\n\nSiteyi yalnızca ziyaret eden ve yönetim paneline giriş yapmayan kullanıcılar için çerez oluşturulmaz. Yönetim paneli ayrıca bazı arayüz tercihlerini yalnızca yönetici kullanıcının tarayıcısında yerel depolama alanında saklayabilir; bu bilgi sunucuya gönderilmez.\n\n## Üçüncü taraf hizmetler\n\nSitede kullanılan yazı tipleri Google Fonts hizmetinden yüklenir. Bu hizmet sitemiz aracılığıyla çerez oluşturmaz; ancak yazı tipi dosyalarının iletilebilmesi için IP adresiniz ve tarayıcı bilgileriniz Google'a ulaşır. Bu konudaki ayrıntılar KVKK Aydınlatma Metni'nde yer almaktadır.\n\n## Hukuki sebep\n\nZorunlu çerezler, KVKK 5. maddesinin 2. fıkrasının (f) bendi kapsamında, sitenin güvenli şekilde çalışması ve yönetim panelinin korunması için meşru menfaatimize dayanılarak kullanılır. Zorunlu çerezler için açık rıza alınmaz.\n\n## Çerezleri nasıl yönetebilirsiniz?\n\nTarayıcınızın ayarlarından çerezleri görüntüleyebilir, silebilir veya engelleyebilirsiniz. Zorunlu çerezleri engellemeniz, sitenin herkese açık sayfalarını gezmenizi etkilemez; ancak yönetim paneline giriş yapılmasını engeller.\n\n## Değişiklikler\n\nİleride siteye analiz veya benzeri amaçlarla çerez kullanan bir hizmet eklenirse bu politika güncellenecek ve zorunlu olmayan çerezler, gerekli durumlarda açık rızanız alınmadan kullanılmayacaktır. Güncel politika her zaman bu sayfada yayımlanır.\n\n## İletişim\n\nÇerezlerle ilgili sorularınız için [E-posta] adresinden veya [Telefon] numarasından bize ulaşabilirsiniz.",
+        "en": "This policy explains how cookies are used on this website, operated by [Şirket Unvanı] (\"Lumo Teknoloji\").\n\n## What is a cookie?\n\nCookies are small text files stored in your browser when you visit a website. They can be used for different purposes, such as storing information the site needs in order to work, measuring visitor behaviour or showing advertising.\n\n## Types of cookies\n\nBy lifetime, cookies are divided into session cookies, which are deleted when the browser is closed or the session ends, and persistent cookies, which are kept for a set period. By origin, they are classed as first-party cookies set by the site you are visiting and third-party cookies set by services belonging to another domain. By purpose, they can be grouped as strictly necessary, functional, analytics and advertising cookies.\n\n## Cookies we use\n\nThis site uses only cookies that are strictly necessary for it to work. No analytics, advertising, marketing or social media cookies are used, and visitor behaviour is not tracked.\n\nThe only cookie we use is:\n\n- **lumo_sid (session cookie):** Set only for authorised users who log in to the site's admin panel. It keeps the session open and protects the admin panel against unauthorised access. It is a first-party cookie, cannot be read by JavaScript (HttpOnly) and is not sent to other sites (SameSite=Strict). It expires when you log out or after 8 hours at most.\n\nNo cookie is set for users who only browse the site and do not log in to the admin panel. The admin panel may also store some interface preferences in local storage, only in the admin user's browser; this information is not sent to the server.\n\n## Third-party services\n\nThe fonts used on the site are loaded from the Google Fonts service. This service does not set cookies through our site, but your IP address and browser information reach Google so that the font files can be delivered. Details are given in the Privacy Notice.\n\n## Legal basis\n\nStrictly necessary cookies are used on the basis of our legitimate interest in running the site securely and protecting the admin panel, under Article 5(2)(f) of the KVKK. Consent is not requested for strictly necessary cookies.\n\n## Managing cookies\n\nYou can view, delete or block cookies in your browser settings. Blocking strictly necessary cookies does not affect browsing the public pages of the site, but it prevents logging in to the admin panel.\n\n## Changes\n\nIf a service that uses cookies for analytics or similar purposes is added to the site in the future, this policy will be updated, and non-essential cookies will not be used without your consent where consent is required. The current policy is always published on this page.\n\n## Contact\n\nFor questions about cookies, you can reach us at [E-posta] or [Telefon]."
+      }
+    }
+  }
+}

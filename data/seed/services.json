@@ -1,0 +1,788 @@
+[
+  {
+    "slug": "gomulu-yazilim",
+    "visible": true,
+    "icon": "chip",
+    "image": "",
+    "title": { "tr": "Gömülü Yazılım", "en": "Embedded Software" },
+    "summary": {
+      "tr": "Mikrodenetleyici tabanlı cihazlar için sürücü katmanından uygulama mantığına kadar güvenilir, test edilebilir ve sahada güncellenebilir firmware geliştiriyoruz.",
+      "en": "We develop reliable, testable firmware for microcontroller-based devices, from the driver layer up to application logic, designed to be updated in the field."
+    },
+    "intro": {
+      "tr": "Gömülü yazılım, bir cihazın sahada yıllarca sorunsuz çalışıp çalışmayacağını belirleyen katmandır. STM32, ESP32, nRF52 ve benzeri mikrodenetleyiciler için **bare-metal** ya da **RTOS tabanlı** firmware yazıyoruz. Çevre birimi sürücülerinden haberleşme yığınlarına, güç yönetiminden bootloader'a kadar cihazın yazılım tarafını üstleniyoruz.\n\nÇalışmaya donanımı ve gereksinimleri birlikte okuyarak başlıyoruz. Bellek ve enerji bütçesini, zamanlama kısıtlarını ve hata senaryolarını en baştan netleştiriyoruz. Kodu modüler bir mimariyle, sürüm kontrolü altında ve otomatik derleme hattıyla geliştiriyoruz; böylece proje büyüdükçe bakım yükü kontrolden çıkmıyor. Kartı da biz tasarlıyorsak donanım ve firmware kararları aynı masada veriliyor.",
+      "en": "Embedded software is the layer that decides whether a device will run reliably in the field for years. We write **bare-metal** and **RTOS-based** firmware for STM32, ESP32, nRF52 and similar microcontrollers, covering the full software side of the device: peripheral drivers, communication stacks, power management and the bootloader.\n\nWe start by reading the hardware and the requirements together. Memory and energy budgets, timing constraints and failure scenarios are defined at the outset. The code is developed with a modular architecture, under version control and with an automated build pipeline, so maintenance effort stays under control as the project grows. When we also design the board, hardware and firmware decisions are made at the same table."
+    },
+    "features": [
+      {
+        "title": { "tr": "Sürücü ve donanım soyutlama katmanı", "en": "Drivers and hardware abstraction" },
+        "text": {
+          "tr": "ADC, DMA, timer, I2C, SPI ve UART gibi çevre birimleri için sürücüler yazıyor, donanıma bağımlı kodu bir soyutlama katmanının arkasında tutuyoruz. Böylece mikrodenetleyici değişse bile uygulama katmanı büyük ölçüde korunuyor.",
+          "en": "We write drivers for peripherals such as ADC, DMA, timers, I2C, SPI and UART, and keep hardware-dependent code behind an abstraction layer. If the microcontroller changes, most of the application layer can be kept."
+        }
+      },
+      {
+        "title": { "tr": "RTOS ve gerçek zamanlı tasarım", "en": "RTOS and real-time design" },
+        "text": {
+          "tr": "FreeRTOS veya Zephyr üzerinde görev, kuyruk ve kesme yapısını gerçek zamanlı kısıtlara göre kurguluyoruz. Stack kullanımını, öncelik tersinmesi risklerini ve watchdog davranışını tasarım aşamasında ele alıyoruz.",
+          "en": "On FreeRTOS or Zephyr we structure tasks, queues and interrupts around the real-time constraints. Stack usage, priority inversion risks and watchdog behaviour are addressed during design, not after the first field failure."
+        }
+      },
+      {
+        "title": { "tr": "Haberleşme protokolleri", "en": "Communication protocols" },
+        "text": {
+          "tr": "Modbus RTU/TCP, CAN, RS-485, BLE, LoRaWAN, Wi-Fi ve MQTT gibi protokolleri cihazın ihtiyacına göre entegre ediyoruz. Gerektiğinde cihazınıza özel, sürümlenebilir ve CRC korumalı bir ikili protokol de tasarlıyoruz.",
+          "en": "We integrate protocols such as Modbus RTU/TCP, CAN, RS-485, BLE, LoRaWAN, Wi-Fi and MQTT according to what the device needs. Where required, we also design a versioned, CRC-protected binary protocol specific to your device."
+        }
+      },
+      {
+        "title": { "tr": "Bootloader ve OTA güncelleme", "en": "Bootloader and OTA updates" },
+        "text": {
+          "tr": "Kablolu veya kablosuz güncelleme için bootloader geliştiriyor, imaj doğrulama (CRC, dijital imza) ve A/B bölümleme ile yarıda kalan bir güncellemenin cihazı kullanılamaz hale getirmesini önlüyoruz. Projeye uygunsa MCUboot gibi açık kaynak çözümleri kullanıyoruz.",
+          "en": "We build bootloaders for wired or wireless updates and use image verification (CRC, digital signatures) and A/B partitioning so an interrupted update cannot brick the device. Where it fits the project, we use open-source options such as MCUboot."
+        }
+      },
+      {
+        "title": { "tr": "Düşük güç tüketimi", "en": "Low-power design" },
+        "text": {
+          "tr": "Pille çalışan cihazlarda uyku modlarını, uyanma kaynaklarını ve çevre birimlerinin güç durumlarını planlıyoruz. Akım tüketimini ölçüm cihazıyla gerçek kullanım profili üzerinden doğruluyor, pil ömrü hesabını ölçülen değerlere dayandırıyoruz.",
+          "en": "For battery-powered devices we plan sleep modes, wake-up sources and peripheral power states. Current consumption is verified with measurement equipment against a realistic usage profile, and battery life estimates are based on measured values."
+        }
+      },
+      {
+        "title": { "tr": "Test ve kod kalitesi", "en": "Testing and code quality" },
+        "text": {
+          "tr": "Donanımdan bağımsız modülleri Unity veya CppUTest gibi araçlarla birim testinden geçiriyor, statik analiz ve kod incelemesiyle hataları erken yakalıyoruz. Her commit sürekli entegrasyon hattında derleniyor ve sürümler izlenebilir şekilde etiketleniyor.",
+          "en": "Hardware-independent modules are unit tested with tools such as Unity or CppUTest, and static analysis plus code review catch defects early. Every commit is built in a continuous integration pipeline and releases are tagged so they can be traced."
+        }
+      }
+    ],
+    "deliverables": {
+      "tr": "Kaynak kodun tamamı, sürüm geçmişiyle birlikte git deposu olarak\nTekrarlanabilir derleme ortamı ve CI yapılandırması\nYazılım mimarisi ve modül dokümantasyonu\nHaberleşme protokolü, register ve komut tanımları\nBootloader, OTA akışı ve üretimde programlama talimatı\nTest raporları ve bilinen kısıtlar listesi",
+      "en": "Complete source code with full history as a git repository\nReproducible build environment and CI configuration\nSoftware architecture and module documentation\nCommunication protocol, register and command definitions\nBootloader, OTA flow and production programming instructions\nTest reports and a list of known limitations"
+    },
+    "tech": "STM32, ESP32, nRF52, RP2040, FreeRTOS, Zephyr, ESP-IDF, C, C++, Rust, CMake, MCUboot, Modbus, CAN, BLE, LoRaWAN, MQTT, Unity, CppUTest, GitHub Actions, GitLab CI",
+    "useCases": [
+      {
+        "title": { "tr": "Endüstriyel sensör ve kontrol cihazları", "en": "Industrial sensor and control devices" },
+        "text": {
+          "tr": "Modbus veya CAN üzerinden PLC ve SCADA sistemlerine bağlanan, sahada uzun süre kesintisiz çalışması gereken ölçüm ve kontrol kartları.",
+          "en": "Measurement and control boards that connect to PLC and SCADA systems over Modbus or CAN and must run without interruption for long periods."
+        }
+      },
+      {
+        "title": { "tr": "Pille çalışan kablosuz cihazlar", "en": "Battery-powered wireless devices" },
+        "text": {
+          "tr": "BLE veya LoRa ile veri gönderen, pil ömrünün yıl mertebesinde hedeflendiği sayaç, etiket ve takip cihazları.",
+          "en": "Meters, tags and trackers that send data over BLE or LoRa, where battery life is targeted in years."
+        }
+      },
+      {
+        "title": { "tr": "Mevcut firmware'in yenilenmesi", "en": "Reworking existing firmware" },
+        "text": {
+          "tr": "Bakımı zorlaşmış, belgelenmemiş bir kod tabanının analiz edilip modüler yapıya taşınması ya da tedariki biten bir mikrodenetleyiciden yenisine geçiş.",
+          "en": "Analysing an undocumented, hard-to-maintain codebase and moving it to a modular structure, or migrating from a microcontroller that is no longer available."
+        }
+      },
+      {
+        "title": { "tr": "Prototipten üretime geçiş", "en": "From prototype to production" },
+        "text": {
+          "tr": "Geliştirme kiti üzerinde çalışan bir prototipin; üretim kartı, üretim testleri ve güncelleme altyapısı olan bir ürüne dönüştürülmesi.",
+          "en": "Turning a prototype running on a development kit into a product with a production board, production tests and an update mechanism."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "tr": "Kaynak kodun sahibi kim olur?", "en": "Who owns the source code?" },
+        "a": {
+          "tr": "Proje bedeli ödendiğinde geliştirilen kaynak kodun tüm hakları size devredilir ve depo erişimi sizde olur. Kullanılan açık kaynak kütüphaneler kendi lisanslarına tabidir; bunları baştan listeleyip lisans uyumluluğunu sizinle birlikte değerlendiriyoruz.",
+          "en": "Once the project is paid for, all rights to the source code we develop are transferred to you and you hold the repository. Open-source libraries remain under their own licences; we list them up front and review licence compatibility with you."
+        }
+      },
+      {
+        "q": { "tr": "Mevcut donanımımız ve kodumuz üzerinde çalışabilir misiniz?", "en": "Can you work on our existing hardware and code?" },
+        "a": {
+          "tr": "Evet. Önce şematiği ve mevcut kodu inceleyip bir durum değerlendirmesi hazırlıyoruz. Ardından kodu iyileştirmenin mi yoksa belirli modülleri yeniden yazmanın mı daha mantıklı olduğunu gerekçeleriyle öneriyoruz.",
+          "en": "Yes. We first review the schematic and the existing code and write up an assessment. We then recommend, with reasons, whether to improve the current code or rewrite specific modules."
+        }
+      },
+      {
+        "q": { "tr": "Bir firmware projesi ne kadar sürer?", "en": "How long does a firmware project take?" },
+        "a": {
+          "tr": "Süre; protokol sayısına, donanımın olgunluğuna ve test gereksinimlerine göre ciddi şekilde değişir. Gereksinimleri netleştirdikten sonra aşamalara bölünmüş bir plan ve her aşama için süre tahmini paylaşıyoruz.",
+          "en": "It varies considerably with the number of protocols, the maturity of the hardware and the testing requirements. Once requirements are clear, we share a phased plan with a time estimate for each phase."
+        }
+      },
+      {
+        "q": { "tr": "Teslimden sonra destek veriyor musunuz?", "en": "Do you provide support after delivery?" },
+        "a": {
+          "tr": "Teslimden sonra hata düzeltmeleri için bir destek süresi tanımlıyoruz. Yeni özellikler, yeni donanım revizyonları veya sertifikasyon testlerinde çıkan değişiklikler için ayrıca bakım anlaşması yapabiliyoruz.",
+          "en": "We define a support period for bug fixes after delivery. For new features, new hardware revisions or changes that come up during certification testing, we can agree on a separate maintenance contract."
+        }
+      }
+    ],
+    "seo": {
+      "title": { "tr": "Gömülü Yazılım ve Firmware Geliştirme | Lumo Teknoloji", "en": "Embedded Software & Firmware Development | Lumo Teknoloji" },
+      "description": {
+        "tr": "STM32, ESP32 ve nRF52 için RTOS tabanlı firmware, sürücü geliştirme, OTA güncelleme, düşük güç tasarımı ve Modbus, CAN, BLE entegrasyonu yapıyoruz.",
+        "en": "Firmware development for STM32, ESP32 and nRF52: drivers, FreeRTOS and Zephyr, OTA updates, low-power design and Modbus, CAN and BLE integration."
+      }
+    }
+  },
+  {
+    "slug": "elektronik-kart-tasarimi",
+    "visible": true,
+    "icon": "board",
+    "image": "",
+    "title": { "tr": "Elektronik Kart Tasarımı", "en": "Electronic Board (PCB) Design" },
+    "summary": {
+      "tr": "Şematikten üretime hazır PCB dosyalarına kadar, üretilebilirliği ve test edilebilirliği baştan düşünülmüş elektronik kartlar tasarlıyoruz.",
+      "en": "We design electronic boards from schematic to production-ready PCB files, with manufacturability and testability considered from the start."
+    },
+    "intro": {
+      "tr": "Bir kartın başarısı yalnızca şematiğin doğru olmasına bağlı değildir. Bileşen seçimi, katman yapısı, güç dağıtımı, yerleşim ve üretim koşulları birlikte ele alınmadığında prototip çalışsa bile seri üretimde sorunlar çıkar. Bu yüzden kartı **gereksinim, şematik, yerleşim ve üretim** aşamalarını birbirine bağlayarak tasarlıyoruz.\n\nTasarım sürecinde tedarik edilebilirliği, maliyeti ve muhafaza kısıtlarını sizinle birlikte değerlendiriyoruz. Prototip kartları devreye alıyor, ölçümlerle doğruluyor ve gereken revizyonları yapıyoruz. Firmware'i de aynı ekip yazdığında, bir hatanın donanımda mı yazılımda mı olduğunu bulmak için harcanan ayıklama süresi belirgin şekilde kısalıyor.",
+      "en": "A board's success depends on more than a correct schematic. If component selection, stack-up, power distribution, layout and manufacturing conditions are not handled together, problems appear in series production even when the prototype works. That is why we design boards by linking the **requirements, schematic, layout and manufacturing** stages.\n\nDuring design we review availability, cost and enclosure constraints with you. We bring up the prototype boards, verify them with measurements and make the necessary revisions. When the same team also writes the firmware, the time spent working out whether a fault is in hardware or software drops noticeably."
+    },
+    "features": [
+      {
+        "title": { "tr": "Şematik tasarım ve bileşen seçimi", "en": "Schematic design and component selection" },
+        "text": {
+          "tr": "Gereksinimlerden yola çıkarak blok diyagram ve şematik hazırlıyor, bileşenleri teknik uygunluk, ömür döngüsü (EOL/NRND durumu) ve stok durumuna göre seçiyoruz. Kritik parçalar için muadil seçenekleri baştan belirliyoruz.",
+          "en": "Starting from the requirements, we prepare a block diagram and schematic, selecting components by technical fit, lifecycle status (EOL/NRND) and stock availability. Second sources for critical parts are identified from the start."
+        }
+      },
+      {
+        "title": { "tr": "Çok katmanlı PCB yerleşimi", "en": "Multilayer PCB layout" },
+        "text": {
+          "tr": "İki katmandan sekiz ve üzeri katmana kadar kartlarda katman dizilimini, empedans kontrollü hatları ve USB, Ethernet, LVDS gibi diferansiyel çiftleri tasarlıyoruz. Yüksek akım, yüksek gerilim ve RF bölgeleri için izolasyon mesafelerini ve yerleşim kurallarını uyguluyoruz.",
+          "en": "On boards from two to eight or more layers, we define the stack-up, impedance-controlled traces and differential pairs such as USB, Ethernet and LVDS. Clearance, creepage and layout rules are applied for high-current, high-voltage and RF areas."
+        }
+      },
+      {
+        "title": { "tr": "Güç elektroniği ve koruma", "en": "Power electronics and protection" },
+        "text": {
+          "tr": "Lineer regülatör, DC-DC dönüştürücü, pil şarj ve koruma devrelerini verim, ısıl yük ve gürültü açısından değerlendirerek tasarlıyoruz. Ters polarite, aşırı gerilim ve ESD korumalarını giriş katında ele alıyoruz.",
+          "en": "Linear regulators, DC-DC converters, battery charging and protection circuits are designed with efficiency, thermal load and noise in mind. Reverse polarity, overvoltage and ESD protection are handled at the input stage."
+        }
+      },
+      {
+        "title": { "tr": "Üretilebilirlik ve test edilebilirlik (DFM/DFT)", "en": "Design for manufacturing and test (DFM/DFT)" },
+        "text": {
+          "tr": "Kartı üreticinin kabiliyetlerine göre (minimum yol genişliği, via tipi, panel yapısı) tasarlıyor, montajı kolaylaştıran yerleşim kurallarına uyuyoruz. Test noktalarını, programlama konnektörünü ve gerekirse iğneli test fikstürü için uygun yerleşimi baştan planlıyoruz.",
+          "en": "Boards are designed to the manufacturer's capabilities (minimum trace width, via types, panelisation) and follow layout rules that simplify assembly. Test points, the programming connector and, where needed, a layout suitable for a bed-of-nails fixture are planned from the start."
+        }
+      },
+      {
+        "title": { "tr": "EMC ön uyumluluk", "en": "EMC pre-compliance" },
+        "text": {
+          "tr": "Topraklama, dönüş akım yolları, filtreleme ve ekranlama kararlarını tasarım aşamasında veriyoruz. Sertifikasyon testine girmeden önce olası emisyon ve bağışıklık sorunlarını azaltacak yerleşim tercihleri yapıyor, riskli noktaları raporluyoruz.",
+          "en": "Grounding, return current paths, filtering and shielding decisions are made during design. Before certification testing, we make layout choices that reduce likely emission and immunity issues and document the remaining risk points."
+        }
+      },
+      {
+        "title": { "tr": "Prototip devreye alma ve doğrulama", "en": "Prototype bring-up and verification" },
+        "text": {
+          "tr": "Gelen prototip kartlarda güç rayı kontrollerini, osiloskop ve lojik analizör ölçümlerini yapıyor, bulguları bir doğrulama raporunda topluyoruz. Tespit edilen sorunlar bir sonraki revizyonda düzeltiliyor ve değişiklikler kayıt altına alınıyor.",
+          "en": "On incoming prototype boards we check power rails, take oscilloscope and logic analyser measurements and collect the findings in a verification report. Issues found are fixed in the next revision and every change is recorded."
+        }
+      }
+    ],
+    "deliverables": {
+      "tr": "Şematik ve PCB kaynak dosyaları (KiCad veya Altium)\nÜretim dosyaları: Gerber, drill, pick&place ve montaj çizimi\nÜretici parça numaralı ve muadilli malzeme listesi (BOM)\nKatman dizilimi ve empedans gereksinimleri dokümanı\nMuhafaza uyum kontrolü için 3B model (STEP)\nPrototip doğrulama raporu ve revizyon notları\nTest noktası listesi ve üretim testi önerileri",
+      "en": "Schematic and PCB source files (KiCad or Altium)\nManufacturing files: Gerber, drill, pick-and-place and assembly drawing\nBill of materials with manufacturer part numbers and alternates\nStack-up and impedance requirements document\n3D model (STEP) for enclosure fit checks\nPrototype verification report and revision notes\nTest point list and production test recommendations"
+    },
+    "tech": "KiCad, Altium Designer, LTspice, STM32, ESP32, nRF52, USB, Ethernet, RS-485, CAN, DC-DC, Li-ion BMS, Gerber X2, ODB++, IPC-2221, IPC-7351, STEP",
+    "useCases": [
+      {
+        "title": { "tr": "Endüstriyel kontrol ve G/Ç kartları", "en": "Industrial control and I/O boards" },
+        "text": {
+          "tr": "İzoleli dijital ve analog girişleri, röle çıkışları ve RS-485 veya CAN haberleşmesi olan, panoya monte edilen kartlar.",
+          "en": "Panel-mounted boards with isolated digital and analogue inputs, relay outputs and RS-485 or CAN communication."
+        }
+      },
+      {
+        "title": { "tr": "Kablosuz sensör düğümleri", "en": "Wireless sensor nodes" },
+        "text": {
+          "tr": "Anten yerleşiminin ve güç tüketiminin kritik olduğu, BLE, LoRa veya Wi-Fi modüllü, kompakt ve pille çalışan kartlar.",
+          "en": "Compact, battery-powered boards with BLE, LoRa or Wi-Fi modules, where antenna placement and power consumption are critical."
+        }
+      },
+      {
+        "title": { "tr": "Tedariki biten parça nedeniyle yeniden tasarım", "en": "Redesign after component obsolescence" },
+        "text": {
+          "tr": "Artık bulunamayan bir mikrodenetleyici veya bileşen yüzünden mevcut kartın, işlevleri korunarak güncel parçalarla yeniden tasarlanması.",
+          "en": "Redesigning an existing board with current parts, keeping its functions, because a microcontroller or component can no longer be sourced."
+        }
+      },
+      {
+        "title": { "tr": "Geliştirme kitinden ürün kartına", "en": "From development kit to product board" },
+        "text": {
+          "tr": "Kablolarla birbirine bağlanmış modüllerden oluşan bir prototipin, muhafazaya oturan tek parça bir üretim kartına dönüştürülmesi.",
+          "en": "Turning a prototype built from wired-together modules into a single production board that fits the enclosure."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "tr": "Tasarım dosyaları bize ait mi olacak?", "en": "Will we own the design files?" },
+        "a": {
+          "tr": "Evet. Şematik, PCB kaynak dosyaları ve üretim çıktıları proje sonunda size teslim edilir; kartı dilediğiniz üreticiye ürettirebilirsiniz. Projeye başlamadan önce gizlilik sözleşmesi (NDA) da imzalayabiliriz.",
+          "en": "Yes. Schematic, PCB source files and manufacturing outputs are handed over at the end of the project, and you can have the board built by any manufacturer you choose. We can also sign a non-disclosure agreement (NDA) before starting."
+        }
+      },
+      {
+        "q": { "tr": "Kart üretimini ve dizgisini de siz mi yapıyorsunuz?", "en": "Do you also manufacture and assemble the boards?" },
+        "a": {
+          "tr": "Biz tasarım ve doğrulama tarafını üstleniyoruz. Prototip üretimi ve dizgisi için üretici seçimi, dosya hazırlığı ve sipariş sürecini sizin adınıza takip edebilir ya da kendi üreticinizle çalışmanız için gereken tüm dosyaları hazırlayabiliriz.",
+          "en": "We handle design and verification. For prototype fabrication and assembly, we can manage manufacturer selection, file preparation and ordering on your behalf, or prepare everything you need to work with your own manufacturer."
+        }
+      },
+      {
+        "q": { "tr": "Bir kart tasarımı ne kadar sürer?", "en": "How long does a board design take?" },
+        "a": {
+          "tr": "Basit iki katmanlı bir kart ile yüksek hızlı arayüzleri olan çok katmanlı bir kart arasında ciddi fark vardır; bileşen tedarik süreleri de takvimi etkiler. Gereksinimleri inceledikten sonra şematik, yerleşim ve prototip aşamaları için ayrı ayrı süre tahmini veriyoruz.",
+          "en": "A simple two-layer board and a multilayer board with high-speed interfaces are very different jobs, and component lead times also affect the schedule. After reviewing the requirements, we give separate estimates for the schematic, layout and prototype phases."
+        }
+      },
+      {
+        "q": { "tr": "Kartın CE veya EMC testlerinden geçeceğini garanti ediyor musunuz?", "en": "Do you guarantee the board will pass CE or EMC testing?" },
+        "a": {
+          "tr": "Hiçbir tasarımcı test sonucunu önceden garanti edemez. Biz EMC ve elektriksel güvenlik gereksinimlerini tasarım kurallarına yansıtıyor ve riskli noktaları raporluyoruz. Test sırasında bir sorun çıkarsa analizde ve düzeltme revizyonunda destek veriyoruz.",
+          "en": "No designer can guarantee a test result in advance. We reflect EMC and electrical safety requirements in the design rules and report the risk points. If an issue comes up during testing, we support the analysis and the corrective revision."
+        }
+      }
+    ],
+    "seo": {
+      "title": { "tr": "Elektronik Kart ve PCB Tasarımı | Lumo Teknoloji", "en": "Electronic Board & PCB Design | Lumo Teknoloji" },
+      "description": {
+        "tr": "Şematik, çok katmanlı PCB yerleşimi, DFM/DFT ve EMC ön uyumluluk odaklı elektronik kart tasarımı. Gerber, BOM ve prototip doğrulama raporu teslim edilir.",
+        "en": "Electronic board design covering schematics, multilayer PCB layout, DFM/DFT and EMC pre-compliance. You receive Gerbers, a BOM and a prototype test report."
+      }
+    }
+  },
+  {
+    "slug": "web-yazilim",
+    "visible": true,
+    "icon": "web",
+    "image": "",
+    "title": { "tr": "Web Yazılımı", "en": "Web Software" },
+    "summary": {
+      "tr": "İş süreçlerinize uygun web uygulamaları, yönetim panelleri ve API'ler geliştiriyor; bakımı kolay, güvenli ve büyümeye açık bir altyapı kuruyoruz.",
+      "en": "We build web applications, admin panels and APIs that fit your workflows, on a secure foundation that is easy to maintain and ready to grow."
+    },
+    "intro": {
+      "tr": "Hazır paketlerin karşılamadığı iş akışları için özel web uygulamaları geliştiriyoruz. Müşteri portalları, bayi ve saha ekibi panelleri, sipariş ve rezervasyon sistemleri, cihaz yönetim arayüzleri ya da kurumsal web siteleri; hepsinde önce süreci anlamaya, sonra ekranları tasarlamaya odaklanıyoruz.\n\nUygulamaları **REST veya GraphQL API** üzerine kurulu, rol tabanlı yetkilendirmesi olan ve otomatik testlerle desteklenen bir yapıda geliştiriyoruz. Kod incelemesi, sürekli entegrasyon ve ayrı geliştirme, test ve canlı ortamları işin standart parçası. Teslimden sonra uygulamanın başka bir ekip tarafından da devralınabilmesi için okunabilir koda ve dokümantasyona önem veriyoruz.",
+      "en": "We develop custom web applications for workflows that off-the-shelf packages do not cover: customer portals, dealer and field team panels, ordering and booking systems, device management interfaces and corporate websites. In each case we focus on understanding the process first and designing the screens second.\n\nApplications are built on a **REST or GraphQL API**, with role-based authorisation and automated tests. Code review, continuous integration and separate development, staging and production environments are a standard part of the work. We put weight on readable code and documentation so that another team can take the application over after delivery."
+    },
+    "features": [
+      {
+        "title": { "tr": "İhtiyaç analizi ve arayüz tasarımı", "en": "Requirements and interface design" },
+        "text": {
+          "tr": "Kullanıcı rollerini ve iş akışlarını birlikte çıkarıyor, kodlamaya başlamadan önce wireframe ve tıklanabilir prototipler hazırlıyoruz. Böylece ekran ve akış değişiklikleri en ucuz oldukları aşamada yapılıyor.",
+          "en": "We map user roles and workflows with you and prepare wireframes and clickable prototypes before coding starts. Changes to screens and flows are made at the stage where they cost the least."
+        }
+      },
+      {
+        "title": { "tr": "Backend ve API geliştirme", "en": "Backend and API development" },
+        "text": {
+          "tr": "Node.js, .NET veya Python ile OpenAPI (Swagger) ile belgelenmiş REST API'ler geliştiriyoruz. Doğrulama, hata yönetimi, sayfalama ve sürümleme gibi konuları baştan tutarlı bir standarda bağlıyoruz.",
+          "en": "We build REST APIs in Node.js, .NET or Python, documented with OpenAPI (Swagger). Validation, error handling, pagination and versioning follow a consistent standard from day one."
+        }
+      },
+      {
+        "title": { "tr": "Modern ön yüz", "en": "Modern frontend" },
+        "text": {
+          "tr": "React, Next.js veya Vue ile hızlı, mobil uyumlu ve erişilebilirlik kurallarına dikkat eden arayüzler yazıyoruz. Kurumsal sitelerde arama motoru uyumu için sunucu tarafı render ve yapılandırılmış veri kullanıyoruz.",
+          "en": "We write fast, responsive interfaces with React, Next.js or Vue that respect accessibility guidelines. For corporate sites we use server-side rendering and structured data for search engine visibility."
+        }
+      },
+      {
+        "title": { "tr": "Güvenlik", "en": "Security" },
+        "text": {
+          "tr": "OWASP Top 10 risklerini (enjeksiyon, XSS, yetki aşımı gibi) dikkate alarak geliştiriyor, parolaları güvenli algoritmalarla saklıyor, oturum ve yetki kontrollerini sunucu tarafında yapıyoruz. Bağımlılıkları bilinen güvenlik açıklarına karşı düzenli olarak tarıyoruz.",
+          "en": "We develop with the OWASP Top 10 risks in mind (injection, XSS, broken access control and others), store passwords with secure algorithms and enforce session and permission checks on the server. Dependencies are scanned regularly for known vulnerabilities."
+        }
+      },
+      {
+        "title": { "tr": "Veritabanı ve performans", "en": "Database and performance" },
+        "text": {
+          "tr": "PostgreSQL, MySQL veya MongoDB üzerinde veri modelini gerçek sorgu yüküne göre tasarlıyor, indeksleme ve Redis ile önbellekleme yaparak yanıt sürelerini düşük tutuyoruz. Yedekleme ve geri yükleme planını canlıya geçmeden önce belirleyip deniyoruz.",
+          "en": "We design the data model on PostgreSQL, MySQL or MongoDB around the actual query load and keep response times low with indexing and Redis caching. The backup and restore plan is defined and tested before go-live."
+        }
+      },
+      {
+        "title": { "tr": "Dağıtım ve işletim", "en": "Deployment and operations" },
+        "text": {
+          "tr": "Uygulamayı Docker konteynerleriyle paketliyor, CI/CD hattında test ederek kendi sunucunuza veya bulut ortamına dağıtıyoruz. Loglama, hata takibi ve erişilebilirlik izlemesiyle canlıdaki sorunları hızla görünür kılıyoruz.",
+          "en": "The application is packaged in Docker containers, tested in a CI/CD pipeline and deployed to your own server or a cloud environment. Logging, error tracking and uptime monitoring make production issues visible quickly."
+        }
+      }
+    ],
+    "deliverables": {
+      "tr": "Kaynak kodun tamamı ve sürüm geçmişi (git deposu)\nAPI dokümantasyonu (OpenAPI/Swagger)\nVeritabanı şeması ve migration dosyaları\nDocker yapılandırması ve CI/CD hattı\nKurulum, yapılandırma ve yedekleme talimatları\nYönetici kullanım kılavuzu\nOtomatik test seti ve ayrı test ortamı",
+      "en": "Complete source code and version history (git repository)\nAPI documentation (OpenAPI/Swagger)\nDatabase schema and migration files\nDocker configuration and CI/CD pipeline\nInstallation, configuration and backup instructions\nAdministrator user guide\nAutomated test suite and a separate staging environment"
+    },
+    "tech": "Node.js, TypeScript, Express, NestJS, .NET, Python, React, Next.js, Vue, PostgreSQL, MySQL, MongoDB, Redis, Docker, Nginx, GitHub Actions, OpenAPI, Playwright",
+    "useCases": [
+      {
+        "title": { "tr": "Müşteri ve bayi portalları", "en": "Customer and dealer portals" },
+        "text": {
+          "tr": "Siparişlerin, faturaların ve destek taleplerinin tek yerden izlendiği, rol bazlı erişimi olan portallar.",
+          "en": "Portals with role-based access where orders, invoices and support requests are tracked in one place."
+        }
+      },
+      {
+        "title": { "tr": "Cihaz ve filo yönetim panelleri", "en": "Device and fleet management panels" },
+        "text": {
+          "tr": "Sahadaki cihazların durumunu, yapılandırmasını ve yazılım güncellemelerini yöneten web arayüzleri.",
+          "en": "Web interfaces for managing the status, configuration and software updates of devices in the field."
+        }
+      },
+      {
+        "title": { "tr": "Excel ile yürüyen süreçlerin uygulamaya taşınması", "en": "Moving spreadsheet-based processes into an application" },
+        "text": {
+          "tr": "Paylaşılan tablolarla yönetilen teklif, stok veya iş takibi süreçlerinin; yetkilendirmesi ve işlem kaydı olan bir web uygulamasına dönüştürülmesi.",
+          "en": "Turning quoting, inventory or job tracking processes run on shared spreadsheets into a web application with permissions and an audit trail."
+        }
+      },
+      {
+        "title": { "tr": "Kurumsal web siteleri", "en": "Corporate websites" },
+        "text": {
+          "tr": "İçeriği yönetim panelinden güncellenebilen, çok dilli, hızlı açılan ve arama motorlarına uygun kurumsal siteler.",
+          "en": "Multilingual, fast-loading, search-friendly corporate sites whose content is updated from an admin panel."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "tr": "Hazır bir CMS mi kullanıyorsunuz, yoksa sıfırdan mı yazıyorsunuz?", "en": "Do you use an existing CMS or build from scratch?" },
+        "a": {
+          "tr": "İhtiyaca göre karar veriyoruz. İçerik ağırlıklı bir site için mevcut bir CMS mantıklı olabilir; iş kuralları özel olan bir uygulamada ise özel geliştirme uzun vadede daha az sorun çıkarır. Seçeneklerin artı ve eksilerini teklif aşamasında açıkça yazıyoruz.",
+          "en": "It depends on the need. For a content-heavy site an existing CMS can make sense, while an application with specific business rules usually causes fewer problems long term if it is custom built. We set out the pros and cons of each option in the proposal."
+        }
+      },
+      {
+        "q": { "tr": "Mevcut uygulamamızı devralıp geliştirebilir misiniz?", "en": "Can you take over and extend our existing application?" },
+        "a": {
+          "tr": "Evet. Önce kodu, altyapıyı ve bağımlılıkları inceleyip teknik bir durum raporu hazırlıyoruz. Kritik güvenlik ve kararlılık sorunlarını öncelikli olarak ele alıyor, yeni geliştirmeleri bunun üzerine planlıyoruz.",
+          "en": "Yes. We first review the code, infrastructure and dependencies and prepare a technical assessment. Critical security and stability issues are handled first, and new development is planned on top of that."
+        }
+      },
+      {
+        "q": { "tr": "Barındırma (hosting) hizmeti veriyor musunuz?", "en": "Do you provide hosting?" },
+        "a": {
+          "tr": "Uygulamayı kendi sunucunuza, tercih ettiğiniz bulut sağlayıcısına ya da bizim yöneteceğimiz bir ortama kurabiliriz. Hangi seçenek seçilirse seçilsin sunucu erişimleri ve yedekler size de açık olur.",
+          "en": "We can deploy the application to your own server, a cloud provider of your choice, or an environment we manage. Whichever option you choose, you keep access to the servers and the backups."
+        }
+      },
+      {
+        "q": { "tr": "Kişisel veriler ve KVKK konusunda nasıl çalışıyorsunuz?", "en": "How do you handle personal data and KVKK/GDPR?" },
+        "a": {
+          "tr": "Kişisel veri işleyen uygulamalarda veri minimizasyonu, erişim kayıtları, şifreleme ve saklama sürelerini tasarıma dahil ediyoruz. Hukuki uyumluluk değerlendirmesi hukuk danışmanınızın alanıdır; biz teknik tedbirlerin doğru uygulanmasını sağlıyoruz.",
+          "en": "In applications that process personal data, we build data minimisation, access logging, encryption and retention periods into the design. The legal compliance assessment belongs to your legal advisor; our part is implementing the technical measures correctly."
+        }
+      }
+    ],
+    "seo": {
+      "title": { "tr": "Web Yazılımı ve Özel Uygulama Geliştirme | Lumo Teknoloji", "en": "Custom Web Application Development | Lumo Teknoloji" },
+      "description": {
+        "tr": "İş süreçlerinize özel web uygulamaları, yönetim panelleri ve REST API'ler. React, Node.js ve PostgreSQL ile güvenli, test edilmiş ve belgelenmiş yazılım.",
+        "en": "Custom web applications, admin panels and REST APIs built for your workflows with React, Node.js and PostgreSQL. Secure, tested and documented code."
+      }
+    }
+  },
+  {
+    "slug": "erp-sistemleri",
+    "visible": true,
+    "icon": "erp",
+    "image": "",
+    "title": { "tr": "ERP Sistemleri", "en": "ERP Systems" },
+    "summary": {
+      "tr": "İşletmenize özel ERP ve MES modülleri geliştiriyor, mevcut muhasebe ve ERP yazılımlarınızla veri alışverişini otomatik hale getiriyoruz.",
+      "en": "We develop ERP and MES modules tailored to your business and automate data exchange with the accounting and ERP software you already use."
+    },
+    "intro": {
+      "tr": "Her işletmenin üretim, stok ve satış süreci kendine özgüdür. Hazır ERP paketleri bu süreçleri çoğu zaman kendi kalıbına uydurmaya zorlar; sonuçta ekipler tabloların ve ara çözümlerin arasında kaybolur. Biz süreci pakete uydurmak yerine **sürecinize uyan** ERP ve MES modülleri geliştiriyoruz: üretim planlama, iş emri, stok ve depo, satın alma, kalite kontrol ve raporlama.\n\nÇoğu işletmede zaten bir muhasebe veya ERP yazılımı çalışıyor. Bu yüzden her şeyi değiştirmek yerine genellikle mevcut sistemin yanında çalışan ve onunla veri alışverişi yapan modüller öneriyoruz. Logo, Mikro, Netsis gibi yaygın yazılımlarla; sundukları API'ler, web servisleri veya kontrollü veritabanı köprüleri üzerinden entegrasyon kurabiliyoruz. Üretim hattındaki makinelerden veri toplamak gerektiğinde donanım tarafını da aynı ekip üstleniyor.",
+      "en": "Every business has its own way of running production, inventory and sales. Off-the-shelf ERP packages often force these processes into their own mould, and teams end up working around the system with spreadsheets and workarounds. Instead of bending the process to the package, we build ERP and MES modules that **fit your process**: production planning, work orders, inventory and warehousing, purchasing, quality control and reporting.\n\nMost businesses already run accounting or ERP software. So rather than replacing everything, we usually propose modules that work alongside the existing system and exchange data with it. We can integrate with widely used systems such as Logo, Mikro and Netsis through the APIs and web services they provide or through controlled database bridges. When data has to be collected from machines on the production line, the same team handles the hardware side."
+    },
+    "features": [
+      {
+        "title": { "tr": "Süreç analizi", "en": "Process analysis" },
+        "text": {
+          "tr": "Siparişten sevkiyata kadar iş akışınızı sahada, ilgili ekiplerle birlikte inceliyoruz. Mevcut belgeleri, tabloları ve darboğazları çıkarıp hangi adımların önce sisteme alınacağını önceliklendiriyoruz.",
+          "en": "We walk through your workflow from order to shipment on site, together with the teams involved. Existing documents, spreadsheets and bottlenecks are mapped, and we prioritise which steps move into the system first."
+        }
+      },
+      {
+        "title": { "tr": "Üretim ve MES modülleri", "en": "Production and MES modules" },
+        "text": {
+          "tr": "İş emri, ürün reçetesi (BOM), rota, operasyon takibi ve fire kaydı gibi üretim süreçlerini dijital ortama taşıyoruz. Operatör ekranları, barkod/QR okutma ve vardiya bazlı raporlarla hattaki durumu anlık görünür kılıyoruz.",
+          "en": "We move production processes such as work orders, bills of materials, routings, operation tracking and scrap recording into the system. Operator screens, barcode/QR scanning and shift-based reports make the line status visible in real time."
+        }
+      },
+      {
+        "title": { "tr": "Stok, depo ve satın alma", "en": "Inventory, warehouse and purchasing" },
+        "text": {
+          "tr": "Lot ve seri numarası takibi, çoklu depo, minimum stok uyarıları ve satın alma talep-onay akışlarını işletmenizin kurallarına göre kurguluyoruz. El terminali veya mobil cihazlarla sayım ve transfer işlemlerini hızlandırıyoruz.",
+          "en": "Lot and serial number tracking, multiple warehouses, minimum stock alerts and purchase request and approval flows are configured to your business rules. Handheld terminals or mobile devices speed up counting and transfers."
+        }
+      },
+      {
+        "title": { "tr": "Mevcut sistemlerle entegrasyon", "en": "Integration with existing systems" },
+        "text": {
+          "tr": "Logo, Mikro, Netsis gibi muhasebe ve ERP yazılımlarıyla, e-Fatura/e-İrsaliye entegratörleriyle ve e-ticaret altyapılarıyla veri alışverişi kuruyoruz. Entegrasyonları kuyruklu ve kayıtlı tasarlıyoruz; hatalı bir aktarım sessizce kaybolmuyor, izlenip yeniden denenebiliyor.",
+          "en": "We set up data exchange with accounting and ERP software such as Logo, Mikro and Netsis, with e-invoice and e-dispatch providers and with e-commerce platforms. Integrations are queued and logged, so a failed transfer is not silently lost but can be tracked and retried."
+        }
+      },
+      {
+        "title": { "tr": "Makine ve cihaz verisi", "en": "Machine and device data" },
+        "text": {
+          "tr": "PLC'lerden Modbus TCP veya OPC UA ile, sensörlerden ise IoT ağ geçitleri üzerinden üretim adedi, duruş ve enerji verisi topluyoruz. Böylece OEE ve verimlilik raporları elle girilen verilere bağlı kalmıyor.",
+          "en": "We collect production counts, downtime and energy data from PLCs over Modbus TCP or OPC UA and from sensors through IoT gateways. OEE and efficiency reports then no longer depend on manually entered data."
+        }
+      },
+      {
+        "title": { "tr": "Yetkilendirme ve raporlama", "en": "Permissions and reporting" },
+        "text": {
+          "tr": "Rol ve kullanıcı bazlı yetkiler, işlem geçmişi ve onay mekanizmalarıyla kimin neyi ne zaman değiştirdiğini kayıt altına alıyoruz. Yönetim için filtrelenebilir raporlar, Excel'e aktarım ve gösterge panelleri hazırlıyoruz.",
+          "en": "Role and user-based permissions, change history and approval steps record who changed what and when. For management we prepare filterable reports, Excel export and dashboards."
+        }
+      }
+    ],
+    "deliverables": {
+      "tr": "Süreç analiz dokümanı ve modül kapsamı\nWeb tabanlı ERP/MES uygulaması ve kaynak kodu\nEntegrasyon servisleri ve veri eşleştirme dokümanı\nRol ve yetki matrisi\nMevcut verilerin aktarımı (stok kartları, cari hesaplar, reçeteler)\nKullanıcı eğitimi ve kullanım kılavuzları\nCanlıya geçiş planı ve geçiş dönemi desteği",
+      "en": "Process analysis document and module scope\nWeb-based ERP/MES application and its source code\nIntegration services and data mapping document\nRole and permission matrix\nMigration of existing data (item cards, customer and supplier accounts, BOMs)\nUser training and user guides\nGo-live plan and support during the transition period"
+    },
+    "tech": "Node.js, .NET, Python, PostgreSQL, Microsoft SQL Server, React, REST, SOAP, OPC UA, Modbus TCP, MQTT, RabbitMQ, Redis, Docker, UBL-TR, Power BI",
+    "useCases": [
+      {
+        "title": { "tr": "Kağıt iş emrinden anlık üretim takibine", "en": "From paper work orders to live production tracking" },
+        "text": {
+          "tr": "Kağıt iş emirleriyle yürüyen bir üretimin, operatör tabletleri ve barkod okutmayla anlık izlenebilir hale getirilmesi.",
+          "en": "Making a production floor that runs on paper work orders trackable in real time with operator tablets and barcode scanning."
+        }
+      },
+      {
+        "title": { "tr": "Depo uygulamasının muhasebe yazılımına bağlanması", "en": "Connecting a warehouse app to accounting software" },
+        "text": {
+          "tr": "Depoda el terminaliyle yapılan giriş ve çıkışların, muhasebe yazılımındaki stok ve irsaliye kayıtlarına otomatik aktarılması.",
+          "en": "Automatically transferring goods-in and goods-out recorded on handheld terminals to the stock and dispatch records in the accounting software."
+        }
+      },
+      {
+        "title": { "tr": "Lot ve seri takibi", "en": "Lot and serial traceability" },
+        "text": {
+          "tr": "Gıda, kimya veya elektronik gibi izlenebilirliğin kritik olduğu alanlarda hammaddeden sevkiyata kadar lot takibi.",
+          "en": "Lot tracking from raw material to shipment in sectors such as food, chemicals or electronics, where traceability is critical."
+        }
+      },
+      {
+        "title": { "tr": "Teklif ve sipariş yönetimi", "en": "Quote and order management" },
+        "text": {
+          "tr": "Satış ekibinin hazırladığı tekliflerin onaylanması, siparişe dönüşmesi ve üretim planına aktarılması adımlarının tek sistemde toplanması.",
+          "en": "Bringing the approval of sales quotes, their conversion into orders and their transfer into the production plan into a single system."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "tr": "Mevcut ERP yazılımımızı bırakmamız gerekir mi?", "en": "Do we have to give up our current ERP software?" },
+        "a": {
+          "tr": "Çoğu durumda hayır. Muhasebe ve finans tarafında mevcut yazılımınızı kullanmaya devam ederken eksik kalan üretim, depo veya saha süreçlerini ek modüllerle tamamlamak genellikle daha az riskli bir yoldur. Tam bir değişimin gerektiği durumlarda bunu gerekçeleriyle ayrıca konuşuyoruz.",
+          "en": "In most cases, no. Keeping your current software for accounting and finance while filling the gaps in production, warehouse or field processes with additional modules is usually the lower-risk path. Where a full replacement really is needed, we discuss it separately with the reasons."
+        }
+      },
+      {
+        "q": { "tr": "Logo, Mikro veya Netsis ile nasıl entegre oluyorsunuz?", "en": "How do you integrate with Logo, Mikro or Netsis?" },
+        "a": {
+          "tr": "Kullandığınız sürüme ve lisansa göre, yazılımın sunduğu API'leri, web servislerini veya veritabanı seviyesinde kontrollü köprüleri kullanıyoruz. Yöntemi sizin lisans koşullarınıza uygun şekilde belirliyor, gerektiğinde yazılımı aldığınız yetkili iş ortağıyla koordineli çalışıyoruz.",
+          "en": "Depending on your version and licence, we use the APIs and web services the software provides or controlled bridges at the database level. We choose the method in line with your licence terms and, where needed, coordinate with the authorised reseller you bought the software from."
+        }
+      },
+      {
+        "q": { "tr": "Eski verilerimiz yeni sisteme aktarılabilir mi?", "en": "Can our existing data be migrated to the new system?" },
+        "a": {
+          "tr": "Evet. Stok kartları, cari hesaplar, reçeteler ve açık siparişler gibi verileri temizleyip eşleştirerek aktarıyoruz. Aktarım önce test ortamında yapılıyor ve sonuçlar sizin ekibinizle birlikte kontrol edildikten sonra canlıya alınıyor.",
+          "en": "Yes. Data such as item cards, customer and supplier accounts, BOMs and open orders are cleaned, mapped and migrated. The migration is run in a test environment first and moved to production only after your team has checked the results with us."
+        }
+      },
+      {
+        "q": { "tr": "Proje ne kadar sürer ve nasıl ilerler?", "en": "How long does a project take and how does it run?" },
+        "a": {
+          "tr": "ERP projeleri tek seferde değil, modüller halinde devreye alındığında daha sağlıklı ilerler. Analizden sonra öncelikli modülü belirliyor, onu kullanıma aldıktan sonra diğerlerine geçiyoruz. Süre, modül sayısına ve entegrasyon ihtiyacına göre teklifte netleşir.",
+          "en": "ERP projects go better when they are rolled out module by module rather than all at once. After the analysis we pick the priority module, put it into use and then move on to the next. The timeline is set out in the proposal based on the number of modules and integrations."
+        }
+      }
+    ],
+    "seo": {
+      "title": { "tr": "Özel ERP ve MES Yazılımı, Entegrasyon | Lumo Teknoloji", "en": "Custom ERP & MES Software and Integration | Lumo Teknoloji" },
+      "description": {
+        "tr": "Üretim, stok ve satın alma için özel ERP ve MES modülleri. Logo, Mikro, Netsis gibi yazılımlarla API ve veritabanı köprüsü üzerinden entegrasyon kuruyoruz.",
+        "en": "Custom ERP and MES modules for production, inventory and purchasing, integrated with systems such as Logo, Mikro and Netsis via APIs and database bridges."
+      }
+    }
+  },
+  {
+    "slug": "iot-uzaktan-izleme",
+    "visible": true,
+    "icon": "iot",
+    "image": "",
+    "title": { "tr": "IoT ve Uzaktan İzleme", "en": "IoT & Remote Monitoring" },
+    "summary": {
+      "tr": "Sahadaki cihazlardan veri toplayan, bu veriyi güvenli şekilde sunucuya taşıyan ve izleme, alarm ve uzaktan yönetim sağlayan IoT sistemleri kuruyoruz.",
+      "en": "We build IoT systems that collect data from devices in the field, carry it securely to the server and provide monitoring, alerts and remote management."
+    },
+    "intro": {
+      "tr": "Bir IoT sistemi sensör, cihaz yazılımı, haberleşme, sunucu ve arayüzden oluşan bir zincirdir; zincirin en zayıf halkası tüm sistemin güvenilirliğini belirler. Bu nedenle IoT projelerini parça parça değil, **cihazdan izleme paneline kadar tek bir mimari** olarak tasarlıyoruz. Kart, firmware, sunucu tarafı ve arayüz aynı ekipte geliştirildiği için katmanlar arasındaki sözleşmeler ve sorumluluklar net kalıyor.\n\nHaberleşme teknolojisini sahanın koşullarına göre seçiyoruz: kapsama, enerji, veri miktarı ve işletme maliyeti. Bağlantının kopabileceğini varsayarak cihazda tamponlama, zaman damgası ve yeniden gönderim kurguluyoruz. Toplanan veri zaman serisi veritabanında saklanıyor, panellerde görselleştiriliyor ve tanımladığınız kurallara göre alarm üretiyor.",
+      "en": "An IoT system is a chain of sensors, device firmware, communication, servers and user interfaces, and its weakest link sets the reliability of the whole. That is why we design IoT projects not piece by piece but as **one architecture from the device to the monitoring dashboard**. Because the board, firmware, server side and interface are developed by the same team, the contracts and responsibilities between layers stay clear.\n\nWe choose the communication technology based on site conditions: coverage, energy, data volume and running costs. Assuming the connection will drop at some point, we build buffering, timestamping and retransmission into the device. Collected data is stored in a time-series database, visualised on dashboards and used to raise alerts according to the rules you define."
+    },
+    "features": [
+      {
+        "title": { "tr": "Bağlantı teknolojisi seçimi", "en": "Choosing the connectivity" },
+        "text": {
+          "tr": "LoRaWAN, NB-IoT/LTE-M, Wi-Fi, BLE veya Ethernet arasında kapsama, enerji bütçesi ve veri sıklığına göre seçim yapıyoruz. Gerektiğinde sahadaki cihazları tek noktadan sunucuya bağlayan bir ağ geçidi (gateway) tasarlıyoruz.",
+          "en": "We choose between LoRaWAN, NB-IoT/LTE-M, Wi-Fi, BLE and Ethernet based on coverage, energy budget and data frequency. Where needed, we design a gateway that connects the devices on site to the server through a single point."
+        }
+      },
+      {
+        "title": { "tr": "Mesajlaşma ve veri modeli", "en": "Messaging and data model" },
+        "text": {
+          "tr": "MQTT, CoAP veya HTTPS üzerinden, sürümlenmiş ve kompakt bir veri modeliyle haberleşme kuruyoruz. Topic yapısı, QoS seviyeleri ve komut-yanıt akışları en baştan tanımlanıyor.",
+          "en": "Communication runs over MQTT, CoAP or HTTPS with a compact, versioned data model. Topic structure, QoS levels and command-response flows are defined from the start."
+        }
+      },
+      {
+        "title": { "tr": "Mevcut ekipmandan veri toplama", "en": "Collecting data from existing equipment" },
+        "text": {
+          "tr": "Modbus RTU/TCP, OPC UA veya seri port üzerinden PLC, enerji analizörü ve sayaç gibi mevcut cihazlardan veri okuyan ağ geçitleri geliştiriyoruz. Böylece sahadaki ekipmanı değiştirmeden izleme yapılabiliyor.",
+          "en": "We develop gateways that read data from existing devices such as PLCs, energy analysers and meters over Modbus RTU/TCP, OPC UA or serial ports. Monitoring is then possible without replacing equipment on site."
+        }
+      },
+      {
+        "title": { "tr": "Cihaz güvenliği", "en": "Device security" },
+        "text": {
+          "tr": "Cihaz başına benzersiz kimlik, TLS ile şifreli bağlantı ve imzalı firmware güncellemeleri kullanıyoruz. Varsayılan parolalar ve açık bırakılmış debug portları gibi sahada sık görülen zafiyetleri üretim sürecinde kapatıyoruz.",
+          "en": "We use a unique identity per device, TLS-encrypted connections and signed firmware updates. Common field weaknesses such as default passwords and open debug ports are closed during production."
+        }
+      },
+      {
+        "title": { "tr": "Uzaktan yönetim ve OTA", "en": "Remote management and OTA" },
+        "text": {
+          "tr": "Cihazların durumunu, firmware sürümünü ve yapılandırmasını merkezden izleyip yönetiyoruz. Güncellemeleri önce küçük bir cihaz grubunda deneyip kademeli olarak yayıyoruz.",
+          "en": "Device status, firmware versions and configuration are monitored and managed centrally. Updates are tried on a small group of devices first and then rolled out in stages."
+        }
+      },
+      {
+        "title": { "tr": "Panel, alarm ve raporlama", "en": "Dashboards, alerts and reporting" },
+        "text": {
+          "tr": "Zaman serisi verisini grafik, harita ve tablolarla gösteren web panelleri hazırlıyoruz. Eşik aşımı, trend veya veri kesintisi gibi kurallara göre e-posta, SMS ya da mobil bildirimle alarm üretiyoruz.",
+          "en": "We build web dashboards that present time-series data as charts, maps and tables. Alerts are sent by email, SMS or mobile notification based on rules such as threshold breaches, trends or missing data."
+        }
+      }
+    ],
+    "deliverables": {
+      "tr": "Sistem mimarisi ve haberleşme protokolü dokümanı\nCihaz veya ağ geçidi firmware'i ve kaynak kodu\nSunucu servisleri (MQTT broker, veri işleme, API)\nİzleme paneli ve alarm yapılandırması\nCihaz kaydı, kimlik ve sertifika yönetimi altyapısı\nOTA güncelleme altyapısı\nKurulum ve devreye alma kılavuzu",
+      "en": "System architecture and communication protocol document\nDevice or gateway firmware and its source code\nServer services (MQTT broker, data processing, API)\nMonitoring dashboard and alert configuration\nDevice registration, identity and certificate management\nOTA update infrastructure\nInstallation and commissioning guide"
+    },
+    "tech": "MQTT, CoAP, LoRaWAN, NB-IoT, LTE-M, BLE, Wi-Fi, Modbus, OPC UA, ESP32, nRF9160, STM32, ChirpStack, EMQX, Mosquitto, Node-RED, InfluxDB, TimescaleDB, Grafana, Docker, TLS",
+    "useCases": [
+      {
+        "title": { "tr": "Enerji ve tüketim izleme", "en": "Energy and consumption monitoring" },
+        "text": {
+          "tr": "Tesislerdeki elektrik, su ve doğalgaz sayaçlarından veri toplanarak tüketimin hat veya bina bazında izlenmesi.",
+          "en": "Collecting data from electricity, water and gas meters to track consumption per production line or building."
+        }
+      },
+      {
+        "title": { "tr": "Soğuk zincir ve ortam takibi", "en": "Cold chain and environmental monitoring" },
+        "text": {
+          "tr": "Depo, araç veya kabinlerde sıcaklık ve nem ölçümü; eşik aşıldığında anında alarm ve geçmişe dönük kayıt.",
+          "en": "Temperature and humidity measurement in warehouses, vehicles or cabinets, with immediate alerts on threshold breaches and a historical record."
+        }
+      },
+      {
+        "title": { "tr": "Uzak sahadaki ekipmanların izlenmesi", "en": "Monitoring equipment at remote sites" },
+        "text": {
+          "tr": "Pompa istasyonu, jeneratör veya güneş enerjisi santrali gibi personelin sürekli bulunmadığı sahalarda çalışma durumu ve arıza takibi.",
+          "en": "Tracking operating status and faults at sites without permanent staff, such as pumping stations, generators or solar plants."
+        }
+      },
+      {
+        "title": { "tr": "Makine durumu izleme", "en": "Machine condition monitoring" },
+        "text": {
+          "tr": "Titreşim, akım ve sıcaklık verileri toplanarak arızaya işaret eden eğilimlerin erken fark edilmesi ve bakımın buna göre planlanması.",
+          "en": "Collecting vibration, current and temperature data to spot trends that point to failures early and plan maintenance accordingly."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "tr": "Sahada internet yoksa sistem çalışır mı?", "en": "Will the system work where there is no internet on site?" },
+        "a": {
+          "tr": "Bağlantı seçimini sahaya göre yapıyoruz; Wi-Fi olmayan yerlerde NB-IoT, LTE-M gibi hücresel seçenekler veya LoRaWAN kullanılabilir. Cihazlar bağlantı koptuğunda veriyi yerel olarak saklayıp bağlantı geri geldiğinde gönderecek şekilde tasarlanıyor.",
+          "en": "We choose connectivity for the site; where there is no Wi-Fi, cellular options such as NB-IoT and LTE-M or LoRaWAN can be used. Devices are designed to store data locally when the connection drops and send it once it is restored."
+        }
+      },
+      {
+        "q": { "tr": "Mevcut cihazlarımızı değiştirmemiz gerekir mi?", "en": "Do we need to replace our existing devices?" },
+        "a": {
+          "tr": "Çoğu zaman gerekmez. Modbus, seri port ya da analog veya dijital çıkış veren cihazlar bir ağ geçidi veya ek bir modülle sisteme bağlanabilir. Önce sahadaki ekipmanın envanterini çıkarıp neyin doğrudan okunabileceğini belirliyoruz.",
+          "en": "Usually not. Devices with Modbus, a serial port or analogue or digital outputs can be connected through a gateway or an add-on module. We first take an inventory of the equipment on site and determine what can be read directly."
+        }
+      },
+      {
+        "q": { "tr": "Veriler nerede saklanıyor ve kime ait?", "en": "Where is the data stored and who owns it?" },
+        "a": {
+          "tr": "Tercihinize göre kendi sunucunuzda, tesis içindeki yerel bir sunucuda veya seçeceğiniz bir bulut sağlayıcısında saklanabilir. Veriler size aittir ve standart formatlarda dışa aktarılabilir.",
+          "en": "Depending on your preference, it can be stored on your own server, an on-premises server or a cloud provider you choose. The data belongs to you and can be exported in standard formats."
+        }
+      },
+      {
+        "q": { "tr": "Pilot uygulamayla başlayabilir miyiz?", "en": "Can we start with a pilot?" },
+        "a": {
+          "tr": "Evet, önerdiğimiz yol da bu. Az sayıda cihazla kısa bir pilot yapıp bağlantı kalitesini, pil ömrünü ve verinin işe yararlığını gerçek koşullarda görüyoruz. Yaygınlaştırma kararı pilotun sonuçlarına göre veriliyor.",
+          "en": "Yes, and that is the approach we recommend. A short pilot with a small number of devices shows connection quality, battery life and how useful the data is under real conditions. The decision to scale up is made based on the pilot's results."
+        }
+      }
+    ],
+    "seo": {
+      "title": { "tr": "IoT ve Uzaktan İzleme Sistemleri | Lumo Teknoloji", "en": "IoT & Remote Monitoring Systems | Lumo Teknoloji" },
+      "description": {
+        "tr": "LoRaWAN, NB-IoT, BLE ve MQTT ile cihazdan sunucuya IoT sistemleri. Sensör verisi toplama, izleme paneli, alarm, uzaktan yönetim ve OTA güncelleme altyapısı.",
+        "en": "IoT systems from device to cloud using LoRaWAN, NB-IoT, BLE and MQTT: data collection, monitoring dashboards, alerts, remote management and OTA updates."
+      }
+    }
+  },
+  {
+    "slug": "mobil-uygulama",
+    "visible": true,
+    "icon": "mobile",
+    "image": "",
+    "title": { "tr": "Mobil Uygulama", "en": "Mobile Apps" },
+    "summary": {
+      "tr": "iOS ve Android için saha ekiplerine, müşterilere ve bağlı cihazlara yönelik, bakımı kolay mobil uygulamalar geliştiriyoruz.",
+      "en": "We develop maintainable iOS and Android apps for field teams, customers and connected devices."
+    },
+    "intro": {
+      "tr": "Mobil uygulama çoğu zaman bir sistemin kullanıcıya en yakın parçasıdır: saha teknisyeninin iş emri aldığı, müşterinin siparişini izlediği ya da bir cihazın Bluetooth ile kurulduğu ekran. Biz mobil uygulamaları bu bağlam içinde, arkasındaki API ve iş kurallarıyla birlikte ele alıyoruz.\n\nProjeye göre **Flutter veya React Native** ile tek kod tabanından iki platforma ya da Swift ve Kotlin ile native uygulama geliştiriyoruz. Çevrimdışı çalışma, kamera ve barkod, konum, bildirimler ve BLE cihaz bağlantısı gibi mobile özgü konuları baştan planlıyoruz. App Store ve Google Play yayın sürecini ve sonraki sürüm güncellemelerini de yürütüyoruz.",
+      "en": "A mobile app is often the part of a system closest to the user: the screen where a field technician receives a work order, a customer tracks an order, or a device is set up over Bluetooth. We treat mobile apps in that context, together with the API and business rules behind them.\n\nDepending on the project, we build for both platforms from a single codebase with **Flutter or React Native**, or write native apps in Swift and Kotlin. Mobile-specific concerns such as offline use, camera and barcode scanning, location, notifications and BLE device connections are planned from the start. We also handle the App Store and Google Play release process and subsequent version updates."
+    },
+    "features": [
+      {
+        "title": { "tr": "Çapraz platform veya native", "en": "Cross-platform or native" },
+        "text": {
+          "tr": "Flutter ve React Native ile iOS ve Android için tek kod tabanında geliştirme yapıyoruz. Yoğun donanım erişimi veya platforma özgü performans gerektiren durumlarda Swift ve Kotlin ile native geliştirmeyi tercih ediyor, seçimi gerekçeleriyle öneriyoruz.",
+          "en": "With Flutter and React Native we develop for iOS and Android from a single codebase. When heavy hardware access or platform-specific performance is required, we go native with Swift and Kotlin, and we explain the reasoning behind the choice."
+        }
+      },
+      {
+        "title": { "tr": "BLE ve cihaz bağlantısı", "en": "BLE and device connectivity" },
+        "text": {
+          "tr": "Bluetooth Low Energy ile cihaz keşfi, eşleştirme, yapılandırma ve firmware güncellemesi yapan uygulamalar geliştiriyoruz. Cihaz tarafındaki GATT servislerini de biz tasarladığımızda iki taraf aynı protokol dokümanına göre geliştiriliyor.",
+          "en": "We build apps that discover, pair, configure and update the firmware of devices over Bluetooth Low Energy. When we also design the GATT services on the device side, both sides are developed against the same protocol document."
+        }
+      },
+      {
+        "title": { "tr": "Çevrimdışı çalışma ve senkronizasyon", "en": "Offline use and synchronisation" },
+        "text": {
+          "tr": "Bağlantının zayıf olduğu sahalar için veriyi cihazdaki yerel veritabanında (SQLite gibi) tutuyor, bağlantı geldiğinde çakışmaları yöneterek sunucuyla eşitliyoruz. Kullanıcı internet yok diye işini bırakmak zorunda kalmıyor.",
+          "en": "For sites with poor connectivity, data is kept in a local database on the device (such as SQLite) and synchronised with the server when the connection returns, with conflict handling. Users do not have to stop working because there is no signal."
+        }
+      },
+      {
+        "title": { "tr": "Saha işleri için cihaz özellikleri", "en": "Device features for field work" },
+        "text": {
+          "tr": "Kamerayla fotoğraf ve belge çekimi, barkod/QR okuma, GPS konumu, imza alma ve NFC gibi özellikleri iş akışına entegre ediyoruz. Android tabanlı endüstriyel el terminalleri için de uygulama geliştiriyoruz.",
+          "en": "We integrate photo and document capture, barcode/QR scanning, GPS location, signature capture and NFC into the workflow. We also develop apps for Android-based industrial handheld terminals."
+        }
+      },
+      {
+        "title": { "tr": "Bildirimler ve kimlik doğrulama", "en": "Notifications and authentication" },
+        "text": {
+          "tr": "Firebase Cloud Messaging ve APNs ile anlık bildirimler, OAuth 2.0 ve OpenID Connect ile güvenli oturum açma, gerekirse biyometrik doğrulama kuruyoruz. Hassas verileri cihazda Keychain ve Keystore ile saklıyoruz.",
+          "en": "We set up push notifications with Firebase Cloud Messaging and APNs, secure sign-in with OAuth 2.0 and OpenID Connect, and biometric authentication where needed. Sensitive data is stored on the device using Keychain and Keystore."
+        }
+      },
+      {
+        "title": { "tr": "Test, yayın ve sürüm yönetimi", "en": "Testing, release and version management" },
+        "text": {
+          "tr": "Otomatik testler ve CI hattıyla her sürümü derleyip test ediyor, TestFlight ve Google Play iç test kanallarıyla erken geri bildirim topluyoruz. Mağaza gereksinimleri ve inceleme adımları dahil yayın sürecini biz yürütüyoruz.",
+          "en": "Every build is compiled and tested through automated tests and a CI pipeline, and early feedback is gathered via TestFlight and Google Play internal testing. We run the release process, including store requirements and review steps."
+        }
+      }
+    ],
+    "deliverables": {
+      "tr": "iOS ve Android uygulamalarının kaynak kodu\nGerekiyorsa arka uç API'si ve yönetim paneli\nSizin mağaza hesaplarınızda yayınlanmış uygulamalar\nDerleme ve dağıtım hattı (CI/CD) yapılandırması\nEkran tasarımları ve tasarım kaynak dosyaları\nTest senaryoları ve sürüm notları",
+      "en": "Source code of the iOS and Android apps\nBackend API and admin panel, if needed\nApps published under your own store accounts\nBuild and distribution pipeline (CI/CD) configuration\nScreen designs and design source files\nTest scenarios and release notes"
+    },
+    "tech": "Flutter, Dart, React Native, TypeScript, Swift, SwiftUI, Kotlin, Jetpack Compose, SQLite, Firebase, FCM, APNs, BLE, NFC, OAuth 2.0, Fastlane, Codemagic, TestFlight",
+    "useCases": [
+      {
+        "title": { "tr": "Saha servis uygulamaları", "en": "Field service apps" },
+        "text": {
+          "tr": "Teknisyenlerin iş emirlerini aldığı, işi fotoğraf ve imzayla raporladığı, çevrimdışı da çalışan uygulamalar.",
+          "en": "Apps where technicians receive work orders and report jobs with photos and signatures, working offline as well."
+        }
+      },
+      {
+        "title": { "tr": "Bağlı cihaz yardımcı uygulamaları", "en": "Companion apps for connected devices" },
+        "text": {
+          "tr": "Bir cihazın BLE ile kurulumunu, ayarlarını ve firmware güncellemesini yapan, ürünle birlikte sunulan uygulamalar.",
+          "en": "Apps shipped with a product that handle its setup, settings and firmware updates over BLE."
+        }
+      },
+      {
+        "title": { "tr": "Depo ve sayım uygulamaları", "en": "Warehouse and stock-count apps" },
+        "text": {
+          "tr": "El terminali veya telefon kamerasıyla barkod okutarak stok sayımı, mal kabul ve sevkiyat işlemleri.",
+          "en": "Stock counts, goods receipt and shipping by scanning barcodes with a handheld terminal or phone camera."
+        }
+      },
+      {
+        "title": { "tr": "Müşteri ve bayi uygulamaları", "en": "Customer and dealer apps" },
+        "text": {
+          "tr": "Sipariş verme, sipariş durumu takibi, katalog ve bildirimlerin yer aldığı, mevcut web sistemine bağlı mobil uygulamalar.",
+          "en": "Mobile apps connected to an existing web system, offering ordering, order tracking, a product catalogue and notifications."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "tr": "Uygulama hangi hesap altında yayınlanır?", "en": "Which account is the app published under?" },
+        "a": {
+          "tr": "Uygulamanın sizin Apple Developer ve Google Play hesaplarınızda yayınlanmasını öneriyoruz; böylece uygulamanın ve kullanıcı yorumlarının kontrolü sizde kalır. Hesapların açılması ve gerekli ayarlar konusunda yardımcı oluyoruz.",
+          "en": "We recommend publishing under your own Apple Developer and Google Play accounts so that you keep control of the app and its user reviews. We help with opening the accounts and setting them up."
+        }
+      },
+      {
+        "q": { "tr": "Flutter mı, React Native mi, yoksa native mi?", "en": "Flutter, React Native or native?" },
+        "a": {
+          "tr": "Tek bir doğru cevap yok. Ekibinizin mevcut bilgisi, cihaz donanımına erişim ihtiyacı ve uzun vadeli bakım planı bu kararı belirler. İhtiyaçları inceledikten sonra gerekçeli bir öneri sunuyoruz.",
+          "en": "There is no single right answer. Your team's existing skills, the need for hardware access and the long-term maintenance plan decide it. After reviewing the requirements, we make a reasoned recommendation."
+        }
+      },
+      {
+        "q": { "tr": "Yayından sonra yeni iOS ve Android sürümleriyle uyumu kim sağlar?", "en": "Who keeps the app compatible with new iOS and Android versions?" },
+        "a": {
+          "tr": "iOS ve Android her yıl yeni sürümler ve yeni mağaza kuralları getiriyor. Bakım anlaşması kapsamında bağımlılık güncellemelerini, yeni işletim sistemi sürümleriyle uyumluluğu ve mağaza gereksinimlerini takip ediyoruz.",
+          "en": "iOS and Android bring new versions and new store rules every year. Under a maintenance agreement, we keep dependencies up to date and track compatibility with new OS versions and store requirements."
+        }
+      },
+      {
+        "q": { "tr": "Gizlilik sözleşmesi imzalıyor musunuz?", "en": "Do you sign a non-disclosure agreement?" },
+        "a": {
+          "tr": "Evet, proje detaylarını paylaşmadan önce gizlilik sözleşmesi (NDA) imzalayabiliriz. Fikriniz, tasarımlarınız ve proje sonunda teslim edilen kaynak kod sizin mülkiyetinizde kalır.",
+          "en": "Yes, we can sign an NDA before you share project details. Your idea, your designs and the source code delivered at the end of the project remain your property."
+        }
+      }
+    ],
+    "seo": {
+      "title": { "tr": "Mobil Uygulama Geliştirme (iOS, Android) | Lumo Teknoloji", "en": "Mobile App Development for iOS & Android | Lumo Teknoloji" },
+      "description": {
+        "tr": "Flutter, React Native veya native ile iOS ve Android uygulamaları. Saha ekipleri, BLE bağlantılı cihazlar ve çevrimdışı çalışma için mobil yazılım.",
+        "en": "iOS and Android apps built with Flutter, React Native or native code for field teams, BLE-connected devices and offline use, from design to store release."
+      }
+    }
+  }
+]

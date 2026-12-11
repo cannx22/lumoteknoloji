@@ -349,6 +349,31 @@
     if (reduce) draw(0); else loopWhileVisible(cv, draw);
   })();
 
+  /* ================= 7. E-KAĞIT ETİKETLER: fiyat güncellemesi ================= */
+  (() => {
+    const tags = [...document.querySelectorAll('.esl[data-prices]')];
+    if (!tags.length || !fx.has('esl') || reduce || preview) return;
+    const state = new WeakMap();
+    const update = (tag) => {
+      if (tag.classList.contains('flash')) return;
+      const prices = tag.dataset.prices.split('|'); const units = (tag.dataset.units || '').split('|');
+      const i = ((state.get(tag) || 0) + 1) % prices.length; state.set(tag, i);
+      tag.classList.add('flash');
+      // e-kağıt yenilemesi: siyah/beyaz yanıp söner, yeni görüntü son karede belirir
+      setTimeout(() => {
+        const [int, dec] = prices[i].split(/[,.]/);
+        tag.querySelector('.int').textContent = int;
+        tag.querySelector('.dec').textContent = (tag.dataset.sep || ',') + (dec || '00');
+        const u = tag.querySelector('.unit'); if (u && units[i]) u.textContent = units[i];
+      }, 360);
+      setTimeout(() => tag.classList.remove('flash'), 1400);
+    };
+    let k = 0; let visible = false;
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(tags[0].parentElement);
+    setInterval(() => { if (visible && !document.hidden) update(tags[k++ % tags.length]); }, 2600);
+    if (fine) tags.forEach((tg) => tg.addEventListener('pointerenter', () => update(tg)));
+  })();
+
   /* ================= 6. MIKNATISLI BUTONLAR ================= */
   (() => {
     if (!fx.has('magnetic') || !fine || reduce) return;
