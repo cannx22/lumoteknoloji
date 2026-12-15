@@ -60,11 +60,11 @@ const ESL_SAMPLES = {
     { name: 'Wholemeal Bread', prices: ['34.90', '29.90'], unit: ['69.80 TL/KG', '59.80 TL/KG'], badge: 'NEW PRICE' },
   ],
 };
-function eslTag(lang, i, size = 'm', tone = 'red') {
+function eslTag(lang, i, size = 'm', tone = 'red', manual = false) {
   const s = ESL_SAMPLES[lang][i % 3];
   const [int, dec] = s.prices[0].split(/[,.]/);
   const sep = lang === 'en' ? '.' : ',';
-  return `<div class="esl esl-${size} tone-${tone}" data-prices="${esc(s.prices.join('|'))}" data-units="${esc(s.unit.join('|'))}" data-sep="${sep}" aria-hidden="true">
+  return `<div class="esl esl-${size} tone-${tone}"${manual ? ' data-manual' : ''} data-prices="${esc(s.prices.join('|'))}" data-units="${esc(s.unit.join('|'))}" data-sep="${sep}" aria-hidden="true">
   <div class="esl-screen">
     <div class="esl-top"><span class="esl-name">${esc(s.name)}</span><span class="esl-badge">${esc(s.badge)}</span></div>
     <div class="esl-price"><span class="cur">₺</span><b class="int">${esc(int)}</b><sup class="dec">${sep}${esc(dec)}</sup></div>
@@ -161,7 +161,7 @@ ${alt ? `<link rel="canonical" href="${esc(x.origin + alt(x.lang))}">` : ''}${hr
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=10">
+<link rel="stylesheet" href="/css/site.css?v=11">
 <style>:root{--accent:${accent};--ink:${ink};--soft:${soft}}</style>
 </head>
 <body${x.preview ? ' class="is-preview"' : ''} data-fx="${fx}" data-lang="${x.lang}">
@@ -208,8 +208,8 @@ ${body}
     <a href="#main" class="to-top" aria-label="${esc(x.L.toTop)}">↑</a>
   </div>
 </footer>
-<script src="/js/site.js?v=10"></script>
-<script src="/js/fx.js?v=10"></script>
+<script src="/js/site.js?v=11"></script>
+<script src="/js/fx.js?v=11"></script>
 </body>
 </html>`;
 }
@@ -322,6 +322,7 @@ const HOME = {
     <h2>${x.rich(s.title)}</h2>
     ${x.paras(s.text)}
     ${lines(x.T(s.points)).length ? `<ul class="checks">${lines(x.T(s.points)).map((l) => `<li>${icon('check')}${esc(l)}</li>`).join('')}</ul>` : ''}
+    ${connectivity(x, p) ? `<div class="conn-chips">${[p.connectivity.remote, p.connectivity.nfc].filter((b) => b && x.T(b.label)).map((b, i) => `<a href="${x.U('products', p.slug)}#haberlesme"><i class="cc-ic cc-${i ? 'nfc' : 'rf'}"></i>${x.e(b.label)}</a>`).join('')}</div>` : ''}
     <div class="hero-cta">
       <a href="${x.U('products', p.slug)}" class="btn btn-primary">${esc(p.name)} ${arrow}</a>
       <a href="${x.U('contact')}?konu=${encodeURIComponent(p.name)}" class="btn btn-ghost">${esc(x.L.requestDemo)}</a>
@@ -450,6 +451,55 @@ function modelCards(x, p, list) {
       <span class="card-more">${esc(x.L.modelDetail)} ${arrow}</span></a>`).join('')}</div>`;
 }
 
+/* Haberleşme: uzaktan (gateway + radyo) ve NFC — iki canlı sahne (fx.js "esl" efekti oynatır) */
+const PANEL_SVG = '<svg viewBox="0 0 64 48" aria-hidden="true"><rect x="3" y="3" width="58" height="36" rx="3"/><path d="M3 11h58M22 45h20M32 39v6"/><rect x="9" y="17" width="20" height="16"/><path d="M34 18h20M34 24h14M34 30h17"/></svg>';
+const GATEWAY_SVG = '<svg viewBox="0 0 64 48" aria-hidden="true"><rect x="6" y="22" width="52" height="20" rx="3"/><path d="M20 22V8M44 22V8"/><circle cx="16" cy="32" r="2.5"/><path d="M26 32h22"/></svg>';
+function connectivity(x, p) {
+  const k = p.connectivity;
+  if (!k || k.visible === false || (!x.T(k.title) && !x.T(k.remote && k.remote.title))) return '';
+  const r = k.remote || {}; const n = k.nfc || {};
+  const s = ESL_SAMPLES[x.lang][0];
+  const body = (b) => `<div class="conn-body">
+      ${x.T(b.label) ? `<p class="conn-label">${x.e(b.label)}</p>` : ''}
+      <h3>${x.e(b.title)}</h3>
+      ${x.paras(b.text)}
+      ${lines(x.T(b.points)).length ? `<ul class="checks">${lines(x.T(b.points)).map((l) => `<li>${icon('check')}${esc(l)}</li>`).join('')}</ul>` : ''}
+    </div>`;
+  return `<section class="section dark conn" id="haberlesme"><div class="wrap">
+  <header class="sec-head">
+    <div>${x.T(k.label) ? `<p class="sec-label">${x.e(k.label)}</p>` : ''}<h2>${x.rich(k.title)}</h2></div>
+    ${x.T(k.text) ? `<div class="sec-intro">${x.paras(k.text)}</div>` : ''}
+  </header>
+  <div class="conn-grid">
+    <article class="conn-card">
+      <div class="scene scene-rf" data-scene="rf" aria-hidden="true">
+        <div class="sc-grid"></div>
+        <div class="node node-panel">${PANEL_SVG}<span>Lumo Panel</span></div>
+        <div class="rf-link"><i class="pkt"></i><i class="pkt p2"></i></div>
+        <div class="node node-gw">${GATEWAY_SVG}<span>Gateway</span><i class="gw-led"></i></div>
+        <div class="waves"><i></i><i></i><i></i></div>
+        <div class="shelf">${[0, 1, 2].map((i) => eslTag(x.lang, i, 'xs', i === 1 ? 'yellow' : 'red', true)).join('')}<span class="rail"></span></div>
+        <span class="sc-chip">${x.e(r.chip) || '2.4 GHz'}</span>
+      </div>
+      ${body(r)}
+    </article>
+    <article class="conn-card">
+      <div class="scene scene-nfc" data-scene="nfc" aria-hidden="true">
+        <div class="sc-grid"></div>
+        <div class="nfc-target">${eslTag(x.lang, 0, 'm', 'red', true)}</div>
+        <div class="nfc-field"><i></i><i></i><i></i></div>
+        <div class="phone"><div class="phone-in">
+          <div class="ps ps-idle"><svg viewBox="0 0 24 24"><path d="M6 8.5a6 6 0 0 1 0 7M9.5 6a10 10 0 0 1 0 12M13 3.5a14 14 0 0 1 0 17"/></svg><span>${esc(x.L.nfcHold)}</span></div>
+          <div class="ps ps-ok"><b>${icon('check')}${esc(x.L.nfcRead)}</b><span class="ps-name">${esc(s.name)}</span><span class="ps-price">₺${esc(s.prices[1])}</span><span class="ps-id">ID · LP-29-04A7</span></div>
+        </div></div>
+        <span class="sc-chip">${x.e(n.chip) || 'NFC · 13.56 MHz'}</span>
+      </div>
+      ${body(n)}
+    </article>
+  </div>
+</div></section>`;
+}
+
 function renderProduct(x, slug) {
   const p = visibleItems(x.c.products).find((v) => v.slug === slug);
   if (!p) return null;
@@ -465,7 +515,7 @@ function renderProduct(x, slug) {
     <div class="prod-hero-art">${media(p.image) ? `<img src="${media(p.image)}" alt="">` : eslTag(x.lang, 0, 'l', 'red') + eslTag(x.lang, 1, 'm', 'yellow') + eslTag(x.lang, 2, 's', 'red')}</div>
   </div></section>
   <nav class="subnav" aria-label="${esc(p.name)}"><div class="wrap">
-    <a href="#bilesenler">${esc(x.L.components)}</a><a href="#nasil-calisir">${esc(x.L.howItWorks)}</a><a href="#ozellikler">${esc(x.L.features)}</a>${models.length ? `<a href="#modeller">${esc(x.L.models)}</a>` : ''}<a href="#sektorler">${esc(x.L.sectors)}</a><a href="#entegrasyon">${esc(x.L.integrations)}</a><a href="#teknik">${esc(x.L.specs)}</a>${visibleItems(p.faq).length ? `<a href="#sss">${L ? 'FAQ' : 'SSS'}</a>` : ''}
+    <a href="#bilesenler">${esc(x.L.components)}</a>${connectivity(x, p) ? `<a href="#haberlesme">${esc(x.L.connectivity)}</a>` : ''}<a href="#nasil-calisir">${esc(x.L.howItWorks)}</a><a href="#ozellikler">${esc(x.L.features)}</a>${models.length ? `<a href="#modeller">${esc(x.L.models)}</a>` : ''}<a href="#sektorler">${esc(x.L.sectors)}</a><a href="#entegrasyon">${esc(x.L.integrations)}</a><a href="#teknik">${esc(x.L.specs)}</a>${visibleItems(p.faq).length ? `<a href="#sss">${L ? 'FAQ' : 'SSS'}</a>` : ''}
   </div></nav>
   <section class="section"><div class="wrap detail">
     <div class="detail-main prose">${md(x.T(p.intro))}</div>
@@ -473,6 +523,7 @@ function renderProduct(x, slug) {
   </div></section>
   ${sec('bilesenler', x.L.components, esc(L ? 'Three parts, one system' : 'Üç parça, tek sistem'),
     visibleItems(p.components).length ? `<div class="comp-grid">${visibleItems(p.components).map((cp, i) => `<div class="comp reveal">${media(cp.image) ? `<img src="${media(cp.image)}" alt="" loading="lazy">` : `<span class="comp-ic">${icon(['tag', 'gateway', 'panel'][i] || 'chip')}</span>`}<h3>${x.e(cp.title)}</h3><p>${x.e(cp.text)}</p></div>`).join('')}</div>` : '', 'soft')}
+  ${connectivity(x, p)}
   ${sec('nasil-calisir', x.L.howItWorks, esc(L ? 'From a price change to the shelf' : 'Fiyat değişikliğinden rafa'),
     visibleItems(p.steps).length ? `<ol class="steps flow">${visibleItems(p.steps).map((st, i) => `<li class="step reveal"><span class="step-no">${pad(i + 1)}</span><h3>${x.e(st.title)}</h3><p>${x.e(st.text)}</p></li>`).join('')}</ol>` : '')}
   ${sec('ozellikler', x.L.features, esc(L ? 'Management panel features' : 'Yönetim paneli özellikleri'),

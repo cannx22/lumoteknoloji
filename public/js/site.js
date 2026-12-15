@@ -5,9 +5,18 @@
   const links = document.getElementById('navLinks');
   const mobile = window.matchMedia('(max-width: 1080px)');
 
-  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
-  onScroll();
+  // menü yüksekliği → --navh (ürün alt menüsü ve bağlantı kaydırması buna göre hizalanır)
+  const setNavH = () => document.documentElement.style.setProperty('--navh', nav.getBoundingClientRect().height + 'px');
+  const onScroll = () => {
+    const was = nav.classList.contains('scrolled');
+    const now = window.scrollY > 20;
+    if (was !== now) { nav.classList.toggle('scrolled', now); setNavH(); }
+  };
+  nav.classList.toggle('scrolled', window.scrollY > 20);
+  setNavH();
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', setNavH);
+  nav.addEventListener('transitionend', setNavH);
 
   const setMenu = (open) => {
     links.classList.toggle('open', open);
@@ -52,7 +61,12 @@
         if (!e.isIntersecting) return;
         map.forEach((a) => a.classList.remove('on'));
         const a = map.get(e.target.id);
-        if (a) { a.classList.add('on'); a.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+        if (!a) return;
+        a.classList.add('on');
+        // yalnızca alt menünün kendisini yatay kaydır; scrollIntoView sayfayı da oynattığı için kullanılmıyor
+        const bar = sub.querySelector('.wrap');
+        const left = a.offsetLeft - bar.offsetLeft;
+        if (left < bar.scrollLeft || left + a.offsetWidth > bar.scrollLeft + bar.clientWidth) bar.scrollTo({ left: Math.max(0, left - 16), behavior: 'smooth' });
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     map.forEach((a, id) => { const el = document.getElementById(id); if (el) so.observe(el); });

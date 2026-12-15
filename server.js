@@ -55,6 +55,16 @@ function fillMissing(target, defaults) {
   }
   return target;
 }
+/* içeriği varsayılanlarla tamamla; hizmet/ürün/proje/yazı öğelerinde aynı slug'lı varsayılanın yeni alanları da eklenir */
+function fillContent(c) {
+  const defs = readJSON(FILES.defaults, {});
+  fillMissing(c, defs);
+  for (const k of ['services', 'products', 'projects', 'posts']) {
+    if (!Array.isArray(c[k]) || !Array.isArray(defs[k])) continue;
+    c[k].forEach((it) => { const d = it && defs[k].find((x) => x.slug === it.slug); if (d) fillMissing(it, d); });
+  }
+  return c;
+}
 let content = readJSON(FILES.content, {});
 /* v1 (tek sayfa) içeriğini yedekle; iletişim bilgileri, tema ve efektleri yeni yapıya taşı */
 if (content.version !== 2) {
@@ -67,7 +77,7 @@ if (content.version !== 2) {
   writeJSON(FILES.content, content);
   if (Object.keys(old).length) console.log('  Eski içerik content.v1.json olarak yedeklendi, çok sayfalı yapıya geçildi.');
 }
-content = fillMissing(content, readJSON(FILES.defaults, {}));
+content = fillContent(content);
 
 /* ---------- oturum ---------- */
 const sessions = new Map();
@@ -195,7 +205,7 @@ const validContent = (b) => b && typeof b === 'object' && !Array.isArray(b) && b
   && ['services', 'products', 'projects', 'posts', 'nav'].every((k) => Array.isArray(b[k]));
 app.put('/api/admin/content', requireAuth, (req, res) => {
   if (!validContent(req.body)) return res.status(400).json({ error: 'Geçersiz içerik.' });
-  content = fillMissing(req.body, readJSON(FILES.defaults, {}));
+  content = fillContent(req.body);
   writeJSON(FILES.content, content);
   res.json({ ok: true, savedAt: new Date().toISOString() });
 });
@@ -203,7 +213,7 @@ app.post('/api/admin/preview', requireAuth, (req, res) => {
   if (!validContent(req.body)) return res.status(400).send('Geçersiz içerik');
   try {
     const p = String(req.query.path || '/');
-    const r = renderPath(fillMissing(req.body, readJSON(FILES.defaults, {})), p.startsWith('/') ? p : '/', { preview: true, query: {} });
+    const r = renderPath(fillContent(req.body), p.startsWith('/') ? p : '/', { preview: true, query: {} });
     res.type('html').send(r.html);
   } catch (e) {
     res.status(400).send('Önizleme oluşturulamadı: ' + e.message);

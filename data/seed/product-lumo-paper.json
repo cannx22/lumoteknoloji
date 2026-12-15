@@ -116,6 +116,59 @@
       "image": ""
     }
   ],
+  "connectivity": {
+    "visible": true,
+    "label": {
+      "tr": "Haberleşme",
+      "en": "Connectivity"
+    },
+    "title": {
+      "tr": "İki yoldan **güncellenir**:\nuzaktan ve dokunarak.",
+      "en": "Updated **two ways**:\nremotely and by touch."
+    },
+    "text": {
+      "tr": "Fiyat değişiklikleri mağazadaki gateway üzerinden etiketlere kablosuz ulaşır; kimse rafa gitmez. Rafın önündeki personel ise NFC ile etikete dokunarak eşleştirme ve kontrol yapar.",
+      "en": "Price changes reach the labels wirelessly through the in-store gateway, so nobody has to walk the aisles. Staff at the shelf can tap a label over NFC to pair it or check it."
+    },
+    "remote": {
+      "label": {
+        "tr": "Uzaktan güncelleme",
+        "en": "Remote update"
+      },
+      "chip": "2.4 GHz",
+      "title": {
+        "tr": "Panelden rafa, kablosuz",
+        "en": "From the panel to the shelf, wirelessly"
+      },
+      "text": {
+        "tr": "Panelde yaptığınız değişiklik şifreli bağlantıyla şubenin gateway'ine, oradan 2.4 GHz radyo ile ilgili etiketlere gider. Etiket aldığı paketi onaylar, sonuç panelde görünür.",
+        "en": "A change made in the panel travels over an encrypted connection to the store gateway, then by 2.4 GHz radio to the labels concerned. Each label acknowledges the packet and the result shows up in the panel."
+      },
+      "points": {
+        "tr": "Toplu fiyat değişikliği tek seferde gönderilir\nBaşarısız gönderimler otomatik olarak yeniden denenir\nHer etiketin durumu panelde izlenir",
+        "en": "Bulk price changes go out in one go\nFailed deliveries are retried automatically\nThe status of every label is visible in the panel"
+      }
+    },
+    "nfc": {
+      "label": {
+        "tr": "NFC ile dokunma",
+        "en": "NFC tap"
+      },
+      "chip": "NFC · 13.56 MHz",
+      "title": {
+        "tr": "Telefonu yaklaştırın, etiket tanısın",
+        "en": "Hold a phone close, the label answers"
+      },
+      "text": {
+        "tr": "NFC destekli bir telefon etikete yaklaştırıldığında etiketin kimliği okunur. Personel rafın önünde etiketi ürünle eşleştirir, etiketin hangi ürünü ve fiyatı gösterdiğini anında kontrol eder.",
+        "en": "When an NFC-enabled phone is held near a label, the label's identity is read. Staff pair the label with a product right at the shelf and instantly check which product and price it is showing."
+      },
+      "points": {
+        "tr": "Ürün–etiket eşleştirme rafın önünde yapılır\nEtiket kimliği ve gösterdiği bilgi tek dokunuşla okunur\nKurulum ve raf düzeni değişikliği hızlanır",
+        "en": "Product–label pairing is done at the shelf\nLabel ID and displayed data are read with a single tap\nInstallation and shelf re-layouts go faster"
+      }
+    }
+  },
   "steps": [
     {
       "title": {

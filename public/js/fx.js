@@ -350,29 +350,47 @@
   })();
 
   /* ================= 7. E-KAĞIT ETİKETLER: fiyat güncellemesi ================= */
+  const eslState = new WeakMap();
+  /* e-kağıt yenilemesi: siyah/beyaz yanıp söner, yeni fiyat son karede belirir */
+  function eslUpdate(tag) {
+    if (tag.classList.contains('flash')) return;
+    const prices = tag.dataset.prices.split('|'); const units = (tag.dataset.units || '').split('|');
+    const i = ((eslState.get(tag) || 0) + 1) % prices.length; eslState.set(tag, i);
+    tag.classList.add('flash');
+    setTimeout(() => {
+      const [int, dec] = prices[i].split(/[,.]/);
+      tag.querySelector('.int').textContent = int;
+      tag.querySelector('.dec').textContent = (tag.dataset.sep || ',') + (dec || '00');
+      const u = tag.querySelector('.unit'); if (u && units[i]) u.textContent = units[i];
+    }, 360);
+    setTimeout(() => tag.classList.remove('flash'), 1400);
+  }
+  const eslOn = fx.has('esl') && !reduce && !preview;
   (() => {
-    const tags = [...document.querySelectorAll('.esl[data-prices]')];
-    if (!tags.length || !fx.has('esl') || reduce || preview) return;
-    const state = new WeakMap();
-    const update = (tag) => {
-      if (tag.classList.contains('flash')) return;
-      const prices = tag.dataset.prices.split('|'); const units = (tag.dataset.units || '').split('|');
-      const i = ((state.get(tag) || 0) + 1) % prices.length; state.set(tag, i);
-      tag.classList.add('flash');
-      // e-kağıt yenilemesi: siyah/beyaz yanıp söner, yeni görüntü son karede belirir
-      setTimeout(() => {
-        const [int, dec] = prices[i].split(/[,.]/);
-        tag.querySelector('.int').textContent = int;
-        tag.querySelector('.dec').textContent = (tag.dataset.sep || ',') + (dec || '00');
-        const u = tag.querySelector('.unit'); if (u && units[i]) u.textContent = units[i];
-      }, 360);
-      setTimeout(() => tag.classList.remove('flash'), 1400);
-    };
+    const tags = [...document.querySelectorAll('.esl[data-prices]:not([data-manual])')];
+    if (!tags.length || !eslOn) return;
     let k = 0; let visible = false;
     new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(tags[0].parentElement);
-    setInterval(() => { if (visible && !document.hidden) update(tags[k++ % tags.length]); }, 2600);
-    if (fine) tags.forEach((tg) => tg.addEventListener('pointerenter', () => update(tg)));
+    setInterval(() => { if (visible && !document.hidden) eslUpdate(tags[k++ % tags.length]); }, 2600);
+    if (fine) tags.forEach((tg) => tg.addEventListener('pointerenter', () => eslUpdate(tg)));
   })();
+
+  /* haberleşme sahneleri: uzaktan (paket → gateway → dalga → etiketler) ve NFC (telefon → etiket) */
+  document.querySelectorAll('.scene[data-scene]').forEach((sc) => {
+    if (!eslOn) { sc.classList.add('static'); return; }
+    const tags = [...sc.querySelectorAll('.esl')];
+    const at = sc.dataset.scene === 'rf' ? [2050, 2450, 2850] : [2350];
+    const CYCLE = 6400;
+    let iv = null; let timers = [];
+    const cycle = () => {
+      sc.classList.remove('go'); void sc.offsetWidth; sc.classList.add('go');
+      timers = tags.map((t, i) => setTimeout(() => eslUpdate(t), at[i] ?? at[0]));
+    };
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !iv) { cycle(); iv = setInterval(() => { if (!document.hidden) cycle(); }, CYCLE); }
+      else if (!e.isIntersecting && iv) { clearInterval(iv); iv = null; timers.forEach(clearTimeout); sc.classList.remove('go'); }
+    }, { threshold: 0.35 }).observe(sc);
+  });
 
   /* ================= 6. MIKNATISLI BUTONLAR ================= */
   (() => {
